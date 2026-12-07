@@ -1,0 +1,332 @@
+id	rom_offset	container	capacity_bytes	orig_bytes	font	confidence	orig	zh	note	status	raw_hex_if_not_lossless
+B041-0000	0x1E016BC	archive@0x1DD8000#41/var		6	C,D,E	未知	イタコ	神婆		待译	
+B041-0001	0x1E016C3	archive@0x1DD8000#41/var		18	C,D,E	未知	エリートトレーナー	精英训练家		待译	
+B041-0002	0x1E016D6	archive@0x1DD8000#41/var		18	C,D,E	未知	エリートトレーナー	精英训练家		待译	
+B041-0003	0x1E016E9	archive@0x1DD8000#41/var		18	C,D,E	未知	おとなのおねえさん	大姐姐		待译	
+B041-0004	0x1E016FC	archive@0x1DD8000#41/var		12	C,D,E	未知	おまわりさん	警察先生		待译	
+B041-0005	0x1E01709	archive@0x1DD8000#41/var		16	C,D,E	未知	かいじゅうマニア	怪兽狂		待译	
+B041-0006	0x1E0171A	archive@0x1DD8000#41/var		14	C,D,E	未知	かいパンやろう	泳裤小伙子		待译	
+B041-0007	0x1E01729	archive@0x1DD8000#41/var		14	C,D,E	未知	かじばドロボウ	趁火打劫者		待译	
+B041-0008	0x1E01738	archive@0x1DD8000#41/var		10	C,D,E	未知	からておう	空手道王		待译	
+B041-0009	0x1E01743	archive@0x1DD8000#41/var		10	C,D,E	未知	ギタリスト	吉他手		待译	
+B041-0010	0x1E0174E	archive@0x1DD8000#41/var		14	C,D,E	未知	キャンプボーイ	露营少年		待译	
+B041-0011	0x1E0175D	archive@0x1DD8000#41/var		12	C,D,E	未知	サイキッカー	超能力者		待译	
+B041-0012	0x1E0176A	archive@0x1DD8000#41/var		14	C,D,E	未知	ジェントルマン	绅士		待译	
+B041-0013	0x1E01779	archive@0x1DD8000#41/var		18	C,D,E	未知	ジプシージャグラー	流浪杂耍艺人		待译	
+B041-0014	0x1E0178C	archive@0x1DD8000#41/var		12	C,D,E	未知	じゅくがえり	补习班学生		待译	
+B041-0015	0x1E01799	archive@0x1DD8000#41/var		10	C,D,E	未知	スキーヤー	滑雪者		待译	
+B041-0016	0x1E017A4	archive@0x1DD8000#41/var		8	C,D,E	未知	せんせい	老师		待译	
+B041-0017	0x1E017AD	archive@0x1DD8000#41/var		14	C,D,E	未知	だいすきクラブ	发烧友俱乐部		待译	
+B041-0018	0x1E017BC	archive@0x1DD8000#41/var		14	C,D,E	未知	だいすきクラブ	发烧友俱乐部		待译	
+B041-0019	0x1E017CB	archive@0x1DD8000#41/var		14	C,D,E	未知	たんパンこぞう	短裤小子		待译	
+B041-0020	0x1E017DA	archive@0x1DD8000#41/var		8	C,D,E	未知	つりびと	垂钓者		待译	
+B041-0021	0x1E017E3	archive@0x1DD8000#41/var		10	C,D,E	未知	とりつかい	养鸟人		待译	
+B041-0022	0x1E017EE	archive@0x1DD8000#41/var		20	C,D,E	未知	はぐれけんきゅういん	流浪研究员		待译	
+B041-0023	0x1E01803	archive@0x1DD8000#41/var		18	C,D,E	未知	ビキニのおねえさん	比基尼姐姐		待译	
+B041-0024	0x1E01816	archive@0x1DD8000#41/var		16	C,D,E	未知	ピクニックガール	野餐少女		待译	
+B041-0025	0x1E01827	archive@0x1DD8000#41/var		12	C,D,E	未知	ひふきやろう	吹火人		待译	
+B041-0026	0x1E01834	archive@0x1DD8000#41/var		12	C,D,E	未知	ふたごちゃん	双胞胎		待译	
+B041-0027	0x1E01841	archive@0x1DD8000#41/var		8	C,D,E	未知	ふなのり	水手		待译	
+B041-0028	0x1E0184A	archive@0x1DD8000#41/var		6	C,D,E	未知	ぼうず	和尚		待译	
+B041-0029	0x1E01851	archive@0x1DD8000#41/var		12	C,D,E	未知	ぼうそうぞく	暴走族		待译	
+B041-0030	0x1E0185E	archive@0x1DD8000#41/var		8	C,D,E	未知	ボーダー	滑板客		待译	
+B041-0031	0x1E01867	archive@0x1DD8000#41/var		10	C,D,E	未知	まいこはん	和服女孩		待译	
+B041-0032	0x1E01872	archive@0x1DD8000#41/var		12	C,D,E	未知	ミニスカート	迷你裙		待译	
+B041-0033	0x1E0187F	archive@0x1DD8000#41/var		8	C,D,E	未知	むしとり	捕虫少年		待译	
+B041-0034	0x1E01888	archive@0x1DD8000#41/var		10	C,D,E	未知	やまおとこ	登山男		待译	
+B041-0035	0x1E01893	archive@0x1DD8000#41/var		16	C,D,E	未知	りかけいのおとこ	理科男		待译	
+B041-0036	0x1E018A4	archive@0x1DD8000#41/var		16	C,D,E	未知	ロケットだんいん	火箭队员		待译	
+B041-0037	0x1E018B5	archive@0x1DD8000#41/var		16	C,D,E	未知	ロケットだんいん	火箭队员		待译	
+B041-0038	0x1E018C6	archive@0x1DD8000#41/var		12	C,D,E	未知	チャンピオン	冠军		待译	
+B041-0039	0x1E018D3	archive@0x1DD8000#41/var		10	C,D,E	未知	してんのう	四天王		待译	
+B041-0040	0x1E018DE	archive@0x1DD8000#41/var		12	C,D,E	未知	ジムリーダー	道馆馆主		待译	
+B041-0041	0x1E018EB	archive@0x1DD8000#41/var		18	C,D,E	未知	ポケモントレーナー	宝可梦训练家		待译	
+B041-0042	0x1E018FE	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0043	0x1E01907	archive@0x1DD8000#41/var		16	C,D,E	未知	ロケットだんいん	火箭队员		待译	
+B041-0044	0x1E01918	archive@0x1DD8000#41/var		16	C,D,E	未知	ロケットだんいん	火箭队员		待译	
+B041-0045	0x1E01929	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0046	0x1E01932	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0047	0x1E0193B	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0048	0x1E01944	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0049	0x1E0194D	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0050	0x1E01956	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0051	0x1E0195F	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0052	0x1E01968	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0053	0x1E01971	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0054	0x1E0197A	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0055	0x1E01983	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0056	0x1E0198C	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0057	0x1E01995	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0058	0x1E0199E	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0059	0x1E019A7	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0060	0x1E019B0	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0061	0x1E019B9	archive@0x1DD8000#41/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B041-0062	0x1E019C2	archive@0x1DD8000#41/var		0	?	未知				待译	
+B041-0063	0x1E019C3	archive@0x1DD8000#41/var		0	?	未知				待译	
+B041-0064	0x1E019C4	archive@0x1DD8000#41/var		0	?	未知				待译	
+B041-0065	0x1E019C5	archive@0x1DD8000#41/var		0	?	未知				待译	
+B041-0066	0x1E019C6	archive@0x1DD8000#41/var		0	?	未知				待译	
+B041-0067	0x1E019C7	archive@0x1DD8000#41/var		0	?	未知				待译	
+B041-0068	0x1E019C8	archive@0x1DD8000#41/var		0	?	未知				待译	
+B041-0069	0x1E019C9	archive@0x1DD8000#41/var		0	?	未知				待译	
+B042-0000	0x1E01B78	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	したっぱ	手下		待译	
+B042-0001	0x1E01B81	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	かんぶ	干部		待译	
+B042-0002	0x1E01B88	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ライバル	劲敌		待译	
+B042-0003	0x1E01B91	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ワタル	阿渡		待译	
+B042-0004	0x1E01B98	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	イツキ	一树		待译	
+B042-0005	0x1E01B9F	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	シバ	希巴		待译	
+B042-0006	0x1E01BA4	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	カリン	梨花		待译	
+B042-0007	0x1E01BAB	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	キョウ	阿桔		待译	
+B042-0008	0x1E01BB2	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	イブキ	小椿		待译	
+B042-0009	0x1E01BB9	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	シジマ	阿四		待译	
+B042-0010	0x1E01BC0	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ミカン	阿蜜		待译	
+B042-0011	0x1E01BC7	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ヤナギ	柳伯		待译	
+B042-0012	0x1E01BCE	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	マツバ	松叶		待译	
+B042-0013	0x1E01BD5	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ツクシ	阿笔		待译	
+B042-0014	0x1E01BDC	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	アカネ	小茜		待译	
+B042-0015	0x1E01BE3	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ハヤト	阿速		待译	
+B042-0016	0x1E01BEA	archive@0x1DD8000#42/var		6	A,B,C,D,E	已观察	ヒカル	光亮		待译	
+B042-0017	0x1E01BF1	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	レッド	赤红		待译	
+B042-0018	0x1E01BF8	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	グリーン	青绿		待译	
+B042-0019	0x1E01C01	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	カツラ	夏伯		待译	
+B042-0020	0x1E01C08	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ナツメ	娜姿		待译	
+B042-0021	0x1E01C0F	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	アンズ	阿杏		待译	
+B042-0022	0x1E01C16	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	エリカ	莉佳		待译	
+B042-0023	0x1E01C1D	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	マチス	马志士		待译	
+B042-0024	0x1E01C24	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	カスミ	小霞		待译	
+B042-0025	0x1E01C2B	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	タケシ	小刚		待译	
+B042-0026	0x1E01C32	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ナオタカ	ナオタカ		待译	
+B042-0027	0x1E01C3B	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	シロウ	シロウ		待译	
+B042-0028	0x1E01C42	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ヤスユキ	ヤスユキ		待译	
+B042-0029	0x1E01C4B	archive@0x1DD8000#42/var		8	A,B,C,D,E	已观察	トモヒロ	トモヒロ		待译	
+B042-0030	0x1E01C54	archive@0x1DD8000#42/var		10	A,B,C,D,E	未知	シュンサク	シュンサク		待译	
+B042-0031	0x1E01C5F	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ヨシユキ	ヨシユキ		待译	
+B042-0032	0x1E01C68	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ヒデカズ	ヒデカズ		待译	
+B042-0033	0x1E01C71	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	トモアキ	トモアキ		待译	
+B042-0034	0x1E01C7A	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ジュンジ	ジュンジ		待译	
+B042-0035	0x1E01C83	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	シンヤ	シンヤ		待译	
+B042-0036	0x1E01C8A	archive@0x1DD8000#42/var		10	A,B,C,D,E	未知	ケイジロウ	ケイジロウ		待译	
+B042-0037	0x1E01C95	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ヒロタケ	ヒロタケ		待译	
+B042-0038	0x1E01C9E	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	キミハル	キミハル		待译	
+B042-0039	0x1E01CA7	archive@0x1DD8000#42/var		10	A,B,C,D,E	未知	リュウイチ	リュウイチ		待译	
+B042-0040	0x1E01CB2	archive@0x1DD8000#42/var		6	A,B,C,D,E	已观察	ヒデキ	秀树		待译	
+B042-0041	0x1E01CB9	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	レン	レン		待译	
+B042-0042	0x1E01CBE	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ヨシカズ	ヨシカズ		待译	
+B042-0043	0x1E01CC7	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ノリヒデ	ノリヒデ		待译	
+B042-0044	0x1E01CD0	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	トキヒコ	トキヒコ		待译	
+B042-0045	0x1E01CD9	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ヤスヒロ	ヤスヒロ		待译	
+B042-0046	0x1E01CE2	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ジュンヤ	ジュンヤ		待译	
+B042-0047	0x1E01CEB	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	ヨウ	ヨウ		待译	
+B042-0048	0x1E01CF0	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	マサミ	マサミ		待译	
+B042-0049	0x1E01CF7	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ショウゴ	ショウゴ		待译	
+B042-0050	0x1E01D00	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ナオト	ナオト		待译	
+B042-0051	0x1E01D07	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	リョウゴ	リョウゴ		待译	
+B042-0052	0x1E01D10	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	オトヒコ	オトヒコ		待译	
+B042-0053	0x1E01D19	archive@0x1DD8000#42/var		6	A,B,C,D,E	已观察	カンタ	カンタ		待译	
+B042-0054	0x1E01D20	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	モモカ	モモカ		待译	
+B042-0055	0x1E01D27	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	トモミ	トモミ		待译	
+B042-0056	0x1E01D2E	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	カズハ	カズハ		待译	
+B042-0057	0x1E01D35	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	シノ	シノ		待译	
+B042-0058	0x1E01D3A	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	カイト	カイト		待译	
+B042-0059	0x1E01D41	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ノリヒコ	ノリヒコ		待译	
+B042-0060	0x1E01D4A	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ヒロキ	ヒロキ		待译	
+B042-0061	0x1E01D51	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	コウエン	コウエン		待译	
+B042-0062	0x1E01D5A	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ダイカク	ダイカク		待译	
+B042-0063	0x1E01D63	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ケイスケ	ケイスケ		待译	
+B042-0064	0x1E01D6C	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	タクマ	タクマ		待译	
+B042-0065	0x1E01D73	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ハヤタ	ハヤタ		待译	
+B042-0066	0x1E01D7A	archive@0x1DD8000#42/var		6	A,B,C,D,E	已观察	カケル	カケル		待译	
+B042-0067	0x1E01D81	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	リョウタ	リョウタ		待译	
+B042-0068	0x1E01D8A	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	ウメ	ウメ		待译	
+B042-0069	0x1E01D8F	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	タケ	タケ		待译	
+B042-0070	0x1E01D94	archive@0x1DD8000#42/var		10	A,B,C,D,E	未知	ユイとマイ	ユイ和マイ		待译	
+B042-0071	0x1E01D9F	archive@0x1DD8000#42/var		10	A,B,C,D,E	未知	シズとスズ	シズ和スズ		待译	
+B042-0072	0x1E01DAA	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	サキ	サキ		待译	
+B042-0073	0x1E01DAF	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ハルカ	ハルカ		待译	
+B042-0074	0x1E01DB6	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ミズキ	ミズキ		待译	
+B042-0075	0x1E01DBD	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	レイナ	レイナ		待译	
+B042-0076	0x1E01DC4	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	アオイ	アオイ		待译	
+B042-0077	0x1E01DCB	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	リナ	リナ		待译	
+B042-0078	0x1E01DD0	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	マユコ	マユコ		待译	
+B042-0079	0x1E01DD7	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ハルナ	ハルナ		待译	
+B042-0080	0x1E01DDE	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	シオリ	シオリ		待译	
+B042-0081	0x1E01DE5	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	サヤカ	サヤカ		待译	
+B042-0082	0x1E01DEC	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	リョウコ	リョウコ		待译	
+B042-0083	0x1E01DF5	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	ユカ	ユカ		待译	
+B042-0084	0x1E01DFA	archive@0x1DD8000#42/var		2	A,B,D	推测(同文)	1P			待译	
+B042-0085	0x1E01DFD	archive@0x1DD8000#42/var		3	A,B,C,D,E	已观察	２P	２P		待译	
+B042-0086	0x1E01E01	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	レンタル	租借		待译	
+B042-0087	0x1E01E0A	archive@0x1DD8000#42/var		2	A,B,D	推测(同文)	1P			待译	
+B042-0088	0x1E01E0D	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	タダオ	タダオ		待译	
+B042-0089	0x1E01E14	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ユウタ	ユウタ		待译	
+B042-0090	0x1E01E1B	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	ヨシヒコ	ヨシヒコ		待译	
+B042-0091	0x1E01E24	archive@0x1DD8000#42/var		10	A,B,C,D,E	未知	ダイジロウ	ダイジロウ		待译	
+B042-0092	0x1E01E2F	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	タツミ	タツミ		待译	
+B042-0093	0x1E01E36	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	シノブ	シノブ		待译	
+B042-0094	0x1E01E3D	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	ヤチホ	ヤチホ		待译	
+B042-0095	0x1E01E44	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	シゲヒコ	シゲヒコ		待译	
+B042-0096	0x1E01E4D	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	ハル	ハル		待译	
+B042-0097	0x1E01E52	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	マリン	マリン		待译	
+B042-0098	0x1E01E59	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	コウダイ	コウダイ		待译	
+B042-0099	0x1E01E62	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	カズマ	カズマ		待译	
+B042-0100	0x1E01E69	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	アラタ	アラタ		待译	
+B042-0101	0x1E01E70	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	フジコ	フジコ		待译	
+B042-0102	0x1E01E77	archive@0x1DD8000#42/var		8	A,B,C,D,E	未知	サブロウ	サブロウ		待译	
+B042-0103	0x1E01E80	archive@0x1DD8000#42/var		4	A,B,C,D,E	未知	リエ	リエ		待译	
+B042-0104	0x1E01E85	archive@0x1DD8000#42/var		6	A,B,C,D,E	未知	せいと	学生		待译	
+B049-0000	0x1E03854	archive@0x1DD8000#49/var		8	C,D,E	未知	ニビジム	深灰道馆		待译	
+B049-0001	0x1E0385D	archive@0x1DD8000#49/var		12	C,D,E	未知	ハナダシティ	华蓝市		待译	
+B049-0002	0x1E0386A	archive@0x1DD8000#49/var		12	C,D,E	未知	クチバシティ	枯叶市		待译	
+B049-0003	0x1E03877	archive@0x1DD8000#49/var		14	C,D,E	未知	タマムシシティ	玉虹市		待译	
+B049-0004	0x1E03886	archive@0x1DD8000#49/var		14	C,D,E	未知	セキチクシティ	浅红市		待译	
+B049-0005	0x1E03895	archive@0x1DD8000#49/var		12	C,D,E	未知	ヤマブキジム	金黄道馆		待译	
+B049-0006	0x1E038A2	archive@0x1DD8000#49/var		10	C,D,E	未知	グレンジム	红莲道馆		待译	
+B049-0007	0x1E038AD	archive@0x1DD8000#49/var		12	C,D,E	未知	トキワシティ	常青市		待译	
+B049-0008	0x1E038BA	archive@0x1DD8000#49/var		12	C,D,E	未知	ジムリーダー	道馆馆主		待译	
+B049-0009	0x1E038C7	archive@0x1DD8000#49/var		14	C,D,E	未知	サカキのとうへ	前往坂木之塔		待译	
+B049-0010	0x1E038D6	archive@0x1DD8000#49/var		10	C,D,E	未知	してんのう	四天王		待译	
+B049-0011	0x1E038E1	archive@0x1DD8000#49/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B049-0012	0x1E038EA	archive@0x1DD8000#49/var		59	D	未知	"サカキから カギをうけとり
+さいごの　しろの もんをひらいた。"	"从坂木手中接过钥匙，
+打开了最后城堡的大门。"		待译	
+B049-0013	0x1E03926	archive@0x1DD8000#49/var		26	D	未知	ジョウトジムリーダーのしろ	城都道馆馆主之城		待译	
+B049-0014	0x1E03941	archive@0x1DD8000#49/var		26	D	未知	ジョウトジムリーダーのしろ	城都道馆馆主之城		待译	
+B049-0015	0x1E0395C	archive@0x1DD8000#49/var		26	D	未知	カントージムリーダーのしろ	关都道馆馆主之城		待译	
+B049-0016	0x1E03977	archive@0x1DD8000#49/var		6	C,D,E	未知	ハヤト	阿速		待译	
+B049-0017	0x1E0397E	archive@0x1DD8000#49/var		6	C,D,E	未知	ツクシ	阿笔		待译	
+B049-0018	0x1E03985	archive@0x1DD8000#49/var		6	C,D,E	未知	アカネ	小茜		待译	
+B049-0019	0x1E0398C	archive@0x1DD8000#49/var		6	C,D,E	未知	マツバ	松叶		待译	
+B049-0020	0x1E03993	archive@0x1DD8000#49/var		6	C,D,E	未知	シジマ	阿四		待译	
+B049-0021	0x1E0399A	archive@0x1DD8000#49/var		6	C,D,E	未知	ミカン	阿蜜		待译	
+B049-0022	0x1E039A1	archive@0x1DD8000#49/var		12	C,D,E	未知	ロケットだん	火箭队		待译	
+B049-0023	0x1E039AE	archive@0x1DD8000#49/var		6	C,D,E	未知	ヤナギ	柳伯		待译	
+B049-0024	0x1E039B5	archive@0x1DD8000#49/var		6	C,D,E	未知	イブキ	小椿		待译	
+B049-0025	0x1E039BC	archive@0x1DD8000#49/var		10	C,D,E	未知	してんのう	四天王		待译	
+B049-0026	0x1E039C7	archive@0x1DD8000#49/var		6	C,D,E	未知	ワタル	阿渡		待译	
+B049-0027	0x1E039CE	archive@0x1DD8000#49/var		6	C,D,E	未知	マチス	马志士		待译	
+B049-0028	0x1E039D5	archive@0x1DD8000#49/var		6	C,D,E	未知	ナツメ	娜姿		待译	
+B049-0029	0x1E039DC	archive@0x1DD8000#49/var		6	C,D,E	未知	カスミ	小霞		待译	
+B049-0030	0x1E039E3	archive@0x1DD8000#49/var		6	C,D,E	未知	エリカ	莉佳		待译	
+B049-0031	0x1E039EA	archive@0x1DD8000#49/var		6	C,D,E	未知	アンズ	阿杏		待译	
+B049-0032	0x1E039F1	archive@0x1DD8000#49/var		6	C,D,E	未知	タケシ	小刚		待译	
+B049-0033	0x1E039F8	archive@0x1DD8000#49/var		6	C,D,E	未知	カツラ	夏伯		待译	
+B049-0034	0x1E039FF	archive@0x1DD8000#49/var		8	C,D,E	未知	グリーン	青绿		待译	
+B049-0035	0x1E03A08	archive@0x1DD8000#49/var		6	C,D,E	未知	レッド	赤红		待译	
+B049-0036	0x1E03A0F	archive@0x1DD8000#49/var		4	C,D,E	未知	うら	里		待译	
+B049-0037	0x1E03A14	archive@0x1DD8000#49/var		12	C,D,E	未知	ルールをみる	查看规则		待译	
+B049-0038	0x1E03A21	archive@0x1DD8000#49/var		26	D	未知	カントージムリーダーのしろ	关都道馆馆主之城		待译	
+B049-0039	0x1E03A3C	archive@0x1DD8000#49/var		6	C,D,E	未知	もどる	返回		待译	
+B049-0040	0x1E03A43	archive@0x1DD8000#49/var		26	D	未知	ジョウトジムリーダーのしろ	城都道馆馆主之城		待译	
+B049-0041	0x1E03A5E	archive@0x1DD8000#49/var		11	C,D,E	未知	#35リーダー	#35馆主		待译	
+B049-0042	0x1E03A6A	archive@0x1DD8000#49/var		88	D	未知	"<LINE,26><DIST,1>さきに　すすむまえに　われわれ
+ロケットだんと　たたかって　もらおうか？"	"<LINE,26><DIST,1>在继续前进之前，先和我们
+火箭队较量一下如何？"		待译	
+B049-0043	0x1E03AC3	archive@0x1DD8000#49/var		97	D	未知	"<LINE,26><DIST,1>よく　ここまでかちぬいたわね。
+これからさきは　われわれ　してんのうが
+あいてよ！"	"<LINE,26><DIST,1>居然一路赢到了这里。
+从这里开始，你的对手
+是四天王！"		待译	
+B049-0044	0x1E03B25	archive@0x1DD8000#49/var		109	D	未知	"<LINE,26><DIST,1>してんのうも　きみには　かてなかった
+ようだな。　ジョウトのしろ　さいごは
+ぼくが　あいてだ！"	"<LINE,26><DIST,1>连四天王也没能赢你啊。
+城都之城的最后
+由我来做你的对手！"		待译	
+B049-0045	0x1E03B93	archive@0x1DD8000#49/var		129	D	未知	"<LINE,26><DIST,1>われわれ　８にんを　たおすとは・・・。
+カントージムリーダーのしろ　さいごの
+トレーナーに　ちょうせんするがいい。"	"<LINE,26><DIST,1>居然打倒了我们８个人……
+去挑战关都道馆馆主之城
+最后的训练家吧。"		待译	
+B049-0046	0x1E03C15	archive@0x1DD8000#49/var		12	C,D,E	未知	キキョウジム	桔梗道馆		待译	
+B049-0047	0x1E03C22	archive@0x1DD8000#49/var		10	C,D,E	未知	ヒワダジム	桧皮道馆		待译	
+B049-0048	0x1E03C2D	archive@0x1DD8000#49/var		10	C,D,E	未知	コガネジム	满金道馆		待译	
+B049-0049	0x1E03C38	archive@0x1DD8000#49/var		12	C,D,E	未知	エンジュジム	缘朱道馆		待译	
+B049-0050	0x1E03C45	archive@0x1DD8000#49/var		10	C,D,E	未知	タンバジム	湛蓝道馆		待译	
+B049-0051	0x1E03C50	archive@0x1DD8000#49/var		10	C,D,E	未知	アサギジム	浅葱道馆		待译	
+B049-0052	0x1E03C5B	archive@0x1DD8000#49/var		12	C,D,E	未知	ロケットだん	火箭队		待译	
+B049-0053	0x1E03C68	archive@0x1DD8000#49/var		12	C,D,E	未知	チョウジジム	卡吉道馆		待译	
+B049-0054	0x1E03C75	archive@0x1DD8000#49/var		10	C,D,E	未知	フスベジム	烟墨道馆		待译	
+B049-0055	0x1E03C80	archive@0x1DD8000#49/var		10	C,D,E	未知	してんのう	四天王		待译	
+B049-0056	0x1E03C8B	archive@0x1DD8000#49/var		8	C,D,E	未知	ニビジム	深灰道馆		待译	
+B049-0057	0x1E03C94	archive@0x1DD8000#49/var		10	C,D,E	未知	ハナダジム	华蓝道馆		待译	
+B049-0058	0x1E03C9F	archive@0x1DD8000#49/var		10	C,D,E	未知	クチバジム	枯叶道馆		待译	
+B049-0059	0x1E03CAA	archive@0x1DD8000#49/var		12	C,D,E	未知	タマムシジム	玉虹道馆		待译	
+B049-0060	0x1E03CB7	archive@0x1DD8000#49/var		12	C,D,E	未知	セキチクジム	浅红道馆		待译	
+B049-0061	0x1E03CC4	archive@0x1DD8000#49/var		12	C,D,E	未知	ヤマブキジム	金黄道馆		待译	
+B049-0062	0x1E03CD1	archive@0x1DD8000#49/var		10	C,D,E	未知	グレンジム	红莲道馆		待译	
+B049-0063	0x1E03CDC	archive@0x1DD8000#49/var		10	C,D,E	未知	トキワジム	常青道馆		待译	
+B049-0064	0x1E03CE7	archive@0x1DD8000#49/var		12	C,D,E	未知	チャンピオン	冠军		待译	
+B049-0065	0x1E03CF4	archive@0x1DD8000#49/var		4	C,D,E	未知	????	????		待译	
+B049-0066	0x1E03CF9	archive@0x1DD8000#49/var		103	D	未知	"<LINE,26><DIST,1>きみには　まけたよ。
+きみなら　カントーのジムリーダー
+たちにも　かてるかもしれないな。"	"<LINE,26><DIST,1>我输给你了。
+你说不定也能
+战胜关都的道馆馆主们。"		待译	
+B049-0067	0x1E03D61	archive@0x1DD8000#49/var		99	D	未知	"<LINE,26><DIST,1>ジョウトのしろを　せいはしたのは
+きみか！　さあ　どこからでも
+かかってくるがいい。"	"<LINE,26><DIST,1>你征服了城都之城啊！
+来吧，不管从哪里
+尽管放马过来。"		待译	
+B072-0000	0x1E3D3DC	archive@0x1DD8000#72/var		6	C,D,E	未知	イタコ	神婆		待译	
+B072-0001	0x1E3D3E3	archive@0x1DD8000#72/var		18	C,D,E	未知	エリートトレーナー	精英训练家		待译	
+B072-0002	0x1E3D3F6	archive@0x1DD8000#72/var		18	C,D,E	未知	エリートトレーナー	精英训练家		待译	
+B072-0003	0x1E3D409	archive@0x1DD8000#72/var		18	C,D,E	未知	おとなのおねえさん	大姐姐		待译	
+B072-0004	0x1E3D41C	archive@0x1DD8000#72/var		12	C,D,E	未知	おまわりさん	警察先生		待译	
+B072-0005	0x1E3D429	archive@0x1DD8000#72/var		16	C,D,E	未知	かいじゅうマニア	怪兽狂		待译	
+B072-0006	0x1E3D43A	archive@0x1DD8000#72/var		14	C,D,E	未知	かいパンやろう	泳裤小伙子		待译	
+B072-0007	0x1E3D449	archive@0x1DD8000#72/var		14	C,D,E	未知	かじばドロボウ	趁火打劫者		待译	
+B072-0008	0x1E3D458	archive@0x1DD8000#72/var		10	C,D,E	未知	からておう	空手道王		待译	
+B072-0009	0x1E3D463	archive@0x1DD8000#72/var		10	C,D,E	未知	ギタリスト	吉他手		待译	
+B072-0010	0x1E3D46E	archive@0x1DD8000#72/var		14	C,D,E	未知	キャンプボーイ	露营少年		待译	
+B072-0011	0x1E3D47D	archive@0x1DD8000#72/var		12	C,D,E	未知	サイキッカー	超能力者		待译	
+B072-0012	0x1E3D48A	archive@0x1DD8000#72/var		14	C,D,E	未知	ジェントルマン	绅士		待译	
+B072-0013	0x1E3D499	archive@0x1DD8000#72/var		18	C,D,E	未知	ジプシージャグラー	流浪杂耍艺人		待译	
+B072-0014	0x1E3D4AC	archive@0x1DD8000#72/var		12	C,D,E	未知	じゅくがえり	补习班学生		待译	
+B072-0015	0x1E3D4B9	archive@0x1DD8000#72/var		10	C,D,E	未知	スキーヤー	滑雪者		待译	
+B072-0016	0x1E3D4C4	archive@0x1DD8000#72/var		8	C,D,E	未知	せんせい	老师		待译	
+B072-0017	0x1E3D4CD	archive@0x1DD8000#72/var		14	C,D,E	未知	だいすきクラブ	发烧友俱乐部		待译	
+B072-0018	0x1E3D4DC	archive@0x1DD8000#72/var		14	C,D,E	未知	だいすきクラブ	发烧友俱乐部		待译	
+B072-0019	0x1E3D4EB	archive@0x1DD8000#72/var		14	C,D,E	未知	たんパンこぞう	短裤小子		待译	
+B072-0020	0x1E3D4FA	archive@0x1DD8000#72/var		8	C,D,E	未知	つりびと	垂钓者		待译	
+B072-0021	0x1E3D503	archive@0x1DD8000#72/var		10	C,D,E	未知	とりつかい	养鸟人		待译	
+B072-0022	0x1E3D50E	archive@0x1DD8000#72/var		21	C,D,E	未知	"はぐれ
+けんきゅういん"	"流浪
+研究员"		待译	
+B072-0023	0x1E3D524	archive@0x1DD8000#72/var		18	C,D,E	未知	ビキニのおねえさん	比基尼姐姐		待译	
+B072-0024	0x1E3D537	archive@0x1DD8000#72/var		16	C,D,E	未知	ピクニックガール	野餐少女		待译	
+B072-0025	0x1E3D548	archive@0x1DD8000#72/var		12	C,D,E	未知	ひふきやろう	吹火人		待译	
+B072-0026	0x1E3D555	archive@0x1DD8000#72/var		12	C,D,E	未知	ふたごちゃん	双胞胎		待译	
+B072-0027	0x1E3D562	archive@0x1DD8000#72/var		8	C,D,E	未知	ふなのり	水手		待译	
+B072-0028	0x1E3D56B	archive@0x1DD8000#72/var		6	C,D,E	未知	ぼうず	和尚		待译	
+B072-0029	0x1E3D572	archive@0x1DD8000#72/var		12	C,D,E	未知	ぼうそうぞく	暴走族		待译	
+B072-0030	0x1E3D57F	archive@0x1DD8000#72/var		8	C,D,E	未知	ボーダー	滑板客		待译	
+B072-0031	0x1E3D588	archive@0x1DD8000#72/var		10	C,D,E	未知	まいこはん	和服女孩		待译	
+B072-0032	0x1E3D593	archive@0x1DD8000#72/var		12	C,D,E	未知	ミニスカート	迷你裙		待译	
+B072-0033	0x1E3D5A0	archive@0x1DD8000#72/var		8	C,D,E	未知	むしとり	捕虫少年		待译	
+B072-0034	0x1E3D5A9	archive@0x1DD8000#72/var		10	C,D,E	未知	やまおとこ	登山男		待译	
+B072-0035	0x1E3D5B4	archive@0x1DD8000#72/var		16	C,D,E	未知	りかけいのおとこ	理科男		待译	
+B072-0036	0x1E3D5C5	archive@0x1DD8000#72/var		16	C,D,E	未知	ロケットだんいん	火箭队员		待译	
+B072-0037	0x1E3D5D6	archive@0x1DD8000#72/var		16	C,D,E	未知	ロケットだんいん	火箭队员		待译	
+B072-0038	0x1E3D5E7	archive@0x1DD8000#72/var		12	C,D,E	未知	チャンピオン	冠军		待译	
+B072-0039	0x1E3D5F4	archive@0x1DD8000#72/var		10	C,D,E	未知	してんのう	四天王		待译	
+B072-0040	0x1E3D5FF	archive@0x1DD8000#72/var		12	C,D,E	未知	ジムリーダー	道馆馆主		待译	
+B072-0041	0x1E3D60C	archive@0x1DD8000#72/var		18	C,D,E	未知	ポケモントレーナー	宝可梦训练家		待译	
+B072-0042	0x1E3D61F	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0043	0x1E3D628	archive@0x1DD8000#72/var		16	C,D,E	未知	ロケットだんいん	火箭队员		待译	
+B072-0044	0x1E3D639	archive@0x1DD8000#72/var		16	C,D,E	未知	ロケットだんいん	火箭队员		待译	
+B072-0045	0x1E3D64A	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0046	0x1E3D653	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0047	0x1E3D65C	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0048	0x1E3D665	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0049	0x1E3D66E	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0050	0x1E3D677	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0051	0x1E3D680	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0052	0x1E3D689	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0053	0x1E3D692	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0054	0x1E3D69B	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0055	0x1E3D6A4	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0056	0x1E3D6AD	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0057	0x1E3D6B6	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0058	0x1E3D6BF	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0059	0x1E3D6C8	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0060	0x1E3D6D1	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	
+B072-0061	0x1E3D6DA	archive@0x1DD8000#72/var		8	C,D,E	未知	ライバル	劲敌		待译	

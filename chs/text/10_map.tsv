@@ -1,0 +1,254 @@
+id	rom_offset	container	capacity_bytes	orig_bytes	font	confidence	orig	zh	note	status	raw_hex_if_not_lossless
+B043-0000	0x1E02288	archive@0x1DD8000#43/var		12	A,C,D,E	未知	ＤＵＭＭＹ１	ＤＵＭＭＹ１		待译	
+B043-0001	0x1E02295	archive@0x1DD8000#43/var		12	A,C,D,E	未知	ＤＵＭＭＹ２	ＤＵＭＭＹ２		待译	
+B043-0002	0x1E022A2	archive@0x1DD8000#43/var		8	A,C,D,E	未知	ジョウト	城都		待译	
+B043-0003	0x1E022AB	archive@0x1DD8000#43/var		8	A,C,D,E	未知	カントー	关都		待译	
+B043-0004	0x1E022B4	archive@0x1DD8000#43/var		11	A,C,D,E	未知	#25のすみか	#25的分布		待译	
+B043-0005	0x1E022C0	archive@0x1DD8000#43/var		8	A,C,D,E	未知	GBマップ	GB地图		待译	
+B043-0006	0x1E022C9	archive@0x1DD8000#43/var		14	A,C,D,E	未知	GBマップをけす	清除GB地图		待译	
+B043-0007	0x1E022D8	archive@0x1DD8000#43/var		16	A,C,D,E	未知	せいそくちふめい	栖息地不明		待译	
+B043-0008	0x1E022E9	archive@0x1DD8000#43/var		0	?	未知				待译	
+B043-0009	0x1E022EA	archive@0x1DD8000#43/var		13	A,C,D,E	未知	(レベル　#51)	（等级#51）		待译	
+B043-0010	0x1E022F8	archive@0x1DD8000#43/var		18	A,C,D,E	未知	(レベル　#52〜#53)	（等级#52～#53）		待译	
+B043-0011	0x1E0230B	archive@0x1DD8000#43/var		7	?	未知	<TEX,6>			待译	
+B043-0012	0x1E02313	archive@0x1DD8000#43/var		7	?	未知	<TEX,7>			待译	
+B043-0013	0x1E0231B	archive@0x1DD8000#43/var		7	?	未知	<TEX,8>			待译	
+B043-0014	0x1E02323	archive@0x1DD8000#43/var		29	A,C,D,E	未知	ずつきでみつかる<TEX,4>がある	用头槌可找到<TEX,4>		待译	
+B043-0015	0x1E02341	archive@0x1DD8000#43/var		7	?	未知	<TEX,5>			待译	
+B043-0016	0x1E02349	archive@0x1DD8000#43/var		16	A,C,D,E	未知	むしとりたいかい	捕虫大赛		待译	
+B043-0017	0x1E0235A	archive@0x1DD8000#43/var		7	?	未知	<TEX,0>			待译	
+B043-0018	0x1E02362	archive@0x1DD8000#43/var		7	?	未知	<TEX,1>			待译	
+B043-0019	0x1E0236A	archive@0x1DD8000#43/var		7	?	未知	<TEX,2>			待译	
+B043-0020	0x1E02372	archive@0x1DD8000#43/var		28	?	未知	<TEX,3><TEX,0><TEX,1><TEX,2>			待译	
+B043-0021	0x1E0238F	archive@0x1DD8000#43/var		16	A,C,D,E	未知	いるかもしんない	说不定有		待译	
+B043-0022	0x1E023A0	archive@0x1DD8000#43/var		16	A,C,D,E	未知	あまりみかけない	很少见到		待译	
+B043-0023	0x1E023B1	archive@0x1DD8000#43/var		16	A,C,D,E	未知	たまにみかける　	偶尔见到		待译	
+B043-0024	0x1E023C2	archive@0x1DD8000#43/var		16	A,C,D,E	未知	ときどきみかける	有时见到		待译	
+B043-0025	0x1E023D3	archive@0x1DD8000#43/var		16	A,C,D,E	未知	けっこうみかける	常常见到		待译	
+B043-0026	0x1E023E4	archive@0x1DD8000#43/var		16	A,C,D,E	未知	たくさんみかける	大量见到		待译	
+B043-0027	0x1E023F5	archive@0x1DD8000#43/var		16	A,C,D,E	未知	うじゃうじゃいる	成群结队		待译	
+B043-0028	0x1E02406	archive@0x1DD8000#43/var		16	A,C,D,E	未知	かならずみつかる	必定能找到		待译	
+B043-0029	0x1E02417	archive@0x1DD8000#43/var		12	A,C,D,E	未知	クチバシティ	枯叶市		待译	
+B043-0030	0x1E02424	archive@0x1DD8000#43/var		14	A,C,D,E	未知	ディグダのあな	地鼠洞穴		待译	
+B043-0031	0x1E02433	archive@0x1DD8000#43/var		14	A,C,D,E	未知	７ばん　どうろ	7号道路		待译	
+B043-0032	0x1E02442	archive@0x1DD8000#43/var		14	A,C,D,E	未知	８ばん　どうろ	8号道路		待译	
+B043-0033	0x1E02451	archive@0x1DD8000#43/var		14	A,C,D,E	未知	９ばん　どうろ	9号道路		待译	
+B043-0034	0x1E02460	archive@0x1DD8000#43/var		16	A,C,D,E	未知	イワヤマトンネル	岩山隧道		待译	
+B043-0035	0x1E02471	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１０ばん　どうろ	10号道路		待译	
+B043-0036	0x1E02482	archive@0x1DD8000#43/var		12	A,C,D,E	未知	はつでんしょ	发电厂		待译	
+B043-0037	0x1E0248F	archive@0x1DD8000#43/var		12	A,C,D,E	未知	シオンタウン	紫苑镇		待译	
+B043-0038	0x1E0249C	archive@0x1DD8000#43/var		16	A,C,D,E	未知	シオンラジオとう	紫苑播音塔		待译	
+B043-0039	0x1E024AD	archive@0x1DD8000#43/var		14	A,C,D,E	未知	タマムシシティ	玉虹市		待译	
+B043-0040	0x1E024BC	archive@0x1DD8000#43/var		14	A,C,D,E	未知	ヤマブキシティ	金黄市		待译	
+B043-0041	0x1E024CB	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１１ばん　どうろ	11号道路		待译	
+B043-0042	0x1E024DC	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１２ばん　どうろ	12号道路		待译	
+B043-0043	0x1E024ED	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１３ばん　どうろ	13号道路		待译	
+B043-0044	0x1E024FE	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１４ばん　どうろ	14号道路		待译	
+B043-0045	0x1E0250F	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１５ばん　どうろ	15号道路		待译	
+B043-0046	0x1E02520	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１６ばん　どうろ	16号道路		待译	
+B043-0047	0x1E02531	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１７ばん　どうろ	17号道路		待译	
+B043-0048	0x1E02542	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１８ばん　どうろ	18号道路		待译	
+B043-0049	0x1E02553	archive@0x1DD8000#43/var		14	A,C,D,E	未知	セキチクシティ	浅红市		待译	
+B043-0050	0x1E02562	archive@0x1DD8000#43/var		18	A,C,D,E	未知	１９ばん　すいどう	19号水路		待译	
+B043-0051	0x1E02575	archive@0x1DD8000#43/var		18	A,C,D,E	未知	２０ばん　すいどう	20号水路		待译	
+B043-0052	0x1E02588	archive@0x1DD8000#43/var		10	A,C,D,E	未知	ふたごじま	双子岛		待译	
+B043-0053	0x1E02593	archive@0x1DD8000#43/var		10	A,C,D,E	未知	グレンじま	红莲岛		待译	
+B043-0054	0x1E0259E	archive@0x1DD8000#43/var		18	A,C,D,E	未知	２１ばん　すいどう	21号水路		待译	
+B043-0055	0x1E025B1	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２２ばん　どうろ	22号道路		待译	
+B043-0056	0x1E025C2	archive@0x1DD8000#43/var		18	A,C,D,E	未知	チャンピオンロード	冠军之路		待译	
+B043-0057	0x1E025D5	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２３ばん　どうろ	23号道路		待译	
+B043-0058	0x1E025E6	archive@0x1DD8000#43/var		16	A,C,D,E	未知	セキエイこうげん	石英高原		待译	
+B043-0059	0x1E025F7	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２６ばん　どうろ	26号道路		待译	
+B043-0060	0x1E02608	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２７ばん　どうろ	27号道路		待译	
+B043-0061	0x1E02619	archive@0x1DD8000#43/var		16	A,C,D,E	未知	トージョウのたき	都城瀑布		待译	
+B043-0062	0x1E0262A	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２８ばん　どうろ	28号道路		待译	
+B043-0063	0x1E0263B	archive@0x1DD8000#43/var		12	A,C,D,E	未知	マサラタウン	真新镇		待译	
+B043-0064	0x1E02648	archive@0x1DD8000#43/var		14	A,C,D,E	未知	１ばん　どうろ	1号道路		待译	
+B043-0065	0x1E02657	archive@0x1DD8000#43/var		12	A,C,D,E	未知	トキワシティ	常青市		待译	
+B043-0066	0x1E02664	archive@0x1DD8000#43/var		14	A,C,D,E	未知	２ばん　どうろ	2号道路		待译	
+B043-0067	0x1E02673	archive@0x1DD8000#43/var		10	A,C,D,E	未知	ニビシティ	深灰市		待译	
+B043-0068	0x1E0267E	archive@0x1DD8000#43/var		14	A,C,D,E	未知	３ばん　どうろ	3号道路		待译	
+B043-0069	0x1E0268D	archive@0x1DD8000#43/var		12	A,C,D,E	未知	おつきみやま	月见山		待译	
+B043-0070	0x1E0269A	archive@0x1DD8000#43/var		14	A,C,D,E	未知	４ばん　どうろ	4号道路		待译	
+B043-0071	0x1E026A9	archive@0x1DD8000#43/var		12	A,C,D,E	未知	ハナダシティ	华蓝市		待译	
+B043-0072	0x1E026B6	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２４ばん　どうろ	24号道路		待译	
+B043-0073	0x1E026C7	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２５ばん　どうろ	25号道路		待译	
+B043-0074	0x1E026D8	archive@0x1DD8000#43/var		14	A,C,D,E	未知	５ばん　どうろ	5号道路		待译	
+B043-0075	0x1E026E7	archive@0x1DD8000#43/var		10	A,C,D,E	未知	ちかつうろ	地下通道		待译	
+B043-0076	0x1E026F2	archive@0x1DD8000#43/var		14	A,C,D,E	未知	６ばん　どうろ	6号道路		待译	
+B043-0077	0x1E02701	archive@0x1DD8000#43/var		12	A,C,D,E	未知	ワカバタウン	若叶镇		待译	
+B043-0078	0x1E0270E	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２９ばん　どうろ	29号道路		待译	
+B043-0079	0x1E0271F	archive@0x1DD8000#43/var		12	A,C,D,E	未知	ヨシノシティ	吉花市		待译	
+B043-0080	0x1E0272C	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３０ばん　どうろ	30号道路		待译	
+B043-0081	0x1E0273D	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３１ばん　どうろ	31号道路		待译	
+B043-0082	0x1E0274E	archive@0x1DD8000#43/var		14	A,C,D,E	未知	キキョウシティ	桔梗市		待译	
+B043-0083	0x1E0275D	archive@0x1DD8000#43/var		16	A,C,D,E	未知	マダツボミのとう	喇叭芽之塔		待译	
+B043-0084	0x1E0276E	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３２ばん　どうろ	32号道路		待译	
+B043-0085	0x1E0277F	archive@0x1DD8000#43/var		14	A,C,D,E	未知	アルフのいせき	阿露福遗迹		待译	
+B043-0086	0x1E0278E	archive@0x1DD8000#43/var		18	A,C,D,E	未知	つながりのどうくつ	互连洞		待译	
+B043-0087	0x1E027A1	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３３ばん　どうろ	33号道路		待译	
+B043-0088	0x1E027B2	archive@0x1DD8000#43/var		12	A,C,D,E	未知	ヒワダタウン	桧皮镇		待译	
+B043-0089	0x1E027BF	archive@0x1DD8000#43/var		12	A,C,D,E	未知	ヤドンのいど	呆呆兽之井		待译	
+B043-0090	0x1E027CC	archive@0x1DD8000#43/var		12	A,C,D,E	未知	ウバメのもり	栎树林		待译	
+B043-0091	0x1E027D9	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３４ばん　どうろ	34号道路		待译	
+B043-0092	0x1E027EA	archive@0x1DD8000#43/var		12	A,C,D,E	未知	コガネシティ	满金市		待译	
+B043-0093	0x1E027F7	archive@0x1DD8000#43/var		10	A,C,D,E	未知	ラジオとう	播音塔		待译	
+B043-0094	0x1E02802	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３５ばん　どうろ	35号道路		待译	
+B043-0095	0x1E02813	archive@0x1DD8000#43/var		14	A,C,D,E	未知	しぜんこうえん	自然公园		待译	
+B043-0096	0x1E02822	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３６ばん　どうろ	36号道路		待译	
+B043-0097	0x1E02833	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３７ばん　どうろ	37号道路		待译	
+B043-0098	0x1E02844	archive@0x1DD8000#43/var		14	A,C,D,E	未知	エンジュシティ	缘朱市		待译	
+B043-0099	0x1E02853	archive@0x1DD8000#43/var		10	A,C,D,E	未知	スズのとう	铃铛塔		待译	
+B043-0100	0x1E0285E	archive@0x1DD8000#43/var		10	A,C,D,E	未知	やけたとう	烧焦塔		待译	
+B043-0101	0x1E02869	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３８ばん　どうろ	38号道路		待译	
+B043-0102	0x1E0287A	archive@0x1DD8000#43/var		16	A,C,D,E	未知	３９ばん　どうろ	39号道路		待译	
+B043-0103	0x1E0288B	archive@0x1DD8000#43/var		12	A,C,D,E	未知	アサギシティ	浅葱市		待译	
+B043-0104	0x1E02898	archive@0x1DD8000#43/var		16	A,C,D,E	未知	アサギのとうだい	浅葱灯塔		待译	
+B043-0105	0x1E028A9	archive@0x1DD8000#43/var		18	A,C,D,E	未知	４０ばん　すいどう	40号水路		待译	
+B043-0106	0x1E028BC	archive@0x1DD8000#43/var		12	A,C,D,E	未知	うずまきじま	漩涡岛		待译	
+B043-0107	0x1E028C9	archive@0x1DD8000#43/var		18	A,C,D,E	未知	４１ばん　すいどう	41号水路		待译	
+B043-0108	0x1E028DC	archive@0x1DD8000#43/var		12	A,C,D,E	未知	タンバシティ	湛蓝市		待译	
+B043-0109	0x1E028E9	archive@0x1DD8000#43/var		16	A,C,D,E	未知	４２ばん　どうろ	42号道路		待译	
+B043-0110	0x1E028FA	archive@0x1DD8000#43/var		12	A,C,D,E	未知	スリバチやま	雷钵山		待译	
+B043-0111	0x1E02907	archive@0x1DD8000#43/var		14	A,C,D,E	未知	チョウジタウン	卡吉镇		待译	
+B043-0112	0x1E02916	archive@0x1DD8000#43/var		16	A,C,D,E	未知	４３ばん　どうろ	43号道路		待译	
+B043-0113	0x1E02927	archive@0x1DD8000#43/var		16	A,C,D,E	未知	いかりのみずうみ	愤怒之湖		待译	
+B043-0114	0x1E02938	archive@0x1DD8000#43/var		16	A,C,D,E	未知	４４ばん　どうろ	44号道路		待译	
+B043-0115	0x1E02949	archive@0x1DD8000#43/var		16	A,C,D,E	未知	こおりのぬけみち	冰雪小径		待译	
+B043-0116	0x1E0295A	archive@0x1DD8000#43/var		12	A,C,D,E	未知	フスベシティ	烟墨市		待译	
+B043-0117	0x1E02967	archive@0x1DD8000#43/var		12	A,C,D,E	未知	りゅうのあな	龙穴		待译	
+B043-0118	0x1E02974	archive@0x1DD8000#43/var		16	A,C,D,E	未知	４５ばん　どうろ	45号道路		待译	
+B043-0119	0x1E02985	archive@0x1DD8000#43/var		18	A,C,D,E	未知	くらやみのほらあな	黑暗洞穴		待译	
+B043-0120	0x1E02998	archive@0x1DD8000#43/var		16	A,C,D,E	未知	４６ばん　どうろ	46号道路		待译	
+B043-0121	0x1E029A9	archive@0x1DD8000#43/var		12	A,C,D,E	未知	シロガネやま	白银山		待译	
+B043-0122	0x1E029B6	archive@0x1DD8000#43/var		6	A,C,D,E	未知	マサラ	真新		待译	
+B043-0123	0x1E029BD	archive@0x1DD8000#43/var		12	A,C,D,E	未知	１ばんどうろ	1号道路		待译	
+B043-0124	0x1E029CA	archive@0x1DD8000#43/var		6	A,C,D,E	未知	トキワ	常青		待译	
+B043-0125	0x1E029D1	archive@0x1DD8000#43/var		12	A,C,D,E	未知	２ばんどうろ	2号道路		待译	
+B043-0126	0x1E029DE	archive@0x1DD8000#43/var		12	A,C,D,E	未知	トキワのもり	常青森林		待译	
+B043-0127	0x1E029EB	archive@0x1DD8000#43/var		14	A,C,D,E	未知	ディグダのあな	地鼠洞穴		待译	
+B043-0128	0x1E029FA	archive@0x1DD8000#43/var		4	A,C,D,E	未知	ニビ	深灰		待译	
+B043-0129	0x1E029FF	archive@0x1DD8000#43/var		14	A,C,D,E	未知	３ばん　どうろ	3号道路		待译	
+B043-0130	0x1E02A0E	archive@0x1DD8000#43/var		12	A,C,D,E	未知	オツキミやま	月见山		待译	
+B043-0131	0x1E02A1B	archive@0x1DD8000#43/var		14	A,C,D,E	未知	４ばん　どうろ	4号道路		待译	
+B043-0132	0x1E02A2A	archive@0x1DD8000#43/var		6	A,C,D,E	未知	ハナダ	华蓝		待译	
+B043-0133	0x1E02A31	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２４ばん　どうろ	24号道路		待译	
+B043-0134	0x1E02A42	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２５ばん　どうろ	25号道路		待译	
+B043-0135	0x1E02A53	archive@0x1DD8000#43/var		16	A,C,D,E	未知	みさき　の　こや	海角小屋		待译	
+B043-0136	0x1E02A64	archive@0x1DD8000#43/var		14	A,C,D,E	未知	５ばん　どうろ	5号道路		待译	
+B043-0137	0x1E02A73	archive@0x1DD8000#43/var		14	A,C,D,E	未知	６ばん　どうろ	6号道路		待译	
+B043-0138	0x1E02A82	archive@0x1DD8000#43/var		6	A,C,D,E	未知	クチバ	枯叶		待译	
+B043-0139	0x1E02A89	archive@0x1DD8000#43/var		16	A,C,D,E	未知	サントアンヌごう	圣特安努号		待译	
+B043-0140	0x1E02A9A	archive@0x1DD8000#43/var		14	A,C,D,E	未知	９ばん　どうろ	9号道路		待译	
+B043-0141	0x1E02AA9	archive@0x1DD8000#43/var		16	A,C,D,E	未知	イワヤマトンネル	岩山隧道		待译	
+B043-0142	0x1E02ABA	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１０ばん　どうろ	10号道路		待译	
+B043-0143	0x1E02ACB	archive@0x1DD8000#43/var		6	A,C,D,E	未知	シオン	紫苑		待译	
+B043-0144	0x1E02AD2	archive@0x1DD8000#43/var		14	A,C,D,E	未知	ポケモンタワー	宝可梦塔		待译	
+B043-0145	0x1E02AE1	archive@0x1DD8000#43/var		14	A,C,D,E	未知	８ばん　どうろ	8号道路		待译	
+B043-0146	0x1E02AF0	archive@0x1DD8000#43/var		14	A,C,D,E	未知	７ばん　どうろ	7号道路		待译	
+B043-0147	0x1E02AFF	archive@0x1DD8000#43/var		8	A,C,D,E	未知	タマムシ	玉虹		待译	
+B043-0148	0x1E02B08	archive@0x1DD8000#43/var		8	A,C,D,E	未知	ヤマブキ	金黄		待译	
+B043-0149	0x1E02B11	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１１ばん　どうろ	11号道路		待译	
+B043-0150	0x1E02B22	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１２ばん　どうろ	12号道路		待译	
+B043-0151	0x1E02B33	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１３ばん　どうろ	13号道路		待译	
+B043-0152	0x1E02B44	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１４ばん　どうろ	14号道路		待译	
+B043-0153	0x1E02B55	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１５ばん　どうろ	15号道路		待译	
+B043-0154	0x1E02B66	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１６ばん　どうろ	16号道路		待译	
+B043-0155	0x1E02B77	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１７ばん　どうろ	17号道路		待译	
+B043-0156	0x1E02B88	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１８ばん　どうろ	18号道路		待译	
+B043-0157	0x1E02B99	archive@0x1DD8000#43/var		8	A,C,D,E	未知	セキチク	浅红		待译	
+B043-0158	0x1E02BA2	archive@0x1DD8000#43/var		14	A,C,D,E	未知	サファリゾーン	狩猎地带		待译	
+B043-0159	0x1E02BB1	archive@0x1DD8000#43/var		16	A,C,D,E	未知	１９ばんすいどう	19号水路		待译	
+B043-0160	0x1E02BC2	archive@0x1DD8000#43/var		10	A,C,D,E	未知	ふたごじま	双子岛		待译	
+B043-0161	0x1E02BCD	archive@0x1DD8000#43/var		18	A,C,D,E	未知	２０ばん　すいどう	20号水路		待译	
+B043-0162	0x1E02BE0	archive@0x1DD8000#43/var		6	A,C,D,E	未知	グレン	红莲		待译	
+B043-0163	0x1E02BE7	archive@0x1DD8000#43/var		18	A,C,D,E	未知	２１ばん　すいどう	21号水路		待译	
+B043-0164	0x1E02BFA	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２２ばん　どうろ	22号道路		待译	
+B043-0165	0x1E02C0B	archive@0x1DD8000#43/var		16	A,C,D,E	未知	２３ばん　どうろ	23号道路		待译	
+B043-0166	0x1E02C1C	archive@0x1DD8000#43/var		18	A,C,D,E	未知	チャンピオンロード	冠军之路		待译	
+B043-0167	0x1E02C2F	archive@0x1DD8000#43/var		8	A,C,D,E	未知	セキエイ	石英		待译	
+B043-0168	0x1E02C38	archive@0x1DD8000#43/var		18	A,C,D,E	未知	むじんはつでんしょ	无人发电厂		待译	
+B043-0169	0x1E02C4B	archive@0x1DD8000#43/var		4	A,C,D,E	未知	２Ｆ	２Ｆ		待译	
+B043-0170	0x1E02C50	archive@0x1DD8000#43/var		4	A,C,D,E	未知	３Ｆ	３Ｆ		待译	
+B043-0171	0x1E02C55	archive@0x1DD8000#43/var		4	A,C,D,E	未知	２Ｆ	２Ｆ		待译	
+B043-0172	0x1E02C5A	archive@0x1DD8000#43/var		4	A,C,D,E	未知	３Ｆ	３Ｆ		待译	
+B043-0173	0x1E02C5F	archive@0x1DD8000#43/var		4	A,C,D,E	未知	４Ｆ	４Ｆ		待译	
+B043-0174	0x1E02C64	archive@0x1DD8000#43/var		4	A,C,D,E	未知	５Ｆ	５Ｆ		待译	
+B043-0175	0x1E02C69	archive@0x1DD8000#43/var		4	A,C,D,E	未知	６Ｆ	６Ｆ		待译	
+B043-0176	0x1E02C6E	archive@0x1DD8000#43/var		4	A,C,D,E	未知	７Ｆ	７Ｆ		待译	
+B043-0177	0x1E02C73	archive@0x1DD8000#43/var		4	A,C,D,E	未知	８Ｆ	８Ｆ		待译	
+B043-0178	0x1E02C78	archive@0x1DD8000#43/var		4	A,C,D,E	未知	９Ｆ	９Ｆ		待译	
+B043-0179	0x1E02C7D	archive@0x1DD8000#43/var		4	A,C,D,E	未知	１Ｆ	１Ｆ		待译	
+B043-0180	0x1E02C82	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ１Ｆ  	Ｂ１Ｆ		待译	
+B043-0181	0x1E02C8B	archive@0x1DD8000#43/var		8	A,C,D,E	未知	ちじょう	地上		待译	
+B043-0182	0x1E02C94	archive@0x1DD8000#43/var		4	A,C,D,E	未知	ちか	地下		待译	
+B043-0183	0x1E02C99	archive@0x1DD8000#43/var		4	A,C,D,E	未知	１Ｆ	１Ｆ		待译	
+B043-0184	0x1E02C9E	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ１Ｆ  	Ｂ１Ｆ		待译	
+B043-0185	0x1E02CA7	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ２Ｆ  	Ｂ２Ｆ		待译	
+B043-0186	0x1E02CB0	archive@0x1DD8000#43/var		6	A,C,D,E	未知	Ｂ１Ｆ	Ｂ１Ｆ		待译	
+B043-0187	0x1E02CB7	archive@0x1DD8000#43/var		6	A,C,D,E	未知	Ｂ２Ｆ	Ｂ２Ｆ		待译	
+B043-0188	0x1E02CBE	archive@0x1DD8000#43/var		10	A,C,D,E	未知	１Ｆ〜２Ｆ	１Ｆ～２Ｆ		待译	
+B043-0189	0x1E02CC9	archive@0x1DD8000#43/var		8	A,C,D,E	未知	１Ｆおく	１Ｆ深处		待译	
+B043-0190	0x1E02CD2	archive@0x1DD8000#43/var		8	A,C,D,E	未知	２Ｆおく	２Ｆ深处		待译	
+B043-0191	0x1E02CDB	archive@0x1DD8000#43/var		6	A,C,D,E	未知	Ｂ１Ｆ	Ｂ１Ｆ		待译	
+B043-0192	0x1E02CE2	archive@0x1DD8000#43/var		4	A,C,D,E	未知	１Ｆ	１Ｆ		待译	
+B043-0193	0x1E02CE7	archive@0x1DD8000#43/var		6	A,C,D,E	未知	Ｂ１Ｆ	Ｂ１Ｆ		待译	
+B043-0194	0x1E02CEE	archive@0x1DD8000#43/var		6	A,C,D,E	未知	Ｂ２Ｆ	Ｂ２Ｆ		待译	
+B043-0195	0x1E02CF5	archive@0x1DD8000#43/var		6	A,C,D,E	未知	Ｂ２Ｆ	Ｂ２Ｆ		待译	
+B043-0196	0x1E02CFC	archive@0x1DD8000#43/var		6	A,C,D,E	未知	Ｂ３Ｆ	Ｂ３Ｆ		待译	
+B043-0197	0x1E02D03	archive@0x1DD8000#43/var		8	A,C,D,E	未知	(A) １Ｆ	Ａ区１Ｆ		待译	
+B043-0198	0x1E02D0C	archive@0x1DD8000#43/var		8	A,C,D,E	未知	(B) １Ｆ	Ｂ区１Ｆ		待译	
+B043-0199	0x1E02D15	archive@0x1DD8000#43/var		24	?	未知	１Ｆ・B1F・Ｂ２Ｆ・B３Ｆ			待译	
+B043-0200	0x1E02D2E	archive@0x1DD8000#43/var		10	A,C,D,E	未知	(D) Ｂ１Ｆ	Ｄ区Ｂ１Ｆ		待译	
+B043-0201	0x1E02D39	archive@0x1DD8000#43/var		8	A,C,D,E	未知	(E) １Ｆ	Ｅ区１Ｆ		待译	
+B043-0202	0x1E02D42	archive@0x1DD8000#43/var		20	A,C,D,E	未知	Ｂ１Ｆ（おおひろま）	Ｂ１Ｆ（大厅）		待译	
+B043-0203	0x1E02D57	archive@0x1DD8000#43/var		24	A,C,D,E	未知	Ｂ２Ｆ〜（たき）〜Ｂ４Ｆ	Ｂ２Ｆ～（瀑布）～Ｂ４Ｆ		待译	
+B043-0204	0x1E02D70	archive@0x1DD8000#43/var		22	A,C,D,E	未知	Ｂ４Ｆ（ルギアのへや）	Ｂ４Ｆ（洛奇亚的房间）		待译	
+B043-0205	0x1E02D87	archive@0x1DD8000#43/var		8	A,C,D,E	未知	いりぐち	入口		待译	
+B043-0206	0x1E02D90	archive@0x1DD8000#43/var		12	A,C,D,E	未知	どうくつ１Ｆ	洞窟１Ｆ		待译	
+B043-0207	0x1E02D9D	archive@0x1DD8000#43/var		18	A,C,D,E	未知	どうくつ１Ｆ〜２Ｆ	洞窟１Ｆ～２Ｆ		待译	
+B043-0208	0x1E02DB0	archive@0x1DD8000#43/var		16	A,C,D,E	未知	どうくつ２Ｆおく	洞窟２Ｆ深处		待译	
+B043-0209	0x1E02DC1	archive@0x1DD8000#43/var		18	A,C,D,E	未知	どうくつ２Ｆこべや	洞窟２Ｆ小房间		待译	
+B043-0210	0x1E02DD4	archive@0x1DD8000#43/var		20	A,C,D,E	未知	キキョウ・ヨシノがわ	桔梗・吉花一侧		待译	
+B043-0211	0x1E02DE9	archive@0x1DD8000#43/var		10	A,C,D,E	未知	フスベがわ	烟墨一侧		待译	
+B043-0212	0x1E02DF4	archive@0x1DD8000#43/var		16	A,C,D,E	未知	アサギのまちなか	浅葱市区		待译	
+B043-0213	0x1E02E05	archive@0x1DD8000#43/var		14	A,C,D,E	未知	アサギのみなと	浅葱港口		待译	
+B043-0214	0x1E02E14	archive@0x1DD8000#43/var		16	A,C,D,E	未知	クチバのまちなか	枯叶市区		待译	
+B043-0215	0x1E02E25	archive@0x1DD8000#43/var		14	A,C,D,E	未知	クチバのみなと	枯叶港口		待译	
+B043-0216	0x1E02E34	archive@0x1DD8000#43/var		4	A,C,D,E	未知	１Ｆ	１Ｆ		待译	
+B043-0217	0x1E02E39	archive@0x1DD8000#43/var		6	A,C,D,E	未知	Ｂ１Ｆ	Ｂ１Ｆ		待译	
+B043-0218	0x1E02E40	archive@0x1DD8000#43/var		16	A,C,D,E	未知	グレンのまちなか	红莲市区		待译	
+B043-0219	0x1E02E51	archive@0x1DD8000#43/var		22	A,C,D,E	未知	ポケモンやしき　１Ｆ  	宝可梦屋１Ｆ		待译	
+B043-0220	0x1E02E68	archive@0x1DD8000#43/var		22	A,C,D,E	未知	ポケモンやしき　２Ｆ  	宝可梦屋２Ｆ		待译	
+B043-0221	0x1E02E7F	archive@0x1DD8000#43/var		22	A,C,D,E	未知	ポケモンやしき　３Ｆ  	宝可梦屋３Ｆ		待译	
+B043-0222	0x1E02E96	archive@0x1DD8000#43/var		24	A,C,D,E	未知	ポケモンやしき　Ｂ１Ｆ  	宝可梦屋Ｂ１Ｆ		待译	
+B043-0223	0x1E02EAF	archive@0x1DD8000#43/var		8	A,C,D,E	未知	エリア１	区域１		待译	
+B043-0224	0x1E02EB8	archive@0x1DD8000#43/var		8	A,C,D,E	未知	エリア２	区域２		待译	
+B043-0225	0x1E02EC1	archive@0x1DD8000#43/var		8	A,C,D,E	未知	エリア３	区域３		待译	
+B043-0226	0x1E02ECA	archive@0x1DD8000#43/var		8	A,C,D,E	未知	ひろば　	广场		待译	
+B043-0227	0x1E02ED3	archive@0x1DD8000#43/var		6	A,C,D,E	未知	１Ｆ  	１Ｆ		待译	
+B043-0228	0x1E02EDA	archive@0x1DD8000#43/var		6	A,C,D,E	未知	２Ｆ  	２Ｆ		待译	
+B043-0229	0x1E02EE1	archive@0x1DD8000#43/var		6	A,C,D,E	未知	３Ｆ  	３Ｆ		待译	
+B043-0230	0x1E02EE8	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ２Ｆ  	Ｂ２Ｆ		待译	
+B043-0231	0x1E02EF1	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ１Ｆ  	Ｂ１Ｆ		待译	
+B043-0232	0x1E02EFA	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ２Ｆ  	Ｂ２Ｆ		待译	
+B043-0233	0x1E02F03	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ３Ｆ  	Ｂ３Ｆ		待译	
+B043-0234	0x1E02F0C	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ４Ｆ  	Ｂ４Ｆ		待译	
+B043-0235	0x1E02F15	archive@0x1DD8000#43/var		0	?	未知				待译	
+B043-0236	0x1E02F16	archive@0x1DD8000#43/var		6	A,C,D,E	未知	１Ｆ  	１Ｆ		待译	
+B043-0237	0x1E02F1D	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ１Ｆ  	Ｂ１Ｆ		待译	
+B043-0238	0x1E02F26	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ２Ｆ  	Ｂ２Ｆ		待译	
+B043-0239	0x1E02F2F	archive@0x1DD8000#43/var		0	?	未知				待译	
+B043-0240	0x1E02F30	archive@0x1DD8000#43/var		0	?	未知				待译	
+B043-0241	0x1E02F31	archive@0x1DD8000#43/var		8	A,C,D,E	未知	Ｂ１Ｆ  	Ｂ１Ｆ		待译	
+B043-0242	0x1E02F3A	archive@0x1DD8000#43/var		0	?	未知				待译	
+B043-0243	0x1E02F3B	archive@0x1DD8000#43/var		6	A,C,D,E	未知	１Ｆ  	１Ｆ		待译	
+B043-0244	0x1E02F42	archive@0x1DD8000#43/var		6	A,C,D,E	未知	ハナダ	华蓝		待译	
+B043-0245	0x1E02F49	archive@0x1DD8000#43/var		20	A,C,D,E	未知	ハナダのどうくつ１Ｆ	华蓝洞窟１Ｆ		待译	
+B043-0246	0x1E02F5E	archive@0x1DD8000#43/var		22	A,C,D,E	未知	ハナダのどうくつ２Ｆ  	华蓝洞窟２Ｆ		待译	
+B043-0247	0x1E02F75	archive@0x1DD8000#43/var		24	A,C,D,E	未知	ハナダのどうくつＢ１Ｆ  	华蓝洞窟Ｂ１Ｆ		待译	
+B043-0248	0x1E02F8E	archive@0x1DD8000#43/var		6	A,C,D,E	未知	３Ｆ  	３Ｆ		待译	
+B043-0249	0x1E02F95	archive@0x1DD8000#43/var		6	A,C,D,E	未知	４Ｆ  	４Ｆ		待译	
+B043-0250	0x1E02F9C	archive@0x1DD8000#43/var		6	A,C,D,E	未知	５Ｆ  	５Ｆ		待译	
+B043-0251	0x1E02FA3	archive@0x1DD8000#43/var		6	A,C,D,E	未知	６Ｆ  	６Ｆ		待译	
+B043-0252	0x1E02FAA	archive@0x1DD8000#43/var		6	A,C,D,E	未知	７Ｆ  	７Ｆ		待译	

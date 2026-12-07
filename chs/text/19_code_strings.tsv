@@ -1,0 +1,807 @@
+id	rom_offset	container	capacity_bytes	orig_bytes	font	confidence	orig	zh	note	status	raw_hex_if_not_lossless
+C00000	0x003998A	rom:main text segment	4	4	?	未知	姜腓			待译	
+C00001	0x004C2BA	rom:main text segment	4	4	?	未知	寞З			待译	
+C00002	0x004C69E	rom:main text segment	4	4	?	未知	寞К			待译	
+C00003	0x0099860	rom:main text segment	156	156	?	未知	　　　　　ガギグゲゴザジズゼゾダヂヅデド　　　　　バビブボ　　　　　　　　　がぎぐげござじずぜぞだぢづでど　　　　　ばびぶべぼ　パピプポぱぴぷぺぽ　　　　　			待译	
+C00004	0x009A899	rom:main text segment	8	7	?	未知	UΧY軻8			待译	
+C00005	0x009A8AF	rom:main text segment	8	8	?	未知	U偶Y軻8$			待译	
+C00006	0x00B5A68	rom:fragment4	23	20	?	未知	不正なメニューです。			待译	
+C00007	0x00B7248	rom:fragment5	7	6	?	未知	タカオ			待译	
+C00008	0x00B7250	rom:fragment5	19	18	?	未知	まっかなじゅうたん			待译	
+C00009	0x00CB454	rom:fragment7	45	37	?	未知	"名前[%s] 親の名前[%s] ID%d color%08x
+"			待译	
+C00010	0x00D52A8	rom:fragment9	216	216	?	未知	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや　ゆ　よらりるれろわをん!+!,ぁぃぅぇぉゃゅょっ。アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフへホマミムメモヤ　ユ　ヨラりルレロワヲン			待译	
+C00011	0x00D5383	rom:fragment9	49	49	?	未知	@ァィゥェォャュョッー１２３４５６７８９０？！×．			待译	
+C00012	0x00D53B8	rom:fragment9	107	104	?	未知	かきくけこさしすせそたちつてとはひふへほカキクケコサシスセソタチツテトハヒフヘホはひふへほハヒフヘホNone			待译	
+C00013	0x015E17C	rom:fragment25	14	12	?	未知	縮麺ROOMro_c			待译	
+C00014	0x015E558	rom:fragment25	14	12	?	未知	縮麺ROOMro_c			待译	
+C00015	0x015E934	rom:fragment25	14	12	?	未知	縮麺ROOMro_c			待译	
+C00016	0x015ED10	rom:fragment25	14	12	?	未知	縮麺ROOMro_c			待译	
+C00017	0x017A9CC	rom:fragment31	7	6	?	未知	&旧潮X			待译	
+C00018	0x01BA9AC	rom:fragment32	19	16	?	未知	"%s のロード開始
+"			待译	
+C00019	0x01BA9C0	rom:fragment32	19	16	?	未知	"%s のロード終了
+"			待译	
+C00020	0x01BA9D4	rom:fragment32	31	28	?	未知	"%s のエフェクトのセット開始
+"			待译	
+C00021	0x01BA9F4	rom:fragment32	31	28	?	未知	"%s のエフェクトのセット終了
+"			待译	
+C00022	0x01BAA30	rom:fragment32	19	16	?	未知	"%s の鳴き声開始
+"			待译	
+C00023	0x01BAA44	rom:fragment32	19	16	?	未知	"%s の鳴き声終了
+"			待译	
+C00024	0x01BE1F0	rom:fragment33	18	8	?	未知	>L麺>L麺			待译	
+C00025	0x01CB900	rom:fragment34	27	24	?	未知	"%s にバグ技（%d）発見！
+"			待译	
+C00026	0x01D1220	rom:fragment36	244	244	?	未知	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよ　　らりるれろわをん!+!,ゃゅょっ　ー！？。．アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフへホマミムメモヤユヨ　　ラりルレロワヲン　　ャュョッ　ァィゥェォ×／			待译	
+C00027	0x01D1330	rom:fragment36	114	100	?	未知	かきくけこさしすせそたちつてとはひふへほカキクケコサシスセソタチツテトハヒフヘホはひふへほハヒフヘホ			待译	
+C00028	0x01DCA30	rom:fragment39	31	24	?	未知	"%s にバグ技（%d）発見！
+"			待译	
+C00029	0x01E2BC0	rom:fragment40	7	6	?	未知	"
+道具
+"			待译	
+C00030	0x01E2BD8	rom:fragment40	11	8	?	未知	"
+装飾品
+"			待译	
+C00031	0x01E2BF4	rom:fragment40	27	24	?	未知	"持っている装飾品%2d  %s
+"			待译	
+C00032	0x01E2C10	rom:fragment40	27	25	?	未知	"セーブ開始 : カウンタ %d
+"			待译	
+C00033	0x01E2C2C	rom:fragment40	31	31	?	未知	"プレイヤーは %s を手にいれた！
+"			待译	
+C00034	0x01E2C4C	rom:fragment40	27	27	?	未知	"女の子は %s を手にいれた！
+"			待译	
+C00035	0x01E2C68	rom:fragment40	41	28	?	未知	"セーブ終了 %d : カウンタ %d
+"			待译	
+C00036	0x01E52B0	rom:fragment41	15	12	C,D,E	未知	(にちようび)	(SUN)		待译	
+C00037	0x01E52C0	rom:fragment41	15	12	C,D,E	未知	(げつようび)	(MON)		待译	
+C00038	0x01E52D0	rom:fragment41	11	10	C,D,E	未知	(かようび)	(TUE)		待译	
+C00039	0x01E52DC	rom:fragment41	15	12	C,D,E	未知	(すいようび)	(WED)		待译	
+C00040	0x01E52EC	rom:fragment41	15	12	C,D,E	未知	(もくようび)	(THU)		待译	
+C00041	0x01E52FC	rom:fragment41	15	12	C,D,E	未知	(きんようび)	(FRI)		待译	
+C00042	0x01E530C	rom:fragment41	11	10	C,D,E	未知	(どようび)	(SAT)		待译	
+C00043	0x01E5318	rom:fragment41	19	16	C,D,E	未知	とけいエディター	Clock Editor		待译	
+C00044	0x01E532C	rom:fragment41	43	43	D	未知	Aボタン・・・けってい   Bボタン・・・もどる	A Button...Set      B Button...Back		待译	
+C00045	0x01E5358	rom:fragment41	35	34	D	未知	Sボタン・・・ひにちをMAX(%d)にする	Start...Set days to MAX(%d)		待译	
+C00046	0x01E537C	rom:fragment41	35	34	D	未知	2コンのSボタン・・・とけいをこわす	Pad 2 Start...Break clock		待译	
+C00047	0x01E53A0	rom:fragment41	31	30	D	未知	エディットできるのは、１コンの	Only the clock of Gold, Silver		待译	
+C00048	0x01E53C0	rom:fragment41	39	36	D	未知	きんぎんクリスタルのとけいのみです。	and Crystal in Pad 1 can be edited.		待译	
+C00049	0x01E53E8	rom:fragment41	19	18	C,D,E	未知	このカートリッジは	This Game Pak's		待译	
+C00050	0x01E53FC	rom:fragment41	23	22	C,D,E	未知	とけいがこわれています	clock is broken.		待译	
+C00051	0x01E5414	rom:fragment41	7	6	C,D,E	未知	ひにち	Day		待译	
+C00052	0x01E541C	rom:fragment41	7	6	C,D,E	未知	じかん	Hour		待译	
+C00053	0x01E5424	rom:fragment41	7	4	C,D,E	未知	ふん	Min		待译	
+C00054	0x01E542C	rom:fragment41	7	6	C,D,E	未知	びょう	Sec		待译	
+C00055	0x01E6220	rom:fragment42	19	18	C,D,E	未知	アイテムエディター	Item Editor		待译	
+C00056	0x01E6234	rom:fragment42	39	38	D	未知	メタルケース、カラーケースのアイテムを	Fills the items in the Metal Case		待译	
+C00057	0x01E625C	rom:fragment42	39	36	D	未知	まんたんにします。いまあるアイテムは	and Color Case. Current items		待译	
+C00058	0x01E6284	rom:fragment42	43	40	D	未知	きえてしまうので、ちゅういしてください。	will be deleted. Be careful.		待译	
+C00059	0x01E62B0	rom:fragment42	39	39	D	未知	Sボタン・・・やる   Bボタン・・・もどる	Start...Do      B Button...Exit		待译	
+C00060	0x01E62D8	rom:fragment42	35	32	D	未知	１コンのGBパックにカートリッジを	Needs a Game Pak in Pad 1's		待译	
+C00061	0x01E62FC	rom:fragment42	31	30	D	未知	さしていないと、うごきません。	Transfer Pak.		待译	
+C00062	0x01E631C	rom:fragment42	23	22	C,D,E	未知	メタルケースのアイテム	Metal Case items		待译	
+C00063	0x01E6334	rom:fragment42	23	22	C,D,E	未知	カラーケースのアイテム	Color Case items		待译	
+C00064	0x025B8C6	rom:fragment49	4	4	?	未知	斈腓			待译	
+C00065	0x0296A90	rom:fragment53	11	8	?	未知	R:もどる			待译	
+C00066	0x0296AA8	rom:fragment53	11	11	?	未知	ぼうのいち:			待译	
+C00067	0x0296AB8	rom:fragment53	15	13	?	未知	ぼうのながさ:			待译	
+C00068	0x0296ACC	rom:fragment53	15	13	?	未知	タイムレート:			待译	
+C00069	0x0296AE4	rom:fragment53	15	13	?	未知	はさむはやさ:			待译	
+C00070	0x0296AF8	rom:fragment53	15	15	?	未知	プレーかいすう:			待译	
+C00071	0x0296B0C	rom:fragment53	19	19	?	未知	いどうオブジェクト:			待译	
+C00072	0x0296B20	rom:fragment53	7	4	?	未知	なし			待译	
+C00073	0x0296B28	rom:fragment53	7	6	?	未知	カメラ			待译	
+C00074	0x0296B30	rom:fragment53	15	12	?	未知	キャラクター			待译	
+C00075	0x0296B40	rom:fragment53	19	19	?	未知	エフェクトスケール:			待译	
+C00076	0x0296B5C	rom:fragment53	15	13	?	未知	ゲームタイプ:			待译	
+C00077	0x0296B6C	rom:fragment53	11	8	?	未知	ノーマル			待译	
+C00078	0x0296B78	rom:fragment53	15	12	?	未知	ながさへんか			待译	
+C00079	0x0296B88	rom:fragment53	11	8	?	未知	げきちか			待译	
+C00080	0x0296B94	rom:fragment53	11	10	?	未知	ねらいうち			待译	
+C00081	0x0296BA0	rom:fragment53	15	15	?	未知	かいてんタイプ:			待译	
+C00082	0x0296BB0	rom:fragment53	11	8	?	未知	へんこう			待译	
+C00083	0x0296BBC	rom:fragment53	11	10	?	未知	つうじょう			待译	
+C00084	0x0296BC8	rom:fragment53	19	17	?	未知	かいてんパラメタ:			待译	
+C00085	0x0296BDC	rom:fragment53	11	11	?	未知	ミス(%0.1f)			待译	
+C00086	0x0296BE8	rom:fragment53	15	13	?	未知	カット(%0.1f)			待译	
+C00087	0x0296BF8	rom:fragment53	19	17	?	未知	らっかタイミング:			待译	
+C00088	0x0296C0C	rom:fragment53	11	8	?	未知	ランダム			待译	
+C00089	0x0296C18	rom:fragment53	11	8	?	未知	せいせい			待译	
+C00090	0x0296C24	rom:fragment53	15	13	?	未知	ぶんかつすう:			待译	
+C00091	0x0296C38	rom:fragment53	15	12	?	未知	レベルアップ			待译	
+C00092	0x02A0950	rom:fragment54	11	8	?	未知	R:もどる			待译	
+C00093	0x02A095C	rom:fragment54	19	19	?	未知	しゅうりょうスコア:			待译	
+C00094	0x02A0974	rom:fragment54	19	19	?	未知	にゅうりょくボタン:			待译	
+C00095	0x02A0988	rom:fragment54	11	10	?	未知	J+ABくべつ			待译	
+C00096	0x02A0994	rom:fragment54	15	14	?	未知	J+ABきょうつう			待译	
+C00097	0x02A09A4	rom:fragment54	7	7	?	未知	Cボタン			待译	
+C00098	0x02A09AC	rom:fragment54	15	15	?	未知	ランダムタイプ:			待译	
+C00099	0x02A09BC	rom:fragment54	11	8	?	未知	せいせい			待译	
+C00100	0x02A09C8	rom:fragment54	11	8	?	未知	パターン			待译	
+C00101	0x02A09D4	rom:fragment54	15	15	?	未知	かさなりじかん:			待译	
+C00102	0x02A09E8	rom:fragment54	15	15	?	未知	デモまちじかん:			待译	
+C00103	0x02A09FC	rom:fragment54	15	15	?	未知	きりかえじかん:			待译	
+C00104	0x02A0A10	rom:fragment54	19	19	?	未知	ピカチュウスケール:			待译	
+C00105	0x02A0A2C	rom:fragment54	19	19	?	未知	ミスアニメーション:			待译	
+C00106	0x02A0A40	rom:fragment54	11	10	?	未知	ほかんあり			待译	
+C00107	0x02A0A4C	rom:fragment54	11	10	?	未知	ほかんなし			待译	
+C00108	0x02A0A58	rom:fragment54	15	15	?	未知	いどうオブジェ:			待译	
+C00109	0x02A0A68	rom:fragment54	7	4	?	未知	なし			待译	
+C00110	0x02A0A70	rom:fragment54	11	10	?	未知	カメラいち			待译	
+C00111	0x02A0A7C	rom:fragment54	19	18	?	未知	カメラちゅうしてん			待译	
+C00112	0x02A8D32	rom:fragment55	8	8	?	未知	B《(呈(A			待译	
+C00113	0x02AE758	rom:fragment55	7	7	?	未知	マップ:			待译	
+C00114	0x02AE760	rom:fragment55	11	8	?	未知	ランダム			待译	
+C00115	0x02AE76C	rom:fragment55	11	8	?	未知	せってい			待译	
+C00116	0x02AE7DC	rom:fragment55	19	19	?	未知	オムナイトスケール:			待译	
+C00117	0x02AE7F8	rom:fragment55	19	17	?	未知	オートスクロール:			待译	
+C00118	0x02AE80C	rom:fragment55	7	4	?	未知	あり			待译	
+C00119	0x02AE814	rom:fragment55	7	4	?	未知	なし			待译	
+C00120	0x02AE81C	rom:fragment55	27	24	?	未知	トゲピーのはやさ(たて）:			待译	
+C00121	0x02AE840	rom:fragment55	27	25	?	未知	トゲピーのはやさ（よこ）:			待译	
+C00122	0x02AE864	rom:fragment55	19	17	?	未知	トラップへんこう:			待译	
+C00123	0x02AE878	rom:fragment55	7	4	?	未知	あり			待译	
+C00124	0x02AE880	rom:fragment55	7	4	?	未知	なし			待译	
+C00125	0x02AE888	rom:fragment55	19	19	?	未知	いどうオブジェクト:			待译	
+C00126	0x02AE89C	rom:fragment55	7	4	?	未知	なし			待译	
+C00127	0x02AE8A4	rom:fragment55	7	6	?	未知	カメラ			待译	
+C00128	0x02AE8AC	rom:fragment55	15	12	?	未知	キャラクター			待译	
+C00129	0x02AE8BC	rom:fragment55	23	22	?	未知	yオブジェクトかんかく:			待译	
+C00130	0x02AE8DC	rom:fragment55	19	17	?	未知	ころがりブレーキ:			待译	
+C00131	0x02AE8F0	rom:fragment55	7	4	?	未知	なし			待译	
+C00132	0x02AE8F8	rom:fragment55	7	4	?	未知	あり			待译	
+C00133	0x02AE900	rom:fragment55	15	15	?	未知	ころがりタイプ:			待译	
+C00134	0x02AE910	rom:fragment55	11	10	?	未知	つうじょう			待译	
+C00135	0x02AE91C	rom:fragment55	11	10	?	未知	CPUプレイ:			待译	
+C00136	0x02AE928	rom:fragment55	7	4	?	未知	あり			待译	
+C00137	0x02B9710	rom:fragment56	11	8	?	未知	R:もどる			待译	
+C00138	0x02B971C	rom:fragment56	11	8	?	未知	カメラZ:			待译	
+C00139	0x02B9730	rom:fragment56	15	14	?	未知	らっかかそくど			待译	
+C00140	0x02B9748	rom:fragment56	15	15	?	未知	びりりけしりつ:			待译	
+C00141	0x02B975C	rom:fragment56	15	15	?	未知	きほんかんかく:			待译	
+C00142	0x02B9774	rom:fragment56	19	17	?	未知	ビリリかいひりつ:			待译	
+C00143	0x02B978C	rom:fragment56	11	11	?	未知	しぶきいち:			待译	
+C00144	0x02B979C	rom:fragment56	19	19	?	未知	しぶきいち（ミス）:			待译	
+C00145	0x02B97B4	rom:fragment56	15	15	?	未知	キャッチはんい:			待译	
+C00146	0x02B97C8	rom:fragment56	23	21	?	未知	ほかんアニメーション:			待译	
+C00147	0x02B97E0	rom:fragment56	7	4	?	未知	なし			待译	
+C00148	0x02B97E8	rom:fragment56	7	4	?	未知	あり			待译	
+C00149	0x02B97F0	rom:fragment56	15	15	?	未知	らっかパターン:			待译	
+C00150	0x02B9800	rom:fragment56	11	10	?	未知	ぜんもうら			待译	
+C00151	0x02B980C	rom:fragment56	11	8	?	未知	ランダム			待译	
+C00152	0x02B9818	rom:fragment56	15	15	?	未知	らっかかんかく:			待译	
+C00153	0x02B9830	rom:fragment56	7	5	?	未知	いち:			待译	
+C00154	0x02B983C	rom:fragment56	19	17	?	未知	ぱたーんかんかく:			待译	
+C00155	0x0335C2A	rom:fragment65	4	4	?	未知	帚腓			待译	
+C00156	0x0335D8A	rom:fragment65	4	4	?	未知	帚膂			待译	
+C00157	0x033F6C6	rom:fragment67	4	4	?	未知	姜膂			待译	
+C00158	0x034E5C4	rom:fragment67	7	6	?	未知	@l麺騨			待译	
+C00159	0x035B2EC	rom:fragment69	27	26	D	未知	データをロムにセーブします	Save data on ROM		待译	
+C00160	0x035B370	rom:fragment69	7	6	C,D,E	未知	いいえ	No		待译	
+C00161	0x035B378	rom:fragment69	7	4	C,D,E	未知	はい	Yes		待译	
+C00162	0x035B380	rom:fragment69	15	14	C,D,E	未知	ばんごうじゅん	By number		待译	
+C00163	0x035B390	rom:fragment69	19	16	C,D,E	未知	あいうえおじゅん	By name		待译	
+C00164	0x035B3B0	rom:fragment69	23	21	D	未知	<TEX,5>モードきりかえ	<TEX,5>Mode		待译	
+C00165	0x035B3C8	rom:fragment69	19	16	C,D,E	未知	ポケモンせんたく	Select POKeMON		待译	
+C00166	0x035B3DC	rom:fragment69	15	14	C,D,E	未知	アニメーション	Animation		待译	
+C00167	0x035B3EC	rom:fragment69	19	16	C,D,E	未知	テクスチャアニメ	Texture Anim		待译	
+C00168	0x035B400	rom:fragment69	27	26	D	未知	ポケモンバッファのチェック	Check Poke-Buffer		待译	
+C00169	0x035B41C	rom:fragment69	11	8	C,D,E	未知	しきそう	Hue		待译	
+C00170	0x035B428	rom:fragment69	7	4	C,D,E	未知	きど	Light		待译	
+C00171	0x035B430	rom:fragment69	7	6	C,D,E	未知	さいど	Sat.		待译	
+C00172	0x035B438	rom:fragment69	7	4	C,D,E	未知	かげ	Shadow		待译	
+C00173	0x035B440	rom:fragment69	11	8	C,D,E	未知	アルファ	Alpha		待译	
+C00174	0x035B44C	rom:fragment69	23	20	C,D,E	未知	かんきょうマッピング	Env Mapping		待译	
+C00175	0x035B464	rom:fragment69	15	12	C,D,E	未知	レアポケモン	Rare POKeMON		待译	
+C00176	0x035B474	rom:fragment69	11	8	C,D,E	未知	サブＩＤ	Sub ID		待译	
+C00177	0x035B498	rom:fragment69	15	12	C,D,E	未知	キーフレーム	Keyframe		待译	
+C00178	0x035B4B4	rom:fragment69	19	16	C,D,E	未知	<TEX,0> ノーマル	<TEX,0> Normal		待译	
+C00179	0x035B4C8	rom:fragment69	19	16	C,D,E	未知	<TEX,3> リピート	<TEX,3> Repeat		待译	
+C00180	0x035B4DC	rom:fragment69	15	14	C,D,E	未知	<TEX,5> こうご	<TEX,5> Alt.		待译	
+C00181	0x035B4EC	rom:fragment69	19	16	C,D,E	未知	<TEX,8> いっしょ	<TEX,8> Sync		待译	
+C00182	0x035B500	rom:fragment69	19	18	D	未知	<TEX,0> こまおくり	<TEX,0> Step		待译	
+C00183	0x035B52C	rom:fragment69	23	22	D	未知	ごうけい %d : %s : %dK	Total %d : %s : %dK		待译	
+C00184	0x035B544	rom:fragment69	23	20	D	未知	モデル %d : %s : %dK	Model %d : %s : %dK		待译	
+C00185	0x035B55C	rom:fragment69	23	20	D	未知	アニメ %d : %s : %dK	Anim %d : %s : %dK		待译	
+C00186	0x035B578	rom:fragment69	15	13	C,D,E	未知	さいしょう%3d	Min %3d		待译	
+C00187	0x035B588	rom:fragment69	15	12	C,D,E	未知	さいだい %3d	Max %3d		待译	
+C00188	0x035B598	rom:fragment69	27	27	D	未知	<TEX,3>さいしょうちのセット	<TEX,3>Set minimum		待译	
+C00189	0x035B5B4	rom:fragment69	27	25	D	未知	<TEX,5>さいだいちのセット	<TEX,5>Set maximum		待译	
+C00190	0x035B5D0	rom:fragment69	35	33	D	未知	<TEX,0>レアポケモンのいろをセット	<TEX,0>Set rare colors		待译	
+C00191	0x035B60C	rom:fragment69	23	20	D	未知	<TEX,3>X-Zのきりかえ	<TEX,3>X-Z switch		待译	
+C00192	0x035B624	rom:fragment69	35	33	D	未知	<TEX,0>ぜんデータをロムにかきこむ	<TEX,0>Write all to ROM		待译	
+C00193	0x035B648	rom:fragment69	23	20	C,D,E	未知	ちょうせいできません	Can't adjust		待译	
+C00194	0x035B66C	rom:fragment69	11	11	C,D,E	未知	しきそう%3d	Hue %3d		待译	
+C00195	0x035B678	rom:fragment69	11	9	C,D,E	未知	きど  %3d	Lit %3d		待译	
+C00196	0x035B684	rom:fragment69	11	10	C,D,E	未知	さいど %3d	Sat %3d		待译	
+C00197	0x035B694	rom:fragment69	11	11	C,D,E	未知	モデル %3dK	Mdl %3dK		待译	
+C00198	0x035B6A0	rom:fragment69	11	11	C,D,E	未知	アニメ %3dK	Anm %3dK		待译	
+C00199	0x035B6AC	rom:fragment69	51	51	D	未知	<COL1,PUSH,255,0,0,255>ごうけい %3dK/%3dK<COL1,POP>	<COL1,PUSH,255,0,0,255>Total %3dK/%3dK<COL1,POP>		待译	
+C00200	0x035B6E0	rom:fragment69	19	18	D	未知	ごうけい %3dK/%3dK	Total %3dK/%3dK		待译	
+C00201	0x035B6F4	rom:fragment69	27	27	D	未知	<TEX,7>メッセージのオンオフ	<TEX,7>Message on/off		待译	
+C00202	0x035D290	rom:fragment70	23	21	C,D,E	未知	スクリーン ビューワー	Screen Viewer		待译	
+C00203	0x035D2A8	rom:fragment70	23	21	C,D,E	未知	スクリーンばんごう:%d	Screen No.:%d		待译	
+C00204	0x035D2C0	rom:fragment70	34	17	C,D,E	未知	オフセット:%d, %d	Offset:%d, %d		待译	
+C00205	0x035E33C	rom:fragment71	15	12	C,D,E	未知	フィールド：	Field:		待译	
+C00206	0x0364BC0	rom:fragment75	11	10	C,D,E	未知	モデル %dK	Model %dK		待译	
+C00207	0x0364BCC	rom:fragment75	11	10	C,D,E	未知	アニメ %dK	Anim %dK		待译	
+C00208	0x0367423	rom:fragment76	32	17	C,D,E	未知	 エースがせんとう	 Ace leads		待译	
+C00209	0x0367453	rom:fragment76	32	17	C,D,E	未知	@エントリーはんい	@Entry range		待译	
+C00210	0x03674B4	rom:fragment76	31	13	C,D,E	未知	ポケ1せんとう	Poke1 leads		待译	
+C00211	0x03674E4	rom:fragment76	31	16	C,D,E	未知	ランダムこうげき	Random attack		待译	
+C00212	0x0367514	rom:fragment76	31	13	C,D,E	未知	わざ1をつかう	Use move 1		待译	
+C00213	0x0367544	rom:fragment76	31	18	C,D,E	未知	じゃくてんけいえん	Avoid weakness		待译	
+C00214	0x0367574	rom:fragment76	31	14	C,D,E	未知	エースせんたく	Pick ace		待译	
+C00215	0x03675A4	rom:fragment76	31	20	C,D,E	未知	ラスポケしゅつじょう	Last POKe out		待译	
+C00216	0x03675D4	rom:fragment76	31	17	C,D,E	未知	3すくみエントリー	3-way entry		待译	
+C00217	0x0367604	rom:fragment76	31	18	C,D,E	未知	あいてのわざをみる	See foe moves		待译	
+C00218	0x0367634	rom:fragment76	31	20	C,D,E	未知	ひっちゅうをこうりょ	Weigh accuracy		待译	
+C00219	0x03676A4	rom:fragment76	7	7	C,D,E	未知	なし(1)	No(1)		待译	
+C00220	0x03676AC	rom:fragment76	7	7	C,D,E	未知	あり(0)	Yes(0)		待译	
+C00221	0x03676C4	rom:fragment76	7	7	C,D,E	未知	なし(0)	No(0)		待译	
+C00222	0x03676CC	rom:fragment76	7	7	C,D,E	未知	あり(1)	Yes(1)		待译	
+C00223	0x03676D4	rom:fragment76	19	16	C,D,E	未知	えーあいつく〜る	AI Maker		待译	
+C00224	0x036B628	rom:fragment77	11	4	C,D,E	未知	あか	Red		待译	
+C00225	0x036B634	rom:fragment77	11	6	C,D,E	未知	みどり	Green		待译	
+C00226	0x036B640	rom:fragment77	11	4	C,D,E	未知	あお	Blue		待译	
+C00227	0x036B64C	rom:fragment77	11	6	C,D,E	未知	きいろ	Yellow		待译	
+C00228	0x036B658	rom:fragment77	11	4	C,D,E	未知	きん	Gold		待译	
+C00229	0x036B664	rom:fragment77	11	4	C,D,E	未知	ぎん	Silver		待译	
+C00230	0x036B670	rom:fragment77	13	10	C,D,E	未知	クリスタル	Crystal		待译	
+C00231	0x036B98C	rom:fragment77	216	216	?	未知	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや　ゆ　よらりるれろわをん!+!,ぁぃぅぇぉゃゅょっ。アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフへホマミムメモヤ　ユ　ヨラりルレロワヲン			待译	
+C00232	0x036BA67	rom:fragment77	49	49	?	未知	@ァィゥェォャュョッー１２３４５６７８９０？！×．			待译	
+C00233	0x036BA9C	rom:fragment77	111	110	?	未知	かきくけこさしすせそたちつてとはひふへほカキクケコサシスセソタチツテトハヒフヘホはひふへほハヒフヘホにちようび			待译	
+C00234	0x036BB0C	rom:fragment77	11	10	C,D,E	未知	げつようび	Monday		待译	
+C00235	0x036BB18	rom:fragment77	11	8	C,D,E	未知	かようび	Tuesday		待译	
+C00236	0x036BB24	rom:fragment77	11	10	C,D,E	未知	すいようび	Wednesday		待译	
+C00237	0x036BB30	rom:fragment77	11	10	C,D,E	未知	もくようび	Thursday		待译	
+C00238	0x036BB3C	rom:fragment77	11	10	C,D,E	未知	きんようび	Friday		待译	
+C00239	0x036BB48	rom:fragment77	23	8	C,D,E	未知	どようび	Saturday		待译	
+C00240	0x036BBF0	rom:fragment77	7	6	C,D,E	未知	てもち	Party		待译	
+C00241	0x036BBF8	rom:fragment77	7	4	C,D,E	未知	なし	None		待译	
+C00242	0x036BC18	rom:fragment77	19	16	C,D,E	未知	ポケモンつく〜る	POKeMON Maker		待译	
+C00243	0x036BC2C	rom:fragment77	15	12	C,D,E	未知	おためしばん	Trial ver.		待译	
+C00244	0x036BC3C	rom:fragment77	39	38	D	未知	%sの%dばんめのポケモンへんしゅうちゅう	Editing %s POKeMON #%d		待译	
+C00245	0x036BC64	rom:fragment77	7	6	C,D,E	未知	てもち	Party		待译	
+C00246	0x036BC6C	rom:fragment77	15	15	C,D,E	未知	カートリッジ:%s	Game Pak:%s		待译	
+C00247	0x036E6C0	rom:fragment78	11	10	C,D,E	未知	SRAMいじり	SRAM Edit		待译	
+C00248	0x0372679	rom:fragment79	6	5	?	未知	胆!登			待译	
+C00249	0x0372809	rom:fragment79	6	5	?	未知	胆!杜			待译	
+C00250	0x0372969	rom:fragment79	6	5	?	未知	胆!杜			待译	
+C00251	0x037BDF6	rom:fragment79	4	4	?	未知	姜腆			待译	
+C00252	0x037DBE2	rom:fragment79	4	4	?	未知	姜膂			待译	
+C00253	0x03919CE	rom:fragment79	4	4	?	未知	姜胼			待译	
+C00254	0x0391C22	rom:fragment79	4	4	?	未知	姜К			待译	
+C00255	0x03CAA66	rom:fragment79	4	4	?	未知	堯念			待译	
+C00256	0x03F2D4C	rom:fragment79	9	8	?	未知	>L麺=L麺			待译	
+C00257	0x03F2D68	rom:fragment79	11	8	?	未知	>L麺=L麺			待译	
+C00258	0x03F816C	rom:fragment79	11	10	?	未知	ステータス			待译	
+C00259	0x03F8178	rom:fragment79	7	6	?	未知	コウリ			待译	
+C00260	0x03F8180	rom:fragment79	7	6	?	未知	ホロビ			待译	
+C00261	0x03F8188	rom:fragment79	7	6	?	未知	ネムリ			待译	
+C00262	0x03F8190	rom:fragment79	7	4	?	未知	ドク			待译	
+C00263	0x03F8198	rom:fragment79	11	8	?	未知	コンラン			待译	
+C00264	0x03F81A4	rom:fragment79	11	8	?	未知	シメツケ			待译	
+C00265	0x03F81B0	rom:fragment79	11	8	?	未知	メロメロ			待译	
+C00266	0x03F81BC	rom:fragment79	7	6	?	未知	アクム			待译	
+C00267	0x03F81C4	rom:fragment79	11	8	?	未知	マキビシ			待译	
+C00268	0x03F81D0	rom:fragment79	7	4	?	未知	マヒ			待译	
+C00269	0x03F81D8	rom:fragment79	11	8	?	未知	カイフク			待译	
+C00270	0x03F81E4	rom:fragment79	11	8	?	未知	ウズシオ			待译	
+C00271	0x03F81F0	rom:fragment79	11	10	?	未知	キュウケツ			待译	
+C00272	0x03F81FC	rom:fragment79	11	10	?	未知	シュツドウ			待译	
+C00273	0x03F8208	rom:fragment79	11	8	?	未知	ミチズレ			待译	
+C00274	0x03F8214	rom:fragment79	7	4	?	未知	ハレ			待译	
+C00275	0x03F821C	rom:fragment79	7	4	?	未知	アメ			待译	
+C00276	0x03F8224	rom:fragment79	7	4	?	未知	スナ			待译	
+C00277	0x03F9758	rom:fragment79	7	6	?	未知	さとる			待译	
+C00278	0x03F9760	rom:fragment79	11	8	?	未知	ポケスタ			待译	
+C00279	0x03F976C	rom:fragment79	11	8	?	未知	きんぎん			待译	
+C00280	0x041F14C	rom:fragment81	11	8	?	未知	だいはち			待译	
+C00281	0x04305A0	rom:fragment84	268	268	?	未知	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや　ゆ　よらりるれろわをん!+!,ぁぃぅぇぉゃゅょっ　アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフへホマミムメモヤ　ユ　ヨラりルレロワヲンヴーァィゥェォャュョッ　１２３４５６７８９０？！〜：			待译	
+C00282	0x04306AD	rom:fragment84	121	121	?	未知	^ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ（）「」ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ、。，．			待译	
+C00283	0x0430729	rom:fragment84	25	25	?	未知	@＋−×＊／％＝＆　　　　			待译	
+C00284	0x0430743	rom:fragment84	108	101	?	未知	^かきくけこさしすせそたちつてとはひふへほカキクケコサシスセソタチツテトハヒフヘホはひふへほハヒフヘホ			待译	
+C00285	0x04341E0	rom:fragment86	7	6	?	未知	さとる			待译	
+C00286	0x04390CC	rom:fragment88	14	12	?	未知	韶髴PERS-SZP			待译	
+C00287	0x0462A1F	rom:data@0x400000	5	5	?	未知	Ю烙7			待译	
+C00288	0x046FFD7	rom:data@0x400000	4	4	?	未知	錠厄			待译	
+C00289	0x048227F	rom:data@0x400000	6	6	?	未知	椢Ec贔			待译	
+C00290	0x048244E	rom:data@0x400000	5	5	?	未知	Тt眉			待译	
+C00291	0x048F803	rom:data@0x400000	4	4	?	未知	腋鴪			待译	
+C00292	0x04B2754	rom:data@0x400000	11	9	?	未知	Anff震麺A			待译	
+C00293	0x04B27E0	rom:data@0x400000	7	6	?	未知	礁麺A(			待译	
+C00294	0x04B3DD4	rom:data@0x400000	11	9	?	未知	Bn麺棲33A			待译	
+C00295	0x04B3EF0	rom:data@0x400000	7	6	?	未知	縮麺A 			待译	
+C00296	0x04B5450	rom:data@0x400000	11	8	?	未知	審33A4麺			待译	
+C00297	0x04B5AA0	rom:data@0x400000	7	6	?	未知	鴟綢CR			待译	
+C00298	0x0538004	rom:data@0x500000	7	7	?	未知	,黴q竟0			待译	
+C00299	0x053DEEE	rom:data@0x500000	4	4	?	未知	◇營			待译	
+C00300	0x0545974	rom:data@0x500000	11	11	?	未知	詠<夭N痰M餌			待译	
+C00301	0x056D79A	rom:data@0x500000	8	8	?	未知	什鮒豊豊			待译	
+C00302	0x056D7A3	rom:data@0x500000	8	8	?	未知	溶瀕桎赧			待译	
+C00303	0x05AF2E3	rom:data@0x500000	8	7	?	未知	"""酳Q醤 "			待译	
+C00304	0x05B79B7	rom:data@0x500000	4	4	?	未知	保望			待译	
+C00305	0x05B8106	rom:data@0x500000	4	4	?	未知	了灼			待译	
+C00306	0x05B8B13	rom:data@0x500000	8	8	?	未知	a溶O琿PM			待译	
+C00307	0x05BE76B	rom:data@0x500000	7	7	?	未知	綿房1甫			待译	
+C00308	0x05C3F05	rom:data@0x500000	4	4	?	未知	歉迴			待译	
+C00309	0x05CC3B8	rom:data@0x500000	6	6	?	未知	汳41觸			待译	
+C00310	0x05CC5C5	rom:data@0x500000	5	5	?	未知	瓔誌a			待译	
+C00311	0x062B0BC	rom:data@0x600000	5	5	?	未知	髻N剔			待译	
+C00312	0x0642CDD	rom:data@0x600000	5	5	?	未知	牋/珱			待译	
+C00313	0x06478DB	rom:data@0x600000	5	5	?	未知	庄6踈			待译	
+C00314	0x0675B54	rom:data@0x600000	4	4	?	未知	邇湎			待译	
+C00315	0x0689EF9	rom:data@0x600000	4	4	?	未知	讚韵			待译	
+C00316	0x078CF57	rom:data@0x700000	8	8	?	未知	V摸&窿n9			待译	
+C00317	0x078D907	rom:data@0x700000	8	8	?	未知	fu館Im悖			待译	
+C00318	0x07A9F26	rom:data@0x700000	9	6	?	未知	F憶娯q			待译	
+C00319	0x081F8F7	rom:data@0x800000	8	8	?	未知	責領&框P			待译	
+C00320	0x082E9E7	rom:data@0x800000	8	8	?	未知	粮m法bJ8			待译	
+C00321	0x0868249	rom:data@0x800000	8	8	?	未知	鯛mm吟ll			待译	
+C00322	0x0878F2B	rom:data@0x800000	8	8	?	未知	幌吃T#r9			待译	
+C00323	0x096E486	rom:data@0x900000	8	8	?	未知	科\\m挽#r			待译	
+C00324	0x0980CEC	rom:data@0x900000	4	4	?	未知	樒魴			待译	
+C00325	0x098A1A7	rom:data@0x900000	8	8	?	未知	巷榧%[%q			待译	
+C00326	0x09A1EEB	rom:data@0x900000	8	8	?	未知	/芥4=&Ｍ			待译	
+C00327	0x09B7E35	rom:data@0x900000	8	8	?	未知	諷宍%nYG			待译	
+C00328	0x09E1F5A	rom:data@0x900000	8	6	?	未知	寂#q匪			待译	
+C00329	0x09E27E7	rom:data@0x900000	8	8	?	未知	h葮rG緊l			待译	
+C00330	0x0A28488	rom:data@0xA00000	4	4	?	未知	簓躑			待译	
+C00331	0x0A31D44	rom:data@0xA00000	4	4	?	未知	┴黴			待译	
+C00332	0x0BB5064	rom:data@0xB00000	4	4	?	未知	慵飃			待译	
+C00333	0x0D46AA5	rom:data@0xD00000	17	17	?	未知	m`撞\\芳8猩]]稚嫁!			待译	
+C00334	0x0DF047A	rom:data@0xD00000	8	8	?	未知	g1m匪q蔚			待译	
+C00335	0x0E23C6F	rom:data@0xE00000	9	8	?	未知	´緊mm禁			待译	
+C00336	0x0E350D9	rom:data@0xE00000	8	8	?	未知	Cm況[m橋			待译	
+C00337	0x0EA97AD	rom:data@0xE00000	8	8	?	未知	緊mm緊ll			待译	
+C00338	0x0EEF82D	rom:data@0xE00000	4	4	?	未知	輙落			待译	
+C00339	0x0EF8527	rom:data@0xE00000	4	4	?	未知	滌軆			待译	
+C00340	0x0EFAE38	rom:data@0xE00000	5	5	?	未知	韭玻a			待译	
+C00341	0x0EFB4B7	rom:data@0xE00000	7	7	?	未知	鉈栩油a			待译	
+C00342	0x0EFD518	rom:data@0xE00000	13	13	?	未知	迪什纂Q暑尖髏			待译	
+C00343	0x0F15D3C	rom:data@0xF00000	12	12	?	未知	A釛尺粛録Q珱			待译	
+C00344	0x0F18EC7	rom:data@0xF00000	4	4	?	未知	鈴昔			待译	
+C00345	0x0F1C187	rom:data@0xF00000	8	7	?	未知	RO槁酌A			待译	
+C00346	0x0F5B01C	rom:data@0xF00000	5	5	?	未知	髻N剔			待译	
+C00347	0x0F651DD	rom:data@0xF00000	6	6	?	未知	2朧肭Q			待译	
+C00348	0x0F74464	rom:data@0xF00000	4	4	?	未知	邇湎			待译	
+C00349	0x0F97474	rom:data@0xF00000	4	4	?	未知	邇湎			待译	
+C00350	0x0FAD259	rom:data@0xF00000	8	8	?	未知	胤Z0笨0k			待译	
+C00351	0x0FBA0AD	rom:data@0xF00000	9	9	?	未知	"朦預Ae""汾"			待译	
+C00352	0x0FF00F6	rom:data@0xF00000	4	4	?	未知	駱瘰			待译	
+C00353	0x0FF0336	rom:data@0xF00000	9	4	?	未知	鱇鱇			待译	
+C00354	0x0FF53B7	rom:data@0xF00000	5	5	?	未知	囂傚.			待译	
+C00355	0x0FF5C89	rom:data@0xF00000	8	8	?	未知	!#睇熕檢			待译	
+C00356	0x0FF5DB2	rom:data@0xF00000	7	7	?	未知	!淳陵閠			待译	
+C00357	0x101836D	rom:data@0x1000000	4	4	?	未知	菫府			待译	
+C00358	0x1019762	rom:data@0x1000000	5	5	?	未知	q輒酪			待译	
+C00359	0x1025129	rom:data@0x1000000	8	8	?	未知	喞夾黷驍			待译	
+C00360	0x1051069	rom:data@0x1000000	5	5	?	未知	A統誓			待译	
+C00361	0x1058C0E	rom:data@0x1000000	7	7	?	未知	[頸註狙			待译	
+C00362	0x105C99A	rom:data@0x1000000	7	7	?	未知	淤鞜B?Q			待译	
+C00363	0x1085F88	rom:data@0x1000000	9	6	?	未知	釡!韲P			待译	
+C00364	0x10862FE	rom:data@0x1000000	4	4	?	未知	韶鞣			待译	
+C00365	0x108674F	rom:data@0x1000000	10	10	?	未知	@Ｂ靡穢待p			待译	
+C00366	0x108ABF4	rom:data@0x1000000	8	8	?	未知	茨惟ゅ劼			待译	
+C00367	0x108ABFD	rom:data@0x1000000	8	8	?	未知	賃墹酎秣			待译	
+C00368	0x10A3DA4	rom:data@0x1000000	6	6	?	未知	!1毟熨			待译	
+C00369	0x10A4725	rom:data@0x1000000	6	6	?	未知	跋沚%Q			待译	
+C00370	0x10AA302	rom:data@0x1000000	6	6	?	未知	"!瀚
+棍"			待译	
+C00371	0x10AB274	rom:data@0x1000000	7	7	?	未知	!檣錘借			待译	
+C00372	0x10C06D5	rom:data@0x1000000	5	5	?	未知	鐚桍!			待译	
+C00373	0x10CAB74	rom:data@0x1000000	12	12	?	未知	"専耶A毓
+淦累"			待译	
+C00374	0x10DB9BE	rom:data@0x1000000	5	4	?	未知	驕矚			待译	
+C00375	0x10DD01C	rom:data@0x1000000	6	6	?	未知	頏瘤庶			待译	
+C00376	0x10DDF0E	rom:data@0x1000000	13	13	?	未知	A..1A/QA鴃猾1			待译	
+C00377	0x10E54CA	rom:data@0x1000000	8	8	?	未知	"落裨赱""A"			待译	
+C00378	0x10EAF8C	rom:data@0x1000000	6	6	?	未知	艶韶韶			待译	
+C00379	0x11083DF	rom:data@0x1100000	5	5	?	未知	僉Q窕			待译	
+C00380	0x1122723	rom:data@0x1100000	5	5	?	未知	-烋鞨			待译	
+C00381	0x1122B1D	rom:data@0x1100000	6	4	?	未知	呀鰰			待译	
+C00382	0x1142894	rom:data@0x1100000	4	4	?	未知	‐醒			待译	
+C00383	0x1151B1D	rom:data@0x1100000	4	4	?	未知	詩闖			待译	
+C00384	0x115F944	rom:data@0x1100000	8	8	?	未知	!韜聞士!			待译	
+C00385	0x11620E0	rom:data@0x1100000	7	7	?	未知	睫葮　a			待译	
+C00386	0x118B547	rom:data@0x1100000	5	5	?	未知	沾≠3			待译	
+C00387	0x119768C	rom:data@0x1100000	5	5	?	未知	陝緒E			待译	
+C00388	0x11983B7	rom:data@0x1100000	9	9	?	未知	属b.-p區E			待译	
+C00389	0x119FECF	rom:data@0x1100000	6	5	?	未知	.痼龜			待译	
+C00390	0x11BBC99	rom:data@0x1100000	6	6	?	未知	觴製樌			待译	
+C00391	0x11D0580	rom:data@0x1100000	4	4	?	未知	苔邂			待译	
+C00392	0x11DFD8D	rom:data@0x1100000	13	13	?	未知	闖槊&qC鑞氈E#			待译	
+C00393	0x11E67A3	rom:data@0x1100000	7	7	?	未知	1沚類%B			待译	
+C00394	0x11E75B6	rom:data@0x1100000	7	7	?	未知	鑞淳竟!			待译	
+C00395	0x11F0C99	rom:data@0x1100000	6	6	?	未知	袰椽熔			待译	
+C00396	0x11F8AC7	rom:data@0x1100000	9	9	?	未知	轢$!32.掟			待译	
+C00397	0x11FBAF7	rom:data@0x1100000	4	4	?	未知	遏髀			待译	
+C00398	0x120CBAE	rom:data@0x1200000	6	6	?	未知	杳C0骰			待译	
+C00399	0x120FD8F	rom:data@0x1200000	5	5	?	未知	a骼覈			待译	
+C00400	0x122E2B7	rom:data@0x1200000	5	5	?	未知	鑠在Q			待译	
+C00401	0x1231323	rom:data@0x1200000	5	5	?	未知	 毟裟			待译	
+C00402	0x1249F57	rom:data@0x1200000	6	6	?	未知	O＼O佯			待译	
+C00403	0x1256727	rom:data@0x1200000	8	8	?	未知	奕 ~M鱇M			待译	
+C00404	0x12639EA	rom:data@0x1200000	8	8	?	未知	韵q$?桙4			待译	
+C00405	0x126A537	rom:data@0x1200000	6	6	?	未知	留A燼.			待译	
+C00406	0x12727B6	rom:data@0x1200000	9	9	?	未知	竟榾q暴沱			待译	
+C00407	0x12777DF	rom:data@0x1200000	4	4	?	未知	論尺			待译	
+C00408	0x1277C5A	rom:data@0x1200000	6	6	?	未知	城A痼A			待译	
+C00409	0x1285687	rom:data@0x1200000	4	4	?	未知	齦粭			待译	
+C00410	0x128666C	rom:data@0x1200000	6	6	?	未知	0躰q髑			待译	
+C00411	0x12943A5	rom:data@0x1200000	4	4	?	未知	佩珱			待译	
+C00412	0x129F5DB	rom:data@0x1200000	10	10	?	未知	賈麾4wQccB			待译	
+C00413	0x12A281C	rom:data@0x1200000	8	8	?	未知	R疳@ 疏5			待译	
+C00414	0x12AEEB4	rom:data@0x1200000	6	6	?	未知	鰲稘А			待译	
+C00415	0x12DC4D7	rom:data@0x1200000	4	4	?	未知	韲鎔			待译	
+C00416	0x12F68BD	rom:data@0x1200000	5	5	?	未知	潯q轜			待译	
+C00417	0x12F6B26	rom:data@0x1200000	4	4	?	未知	鑠桎			待译	
+C00418	0x12F7CCB	rom:data@0x1200000	4	4	?	未知	渕質			待译	
+C00419	0x12FB934	rom:data@0x1200000	6	6	?	未知	醉棣錐			待译	
+C00420	0x130C1E8	rom:data@0x1300000	5	5	?	未知	A茨偃			待译	
+C00421	0x130DF4C	rom:data@0x1300000	7	7	?	未知	1駲.鵆_			待译	
+C00422	0x13101C1	rom:data@0x1300000	4	4	?	未知	錮竟			待译	
+C00423	0x13102D3	rom:data@0x1300000	4	4	?	未知	韶韶			待译	
+C00424	0x131605C	rom:data@0x1300000	7	7	?	未知	"呆1""槧3"			待译	
+C00425	0x131A915	rom:data@0x1300000	8	8	?	未知	茜悉十予			待译	
+C00426	0x131A9ED	rom:data@0x1300000	8	8	?	未知	泝殘檠方			待译	
+C00427	0x131AA1A	rom:data@0x1300000	8	8	?	未知	余溜涙醉			待译	
+C00428	0x131AA6B	rom:data@0x1300000	8	8	?	未知	琿迸桀掉			待译	
+C00429	0x131AB0F	rom:data@0x1300000	6	6	?	未知	橸闖閙			待译	
+C00430	0x131AB94	rom:data@0x1300000	8	8	?	未知	闔閙傲痿			待译	
+C00431	0x131D06F	rom:data@0x1300000	4	4	?	未知	暴陞			待译	
+C00432	0x131DFA0	rom:data@0x1300000	4	4	?	未知	轗鉈			待译	
+C00433	0x1327076	rom:data@0x1300000	7	7	?	未知	蘯瘤靜 			待译	
+C00434	0x132E86A	rom:data@0x1300000	8	8	?	未知	q江鈿柾#			待译	
+C00435	0x132FA0C	rom:data@0x1300000	16	16	?	未知	炮宏a轎予頬樛Q僕			待译	
+C00436	0x13311F1	rom:data@0x1300000	7	7	?	未知	瀝1塀逗			待译	
+C00437	0x13326D0	rom:data@0x1300000	4	4	?	未知	瀰野			待译	
+C00438	0x1339338	rom:data@0x1300000	8	8	?	未知	梨乱凵qR			待译	
+C00439	0x133F4E0	rom:data@0x1300000	5	5	?	未知	赱0＝			待译	
+C00440	0x135E01B	rom:data@0x1300000	8	7	?	未知	榾潁3A!			待译	
+C00441	0x136B9B8	rom:data@0x1300000	8	7	?	未知	曰A悉象			待译	
+C00442	0x136E59B	rom:data@0x1300000	8	8	?	未知	睥沁浪釡			待译	
+C00443	0x137C0BE	rom:data@0x1300000	4	4	?	未知	§癩			待译	
+C00444	0x138346D	rom:data@0x1300000	8	8	?	未知	+豁;?稾9			待译	
+C00445	0x13A181F	rom:data@0x1300000	5	5	?	未知	痰q縊			待译	
+C00446	0x13BE31F	rom:data@0x1300000	10	10	?	未知	"韶韶＄
+D瘻"			待译	
+C00447	0x13E5E97	rom:data@0x1300000	10	8	?	未知	黎厭S\\瘰			待译	
+C00448	0x13E94CB	rom:data@0x1300000	7	7	?	未知	L鯰/威L			待译	
+C00449	0x13F4B48	rom:data@0x1300000	7	7	?	未知	烟射麗1			待译	
+C00450	0x13F7A2D	rom:data@0x1300000	4	4	?	未知	韲旱			待译	
+C00451	0x13F7D0D	rom:data@0x1300000	14	14	?	未知	@wu>捨!D<Q誅42			待译	
+C00452	0x13F9589	rom:data@0x1300000	4	4	?	未知	殃翻			待译	
+C00453	0x13F99DA	rom:data@0x1300000	4	4	?	未知	迢楯			待译	
+C00454	0x13F9ECD	rom:data@0x1300000	5	5	?	未知	A俐釵			待译	
+C00455	0x16543D4	rom:data@0x1600000	5	5	?	未知	孜司0			待译	
+C00456	0x1674227	rom:data@0x1600000	24	17	?	未知	粐粐粐粤繞繞繙聿T			待译	
+C00457	0x1676EF7	rom:data@0x1600000	9	9	?	未知	o是爭`ЯO			待译	
+C00458	0x16966F5	rom:data@0x1600000	4	4	?	未知	韶顯			待译	
+C00459	0x16CBE69	rom:data@0x1600000	8	8	?	未知	$W洲fx嗣			待译	
+C00460	0x16E92D1	rom:data@0x1600000	5	5	?	未知	H椈縛			待译	
+C00461	0x1709168	rom:data@0x1700000	4	4	?	未知	泯娥			待译	
+C00462	0x170A888	rom:data@0x1700000	4	4	?	未知	泯娥			待译	
+C00463	0x170BFD8	rom:data@0x1700000	4	4	?	未知	泯娥			待译	
+C00464	0x170E378	rom:data@0x1700000	5	4	?	未知	壺宏			待译	
+C00465	0x170F638	rom:data@0x1700000	4	4	?	未知	板辯			待译	
+C00466	0x1710268	rom:data@0x1700000	4	4	?	未知	┝巉			待译	
+C00467	0x1852481	rom:data@0x1800000	4	4	?	未知	陋揮			待译	
+C00468	0x18A851C	rom:data@0x1800000	14	12	?	未知	記稀PERS-SZP			待译	
+C00469	0x18D4305	rom:data@0x1800000	4	4	?	未知	楯毫			待译	
+C00470	0x191E628	rom:data@0x1900000	5	5	?	未知	$鰐愈			待译	
+C00471	0x19845EA	rom:data@0x1900000	4	4	?	未知	或秕			待译	
+C00472	0x19992C0	rom:data@0x1900000	5	5	?	未知	惟!諮			待译	
+C00473	0x19BC241	rom:data@0x1900000	4	4	?	未知	蹐凸			待译	
+C00474	0x1A66E75	rom:data@0x1A00000	4	4	?	未知	鰰鮒			待译	
+C00475	0x1A66E9B	rom:data@0x1A00000	4	4	?	未知	黽垉			待译	
+C00476	0x1A66EEA	rom:data@0x1A00000	4	4	?	未知	蚫筆			待译	
+C00477	0x1A68561	rom:data@0x1A00000	4	4	?	未知	一顰			待译	
+C00478	0x1B59854	rom:data@0x1B00000	4	4	?	未知	妊ぅ			待译	
+C00479	0x1B8CDAC	rom:data@0x1B00000	4	4	?	未知	滕銕			待译	
+C00480	0x1B91F28	rom:data@0x1B00000	4	4	?	未知	佯梦			待译	
+C00481	0x1C62FC5	rom:data@0x1C00000	6	6	?	未知	\\忙9佑			待译	
+C00482	0x1CC7334	rom:data@0x1C00000	4	4	?	未知	真真			待译	
+C00483	0x1CE2653	rom:data@0x1C00000	6	6	?	未知	}w焼僚			待译	
+C00484	0x1D1A9CD	rom:data@0x1D00000	6	5	?	未知	纖 傴			待译	
+C00485	0x1FA2DA7	rom:data@0x1F00000	4	4	?	未知	補銚			待译	
+C00486	0x203D0EB	rom:data@0x2000000	15	15	?	未知	7U址/B]8畜*J讖+			待译	
+C00487	0x2072D8D	rom:data@0x2000000	8	7	?	未知	MrM憬淒			待译	
+C00488	0x2074F07	rom:data@0x2000000	7	7	?	未知	?&膓與_			待译	
+C00489	0x20755B1	rom:data@0x2000000	10	10	?	未知	Z感闥闃蒹s			待译	
+C00490	0x207855B	rom:data@0x2000000	9	9	?	未知	.n窿蚋n跂			待译	
+C00491	0x20A6EE6	rom:data@0x2000000	4	4	?	未知	絢僻			待译	
+C00492	0x20AB40D	rom:data@0x2000000	7	7	?	未知	?0秦]丕			待译	
+C00493	0x20AF1E7	rom:data@0x2000000	4	4	?	未知	瘧閾			待译	
+C00494	0x20B3E64	rom:data@0x2000000	4	4	?	未知	嗇隹			待译	
+C00495	0x20B9EE5	rom:data@0x2000000	12	12	?	未知	>cu5ou少%抻T			待译	
+C00496	0x20CD86B	rom:data@0x2000000	4	4	?	未知	肱合			待译	
+C00497	0x20D3D6C	rom:data@0x2000000	6	6	?	未知	辨洵L(			待译	
+C00498	0x210C8B3	rom:data@0x2100000	5	5	?	未知	瘧9穏			待译	
+C00499	0x2121631	rom:data@0x2100000	6	6	?	未知	忝榴,,			待译	
+C00500	0x21248FF	rom:data@0x2100000	6	6	?	未知	忝榴,,			待译	
+C00501	0x2124A6A	rom:data@0x2100000	8	8	?	未知	旡S溲z7{			待译	
+C00502	0x212F835	rom:data@0x2100000	5	5	?	未知	絖月W			待译	
+C00503	0x218B553	rom:data@0x2100000	5	5	?	未知	?猩瑙			待译	
+C00504	0x218CB14	rom:data@0x2100000	6	6	?	未知	算廠住			待译	
+C00505	0x219D764	rom:data@0x2100000	10	10	?	未知	ａ枯~ihaVO			待译	
+C00506	0x21B27BD	rom:data@0x2100000	9	9	?	未知	/P念/P澎G			待译	
+C00507	0x21C6029	rom:data@0x2100000	4	4	?	未知	逃蹟			待译	
+C00508	0x220A3E8	rom:data@0x2200000	6	6	?	未知	摸與咏			待译	
+C00509	0x220A3EF	rom:data@0x2200000	4	4	?	未知	詫俶			待译	
+C00510	0x220B036	rom:data@0x2200000	6	6	?	未知	綰梅室			待译	
+C00511	0x220B060	rom:data@0x2200000	6	6	?	未知	籠遁臆			待译	
+C00512	0x220C4B6	rom:data@0x2200000	8	8	?	未知	痰矣窈旙			待译	
+C00513	0x220C928	rom:data@0x2200000	4	4	?	未知	瀕道			待译	
+C00514	0x2210E16	rom:data@0x2200000	6	6	?	未知	1屍D缶			待译	
+C00515	0x2218EB2	rom:data@0x2200000	6	6	?	未知	裟凸吝			待译	
+C00516	0x221F3E9	rom:data@0x2200000	4	4	?	未知	覲弍			待译	
+C00517	0x223B2E8	rom:data@0x2200000	4	4	?	未知	旭稲			待译	
+C00518	0x22422FD	rom:data@0x2200000	6	6	?	未知	A¢顱A			待译	
+C00519	0x22706CD	rom:data@0x2200000	4	4	?	未知	旭稲			待译	
+C00520	0x227C497	rom:data@0x2200000	4	4	?	未知	甞們			待译	
+C00521	0x227EED1	rom:data@0x2200000	4	4	?	未知	旨毫			待译	
+C00522	0x22ACFF2	rom:data@0x2200000	5	4	?	未知	鷺沒			待译	
+C00523	0x22B8940	rom:data@0x2200000	4	4	?	未知	楹駅			待译	
+C00524	0x233AA8B	rom:data@0x2300000	5	5	?	未知	C鐃鐃			待译	
+C00525	0x241BE3E	rom:data@0x2400000	6	6	?	未知	鏡審載			待译	
+C00526	0x241F13B	rom:data@0x2400000	6	6	?	未知	鏡審載			待译	
+C00527	0x2421BBC	rom:data@0x2400000	5	5	?	未知	嘸嘆W			待译	
+C00528	0x2424AE2	rom:data@0x2400000	11	11	?	未知	蓉0裸n驫X暦			待译	
+C00529	0x2424CC6	rom:data@0x2400000	5	5	?	未知	嘸嘆W			待译	
+C00530	0x2428D3E	rom:data@0x2400000	7	7	?	未知	R枝琴OX			待译	
+C00531	0x242BE48	rom:data@0x2400000	7	7	?	未知	R枝琴OX			待译	
+C00532	0x244772C	rom:data@0x2400000	13	13	?	未知	牆`/ 3瑙/c`oP			待译	
+C00533	0x24502FD	rom:data@0x2400000	12	12	?	未知	"鋳/DM嫖~叢!"""			待译	
+C00534	0x2452F8F	rom:data@0x2400000	12	12	?	未知	"置0DM嫖~叢!"""			待译	
+C00535	0x245601F	rom:data@0x2400000	4	4	?	未知	雇啀			待译	
+C00536	0x2458856	rom:data@0x2400000	4	4	?	未知	雇啀			待译	
+C00537	0x248407F	rom:data@0x2400000	9	9	?	未知	榾G(鞴!cj			待译	
+C00538	0x248D2D7	rom:data@0x2400000	9	9	?	未知	IUС[貲>7			待译	
+C00539	0x2499911	rom:data@0x2400000	19	19	?	未知	嗹俵仍脇O兎濱俵遮uW			待译	
+C00540	0x25253F7	rom:data@0x2500000	5	5	?	未知	雲憮W			待译	
+C00541	0x2528593	rom:data@0x2500000	5	5	?	未知	雲憮W			待译	
+C00542	0x25399E8	rom:data@0x2500000	4	4	?	未知	弃岼			待译	
+C00543	0x25414A5	rom:data@0x2500000	6	6	?	未知	孕嘔`P			待译	
+C00544	0x2548236	rom:data@0x2500000	6	6	?	未知	赦順Wh			待译	
+C00545	0x25621FE	rom:data@0x2500000	10	10	?	未知	戡社<N\\fhl			待译	
+C00546	0x256DD9D	rom:data@0x2500000	5	5	?	未知	崛p崟			待译	
+C00547	0x256F0DF	rom:data@0x2500000	6	6	?	未知	淳浸縛			待译	
+C00548	0x2682AA8	rom:data@0x2600000	5	5	?	未知	O輒淞			待译	
+C00549	0x26877BE	rom:data@0x2600000	5	4	?	未知	臆廻			待译	
+C00550	0x268B4E3	rom:data@0x2600000	5	4	?	未知	臆廻			待译	
+C00551	0x26A408D	rom:data@0x2600000	4	4	?	未知	紛痴			待译	
+C00552	0x26AC752	rom:data@0x2600000	10	10	?	未知	ａ枯~ihaVO			待译	
+C00553	0x26D785C	rom:data@0x2600000	5	5	?	未知	醋結h			待译	
+C00554	0x26E4854	rom:data@0x2600000	11	5	?	未知	'槲粫			待译	
+C00555	0x26EADA2	rom:data@0x2600000	10	10	?	未知	ａ枯~ihaVO			待译	
+C00556	0x26F7918	rom:data@0x2600000	87	78	?	未知	PPPPP□□臆杷杷犯班鰭鰭品癖癖癖癖癖僻癖癖癖癖癖頬頬頬頬頬頬頬面様様領力蕨樛樛`			待译	
+C00557	0x270CAED	rom:data@0x2700000	5	5	?	未知	0甞写			待译	
+C00558	0x270CE5E	rom:data@0x2700000	7	7	?	未知	j5勺M仔			待译	
+C00559	0x270CE90	rom:data@0x2700000	5	5	?	未知	0甞写			待译	
+C00560	0x2716F17	rom:data@0x2700000	4	4	?	未知	顆靼			待译	
+C00561	0x2718F94	rom:data@0x2700000	4	4	?	未知	顆靼			待译	
+C00562	0x2730FC1	rom:data@0x2700000	10	10	?	未知	ａ枯~ihaVO			待译	
+C00563	0x2733698	rom:data@0x2700000	4	4	?	未知	鍛考			待译	
+C00564	0x2735993	rom:data@0x2700000	10	10	?	未知	ａ枯~ihaVO			待译	
+C00565	0x27455E5	rom:data@0x2700000	5	5	?	未知	醋結h			待译	
+C00566	0x275043B	rom:data@0x2700000	7	7	?	未知	悋且T舘			待译	
+C00567	0x275F5BC	rom:data@0x2700000	5	5	?	未知	=ｚ巾			待译	
+C00568	0x27791F3	rom:data@0x2700000	10	10	?	未知	ａ枯~ihaVO			待译	
+C00569	0x27808CD	rom:data@0x2700000	6	5	?	未知	<粫跟			待译	
+C00570	0x278B78D	rom:data@0x2700000	5	5	?	未知	 燻与			待译	
+C00571	0x27ACC45	rom:data@0x2700000	5	5	?	未知	O輒淞			待译	
+C00572	0x27B037E	rom:data@0x2700000	5	5	?	未知	醋結h			待译	
+C00573	0x27E80DA	rom:data@0x2700000	10	10	?	未知	ａ枯~ihaVO			待译	
+C00574	0x27E846E	rom:data@0x2700000	17	4	?	未知	いゥ			待译	
+C00575	0x27FD419	rom:data@0x2700000	4	4	?	未知	旭稲			待译	
+C00576	0x2801F40	rom:data@0x2800000	4	4	?	未知	Шｇ			待译	
+C00577	0x2805B89	rom:data@0x2800000	5	5	?	未知	闡/狄			待译	
+C00578	0x2809609	rom:data@0x2800000	5	5	?	未知	染景M			待译	
+C00579	0x280E049	rom:data@0x2800000	5	5	?	未知	逗_猩			待译	
+C00580	0x2815F27	rom:data@0x2800000	7	7	?	未知	w於2;仗			待译	
+C00581	0x28170C1	rom:data@0x2800000	5	5	?	未知	焉焉?			待译	
+C00582	0x2834043	rom:data@0x2800000	5	5	?	未知	o猩牆			待译	
+C00583	0x283D5D4	rom:data@0x2800000	5	5	?	未知	З鯵d			待译	
+C00584	0x2846CC7	rom:data@0x2800000	7	7	?	未知	A[痿櫪)			待译	
+C00585	0x2849C32	rom:data@0x2800000	5	5	?	未知	C萌瀦			待译	
+C00586	0x2854398	rom:data@0x2800000	5	5	?	未知	檠王_			待译	
+C00587	0x2862F5C	rom:data@0x2800000	4	4	?	未知	浣花			待译	
+C00588	0x28631BF	rom:data@0x2800000	4	4	?	未知	鄙椣			待译	
+C00589	0x287B3FA	rom:data@0x2800000	4	4	?	未知	洒茄			待译	
+C00590	0x28AA717	rom:data@0x2800000	7	7	?	未知	?b膂?或			待译	
+C00591	0x28AAA05	rom:data@0x2800000	5	5	?	未知	O霓牆			待译	
+C00592	0x28B37C2	rom:data@0x2800000	5	5	?	未知	x狸鴇			待译	
+C00593	0x28BAE83	rom:data@0x2800000	5	5	?	未知	S靈伊			待译	
+C00594	0x28C09DD	rom:data@0x2800000	5	5	?	未知	"寒
+鴛"			待译	
+C00595	0x28C3A75	rom:data@0x2800000	5	5	?	未知	/或瑙			待译	
+C00596	0x28C6340	rom:data@0x2800000	5	5	?	未知	謬鈩k			待译	
+C00597	0x28D11B9	rom:data@0x2800000	4	4	?	未知	攷ご			待译	
+C00598	0x28DA92E	rom:data@0x2800000	7	7	?	未知	X孤M;襲			待译	
+C00599	0x28E023F	rom:data@0x2800000	4	4	?	未知	劇場			待译	
+C00600	0x28F4C8D	rom:data@0x2800000	4	4	?	未知	峡枯			待译	
+C00601	0x292BD29	rom:data@0x2900000	5	4	?	未知	奸洋			待译	
+C00602	0x2932FA5	rom:data@0x2900000	7	7	?	未知	鐇吹?P?			待译	
+C00603	0x2953556	rom:data@0x2900000	4	4	?	未知	滸滸			待译	
+C00604	0x2954BC7	rom:data@0x2900000	104	90	?	未知	臼臼 臼臼臼臼臼臼渦臆臆臆臆臆臆桶崖崖崖崖崖崖牾幹幹幹幹患亀亀亀亀偽橋橋橋祁幻幻更更更更更X			待译	
+C00605	0x2958559	rom:data@0x2900000	10	9	?	未知	Y剞Y激O聞			待译	
+C00606	0x29628AA	rom:data@0x2900000	21	10	?	未知	鰭品癖癖癖			待译	
+C00607	0x2967540	rom:data@0x2900000	5	5	?	未知	橘X諾			待译	
+C00608	0x296BBB4	rom:data@0x2900000	9	9	?	未知	麺麺[嘶怕			待译	
+C00609	0x298B8ED	rom:data@0x2900000	34	20	?	未知	算十十十十十衆十十峻			待译	
+C00610	0x29AA84D	rom:data@0x2900000	5	5	?	未知	_狄牆			待译	
+C00611	0x29B700D	rom:data@0x2900000	5	5	?	未知	U和е			待译	
+C00612	0x29B752A	rom:data@0x2900000	4	4	?	未知	絨縊			待译	
+C00613	0x29C14FC	rom:data@0x2900000	4	4	?	未知	譫琶			待译	
+C00614	0x29C4B4D	rom:data@0x2900000	5	5	?	未知	Z戰鞄			待译	
+C00615	0x29C4B58	rom:data@0x2900000	4	4	?	未知	忰髯			待译	
+C00616	0x29C845A	rom:data@0x2900000	5	5	?	未知	%倏悉			待译	
+C00617	0x29C8469	rom:data@0x2900000	7	7	?	未知	$拿跨狃			待译	
+C00618	0x29DC2F1	rom:data@0x2900000	5	5	?	未知	烙?囲			待译	
+C00619	0x29DD341	rom:data@0x2900000	4	4	?	未知	蹤楾			待译	
+C00620	0x29E9DFD	rom:data@0x2900000	7	7	?	未知	熕塵/駭			待译	
+C00621	0x29F0192	rom:data@0x2900000	4	4	?	未知	樂目			待译	
+C00622	0x2A01967	rom:data@0x2A00000	5	5	?	未知	o牆設			待译	
+C00623	0x2A2744A	rom:data@0x2A00000	11	11	?	未知	f8違m詛殳映			待译	
+C00624	0x2A275C8	rom:data@0x2A00000	5	5	?	未知	<嶐賛			待译	
+C00625	0x2A38577	rom:data@0x2A00000	4	4	?	未知	厭鞄			待译	
+C00626	0x2A38A22	rom:data@0x2A00000	5	5	?	未知	◇秉1			待译	
+C00627	0x2A3EACF	rom:data@0x2A00000	5	5	?	未知	?窿匍			待译	
+C00628	0x2A4C89C	rom:data@0x2A00000	8	7	?	未知	nI偉b冢			待译	
+C00629	0x2A6DAA1	rom:data@0x2A00000	6	6	?	未知	茅J^鑁			待译	
+C00630	0x2A8FA98	rom:data@0x2A00000	7	7	?	未知	(般\\彬[			待译	
+C00631	0x2A935BA	rom:data@0x2A00000	7	7	?	未知	7般\\彬[			待译	
+C00632	0x2A93873	rom:data@0x2A00000	5	5	?	未知	Y齣酎			待译	
+C00633	0x2A9B0EF	rom:data@0x2A00000	5	5	?	未知	嶬h惟			待译	
+C00634	0x2AAA362	rom:data@0x2A00000	5	5	?	未知	啌ヶ;			待译	
+C00635	0x2AADB43	rom:data@0x2A00000	5	5	?	未知	神_亊			待译	
+C00636	0x2AB5435	rom:data@0x2A00000	6	6	?	未知	-鷆つ)			待译	
+C00637	0x2AB6B27	rom:data@0x2A00000	5	5	?	未知	}録髣			待译	
+C00638	0x2AC2437	rom:data@0x2A00000	5	5	?	未知	草準?			待译	
+C00639	0x2AC243F	rom:data@0x2A00000	5	5	?	未知	準曹E			待译	
+C00640	0x2AF36B8	rom:data@0x2A00000	13	12	?	未知	"
+q梠*
+П薇親"			待译	
+C00641	0x2AF9DCF	rom:data@0x2A00000	7	7	?	未知	}R紫噌5			待译	
+C00642	0x2AFD131	rom:data@0x2A00000	5	4	?	未知	年間			待译	
+C00643	0x2B05F55	rom:data@0x2B00000	5	5	?	未知	/囲狄			待译	
+C00644	0x2B21C3E	rom:data@0x2B00000	4	4	?	未知	圉幟			待译	
+C00645	0x2B2FB1B	rom:data@0x2B00000	4	4	?	未知	廡Ъ			待译	
+C00646	0x2B36229	rom:data@0x2B00000	5	4	?	未知	澹‰			待译	
+C00647	0x2B39EFC	rom:data@0x2B00000	10	10	?	未知	糅鞴顋聹艪			待译	
+C00648	0x2B41B1D	rom:data@0x2B00000	7	7	?	未知	?霓珎猩			待译	
+C00649	0x2B4D320	rom:data@0x2B00000	4	4	?	未知	条伏			待译	
+C00650	0x2B4D4C5	rom:data@0x2B00000	7	7	?	未知	失]筵En			待译	
+C00651	0x2B523B6	rom:data@0x2B00000	7	7	?	未知	菖7Yw讎			待译	
+C00652	0x2B523C6	rom:data@0x2B00000	4	4	?	未知	状佯			待译	
+C00653	0x2B59FBB	rom:data@0x2B00000	5	5	?	未知	?牆竟			待译	
+C00654	0x2B72618	rom:data@0x2B00000	8	7	?	未知	暖夊Xqw			待译	
+C00655	0x2B77BAB	rom:data@0x2B00000	5	5	?	未知	c崘╂			待译	
+C00656	0x2B7B917	rom:data@0x2B00000	4	4	?	未知	フ鍮			待译	
+C00657	0x2B7D69B	rom:data@0x2B00000	5	5	?	未知	7鞏爭			待译	
+C00658	0x2B8AAD3	rom:data@0x2B00000	5	5	?	未知	?珎狄			待译	
+C00659	0x2B9D7E5	rom:data@0x2B00000	6	6	?	未知	O擴苫/			待译	
+C00660	0x2B9DBEC	rom:data@0x2B00000	6	6	?	未知	n盧ロG			待译	
+C00661	0x2BB6D57	rom:data@0x2B00000	7	7	?	未知	^珱元]=			待译	
+C00662	0x2BBAD8F	rom:data@0x2B00000	10	9	?	未知	f+o簽/1冢			待译	
+C00663	0x2BC600C	rom:data@0x2B00000	8	8	?	未知	<驗<Dもw			待译	
+C00664	0x2BE69D3	rom:data@0x2B00000	5	5	?	未知	W諂棒			待译	
+C00665	0x2BFC541	rom:data@0x2B00000	5	5	?	未知	%化鼠			待译	
+C00666	0x2BFD9B1	rom:data@0x2B00000	4	4	?	未知	瘢リ			待译	
+C00667	0x2C00433	rom:data@0x2C00000	5	5	?	未知	_或珎			待译	
+C00668	0x2C05BEA	rom:data@0x2C00000	6	5	?	未知	>弍岐			待译	
+C00669	0x2C323E4	rom:data@0x2C00000	203	199	?	未知	誓誓誓誓誓誓誓請疏疏疏疏疏疏疏疎詑詑詑詑詑詑詑鍛鍛鍛鍛鍛鍛鍛陳陳陳陳陳陳陳電電電電電電電兎篤篤篤篤篤篤篤杷杷杷杷杷杷波犯犯犯犯犯犯犯犯鰭鰭鰭鰭鰭鰭品癖癖癖癖癖癖癖頬頬頬頬頬頬北面面麺洋力椀佩佩佩佩佩T			待译	
+C00670	0x2C491D0	rom:data@0x2C00000	47	43	?	未知	佩佩佩佩佩佰冪p冪冪厰嗷嗷墺墺壞孚 孚孚孚孚P			待译	
+C00671	0x2C4B478	rom:data@0x2C00000	5	5	?	未知	q蝣肯			待译	
+C00672	0x2C6819F	rom:data@0x2C00000	5	5	?	未知	烙O牆			待译	
+C00673	0x2C7CF5B	rom:data@0x2C00000	7	7	?	未知	o是挨 7			待译	
+C00674	0x2C8B4E2	rom:data@0x2C00000	4	4	?	未知	蹲嘩			待译	
+C00675	0x2C8B595	rom:data@0x2C00000	4	4	?	未知	筬衣			待译	
+C00676	0x2C8B5BB	rom:data@0x2C00000	4	4	?	未知	飫掛			待译	
+C00677	0x2C8FAE2	rom:data@0x2C00000	5	4	?	未知	椈宇			待译	
+C00678	0x2C9096F	rom:data@0x2C00000	12	11	?	未知	鑽寉{女似女			待译	
+C00679	0x2CA140D	rom:data@0x2C00000	98	91	?	未知	旙旙旙旙旙栩栩栩栩栩樛樛樛樛樛樛槿毫毫毫毫毫毳湎湎渤烝烝烝烙玻珀瘁瘁瘁瘁痰矣窿邃粐粐粐粐粐T			待译	
+C00680	0x2CAB8A6	rom:data@0x2C00000	8	8	?	未知	膿真真診			待译	
+C00681	0x2CB9F11	rom:data@0x2C00000	4	4	?	未知	威臆			待译	
+C00682	0x2CC3BE9	rom:data@0x2C00000	5	5	?	未知	?亊瑙			待译	
+C00683	0x2CD01CF	rom:data@0x2C00000	6	6	?	未知	辨洵L(			待译	
+C00684	0x2CDAAFB	rom:data@0x2C00000	7	7	?	未知	=仭0双?			待译	
+C00685	0x2CDB107	rom:data@0x2C00000	7	7	?	未知	=仭0双?			待译	
+C00686	0x2CEC6B7	rom:data@0x2C00000	5	5	?	未知	Y豺∫			待译	
+C00687	0x2D023D3	rom:data@0x2D00000	7	7	?	未知	1m戰5□			待译	
+C00688	0x2D048ED	rom:data@0x2D00000	6	6	?	未知	熨O瑙0			待译	
+C00689	0x2D142CE	rom:data@0x2D00000	5	5	?	未知	o厰厰			待译	
+C00690	0x2D36D2D	rom:data@0x2D00000	4	4	?	未知	栽則			待译	
+C00691	0x2D5A447	rom:data@0x2D00000	5	5	?	未知	W埋ぞ			待译	
+C00692	0x2D76832	rom:data@0x2D00000	5	5	?	未知	籾苙E			待译	
+C00693	0x2D9D6CD	rom:data@0x2D00000	5	5	?	未知	O遇澡			待译	
+C00694	0x2DD08D1	rom:data@0x2D00000	5	5	?	未知	/龠熾			待译	
+C00695	0x2DD5C20	rom:data@0x2D00000	8	8	?	未知	端煮,誼,			待译	
+C00696	0x2DD8E25	rom:data@0x2D00000	11	11	?	未知	?齦=３8ST2c			待译	
+C00697	0x2E74F1C	rom:data@0x2E00000	6	6	?	未知	"隴
+隰M"			待译	
+C00698	0x2E86CF7	rom:data@0x2E00000	5	5	?	未知	/愈鰐			待译	
+C00699	0x2EAA39B	rom:data@0x2E00000	5	5	?	未知	/愈鰐			待译	
+C00700	0x2ED050D	rom:data@0x2E00000	5	5	?	未知	=鳰遒			待译	
+C00701	0x2ED0531	rom:data@0x2E00000	5	5	?	未知	E鳰諄			待译	
+C00702	0x2ED1647	rom:data@0x2E00000	5	5	?	未知	L駻銷			待译	
+C00703	0x2ED7623	rom:data@0x2E00000	5	5	?	未知	3鳰諄			待译	
+C00704	0x2EDFFE1	rom:data@0x2E00000	5	5	?	未知	4鯰黶			待译	
+C00705	0x2EDFFF3	rom:data@0x2E00000	5	5	?	未知	8鯰黶			待译	
+C00706	0x2EE001D	rom:data@0x2E00000	5	5	?	未知	A鯰黶			待译	
+C00707	0x2EE003B	rom:data@0x2E00000	5	5	?	未知	J鯰黶			待译	
+C00708	0x2EE004D	rom:data@0x2E00000	5	5	?	未知	N鯰黶			待译	
+C00709	0x2EE0077	rom:data@0x2E00000	5	5	?	未知	W鯰黶			待译	
+C00710	0x2EE0089	rom:data@0x2E00000	5	5	?	未知	[鯰黶			待译	
+C00711	0x2EE009B	rom:data@0x2E00000	5	5	?	未知	`鯰黶			待译	
+C00712	0x2EE00AD	rom:data@0x2E00000	5	5	?	未知	d鯰黶			待译	
+C00713	0x2EEFEFE	rom:data@0x2E00000	5	5	?	未知	O沮図			待译	
+C00714	0x2F7F644	rom:data@0x2F00000	6	5	?	未知	蜴O碚			待译	
+C00715	0x2F92DA9	rom:data@0x2F00000	8	8	?	未知	錮謗銛閙			待译	
+C00716	0x2F93731	rom:data@0x2F00000	7	7	?	未知	?髷O椌p			待译	
+C00717	0x2FD1920	rom:data@0x2F00000	8	8	?	未知	領‡遐量			待译	
+C00718	0x2FD1929	rom:data@0x2F00000	8	8	?	未知	領‡遐量			待译	
+C00719	0x2FD602A	rom:data@0x2F00000	8	8	?	未知	領‡遐量			待译	
+C00720	0x2FD6033	rom:data@0x2F00000	8	8	?	未知	領‡遐量			待译	
+C00721	0x3029887	rom:data@0x3000000	7	6	?	未知	顰$萬a			待译	
+C00722	0x3127853	rom:data@0x3100000	5	5	?	未知	沚孺.			待译	
+C00723	0x3175D65	rom:data@0x3100000	10	9	?	未知	須<絡瑚?s			待译	
+C00724	0x3185911	rom:data@0x3100000	8	8	?	未知	辱郛+歉L			待译	
+C00725	0x31D44B6	rom:data@0x3100000	5	5	?	未知	復-纂			待译	
+C00726	0x320FAE2	rom:data@0x3200000	5	5	?	未知	?譚闍			待译	
+C00727	0x320FAEB	rom:data@0x3200000	5	5	?	未知	?譚闍			待译	
+C00728	0x331722E	rom:data@0x3300000	5	5	?	未知	?譚焜			待译	
+C00729	0x3422C24	rom:data@0x3400000	5	5	?	未知	_顰陂			待译	
+C00730	0x343E8BB	rom:data@0x3400000	5	5	?	未知	?蹊陂			待译	
+C00731	0x3585778	rom:data@0x3500000	5	5	?	未知	配|酔			待译	
+C00732	0x358E6B4	rom:data@0x3500000	8	8	?	未知	煉猟缺ヴ			待译	
+C00733	0x359EB4D	rom:data@0x3500000	4	4	?	未知	耆釶			待译	
+C00734	0x363428C	rom:data@0x3600000	11	8	?	未知	_踴/机?<			待译	
+C00735	0x363D01C	rom:data@0x3600000	117	5	?	未知	矇O綫			待译	
+C00736	0x3689AEA	rom:data@0x3600000	5	5	?	未知	O顯碗			待译	
+C00737	0x3746D51	rom:data@0x3700000	8	8	?	未知	殞橄瑠輓			待译	
+C00738	0x3746D69	rom:data@0x3700000	8	8	?	未知	殞橄瑠輓			待译	
+C00739	0x3748B0F	rom:data@0x3700000	9	8	?	未知	/齶o期熏			待译	
+C00740	0x374DEE1	rom:data@0x3700000	11	11	?	未知	貊莫q莫}莫p			待译	
+C00741	0x37576F9	rom:data@0x3700000	5	5	?	未知	O莫閭			待译	
+C00742	0x3778296	rom:data@0x3700000	6	6	?	未知	設嘱帥			待译	
+C00743	0x379ED46	rom:data@0x3700000	8	8	?	未知	/劑O燼燵			待译	
+C00744	0x37DD154	rom:data@0x3700000	6	5	?	未知	_脣瀘			待译	
+C00745	0x37FA582	rom:data@0x3700000	6	5	?	未知	O甥鎹			待译	
+C00746	0x386320C	rom:data@0x3800000	5	5	?	未知	_錮陷			待译	
+C00747	0x3890AAE	rom:data@0x3800000	6	5	?	未知	?陞燉			待译	
+C00748	0x3931E7E	rom:data@0x3900000	5	5	?	未知	_茉煢			待译	
+C00749	0x3962163	rom:data@0x3900000	5	5	?	未知	泳R纂			待译	
+C00750	0x396A18A	rom:data@0x3900000	5	5	?	未知	鶩U鶩			待译	
+C00751	0x3A02C3F	rom:data@0x3A00000	5	5	?	未知	櫚U櫻			待译	
+C00752	0x3A31FE2	rom:data@0x3A00000	5	5	?	未知	_缸酔			待译	
+C00753	0x3AA908C	rom:data@0x3A00000	11	11	?	未知	瑟)箴s蚓虫o			待译	
+C00754	0x3AB267B	rom:data@0x3A00000	8	8	?	未知	睥~螫~睥			待译	
+C00755	0x3AB2684	rom:data@0x3A00000	8	8	?	未知	睥~螫~睥			待译	
+C00756	0x3B09280	rom:data@0x3B00000	8	8	?	未知	o竃O+駭j			待译	
+C00757	0x3B568F1	rom:data@0x3B00000	14	10	?	未知	?索?3鑪倬@			待译	
+C00758	0x3BD30FC	rom:data@0x3B00000	5	5	?	未知	_糺闖			待译	
+C00759	0x3BE2E45	rom:data@0x3B00000	5	5	?	未知	鶩U鶩			待译	
+C00760	0x3BE2E51	rom:data@0x3B00000	5	5	?	未知	鶩U鶩			待译	
+C00761	0x3BE2E5D	rom:data@0x3B00000	5	5	?	未知	鶩U鶩			待译	
+C00762	0x3BE2E69	rom:data@0x3B00000	5	5	?	未知	鶩U鶩			待译	
+C00763	0x3BE2E75	rom:data@0x3B00000	5	5	?	未知	鶩U鶩			待译	
+C00764	0x3C2D01C	rom:data@0x3C00000	5	5	?	未知	狸T狸			待译	
+C00765	0x3C2D028	rom:data@0x3C00000	11	11	?	未知	狸T怒s葱L像			待译	
+C00766	0x3C2D034	rom:data@0x3C00000	44	44	?	未知	"旬""旬$習&習$旬""旬$習&習$旬""旬$習&習$旬""旬$習"			待译	
+C00767	0x3C6BAC5	rom:data@0x3C00000	6	6	?	未知	?笨?ｙ			待译	
+C00768	0x3C990D2	rom:data@0x3C00000	5	5	?	未知	秉m祕			待译	
+C00769	0x3C990DE	rom:data@0x3C00000	5	5	?	未知	秉m祕			待译	
+C00770	0x3C993DB	rom:data@0x3C00000	5	5	?	未知	秉m祕			待译	
+C00771	0x3C993E7	rom:data@0x3C00000	5	5	?	未知	秉m祕			待译	
+C00772	0x3C9A1EE	rom:data@0x3C00000	5	5	?	未知	秉m祕			待译	
+C00773	0x3C9A4F7	rom:data@0x3C00000	5	5	?	未知	秉m祕			待译	
+C00774	0x3CE82F5	rom:data@0x3C00000	4	4	?	未知	勲卸			待译	
+C00775	0x3DE1A0B	rom:data@0x3D00000	5	5	?	未知	塒l塒			待译	
+C00776	0x3DE1B46	rom:data@0x3D00000	5	5	?	未知	塒l塒			待译	
+C00777	0x3DE1C81	rom:data@0x3D00000	5	5	?	未知	塒l塒			待译	
+C00778	0x3DE1DBC	rom:data@0x3D00000	5	5	?	未知	塒l塒			待译	
+C00779	0x3E2E57E	rom:data@0x3E00000	5	5	?	未知	_襠煬			待译	
+C00780	0x3F6E45F	rom:data@0x3F00000	5	5	?	未知	O沮諏			待译	

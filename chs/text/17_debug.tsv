@@ -1,0 +1,129 @@
+id	rom_offset	container	capacity_bytes	orig_bytes	font	confidence	orig	zh	note	status	raw_hex_if_not_lossless
+B066-0000	0x1E3A878	archive@0x1DD8000#66/var		16	C,D	未知	デバッグメニュー	Debug Menu		待译	
+B066-0001	0x1E3A889	archive@0x1DD8000#66/var		16	C,D	未知	モデルビューワー	Model Viewer		待译	
+B066-0002	0x1E3A89A	archive@0x1DD8000#66/var		20	C,D	未知	スクリーンビューワー	Screen Viewer		待译	
+B066-0003	0x1E3A8AF	archive@0x1DD8000#66/var		18	C,D	未知	ポケモンエディター	POKeMON Editor		待译	
+B066-0004	0x1E3A8C2	archive@0x1DD8000#66/var		18	C,D	未知	GB−SRAMエディター	GB-SRAM Editor		待译	
+B066-0005	0x1E3A8D5	archive@0x1DD8000#66/var		10	C,D	未知	おがわのゆ	Ogawanoyu		待译	
+B066-0006	0x1E3A8E0	archive@0x1DD8000#66/var		14	C,D	未知	ＡＩエディター	AI Editor		待译	
+B066-0007	0x1E3A8EF	archive@0x1DD8000#66/var		22	C,D	未知	バックアップエディター	Back Up Editor		待译	
+B066-0008	0x1E3A906	archive@0x1DD8000#66/var		16	C,D	未知	アイコンつくーる	Creating Icon		待译	
+B066-0009	0x1E3A917	archive@0x1DD8000#66/var		12	C,D	未知	おんがくしつ	Music Room		待译	
+B066-0010	0x1E3A924	archive@0x1DD8000#66/var		20	C,D	未知	トレーナービューワー	Trainer Viewer		待译	
+B066-0011	0x1E3A939	archive@0x1DD8000#66/var		24	C,D	未知	とうろくポケモンつくーる	Creating Registrate PKMN		待译	
+B066-0012	0x1E3A952	archive@0x1DD8000#66/var		18	C,D	未知	たいせんふつくーる	Creating VS.		待译	
+B066-0013	0x1E3A965	archive@0x1DD8000#66/var		20	C,D	未知	メッセージデバッガー	Message Debug		待译	
+B066-0014	0x1E3A97A	archive@0x1DD8000#66/var		14	C,D	未知	でんせつのへや	Room of Legend		待译	
+B066-0015	0x1E3A989	archive@0x1DD8000#66/var		16	C,D	未知	とけいエディター	Clock Editor		待译	
+B066-0016	0x1E3A99A	archive@0x1DD8000#66/var		18	C,D	未知	アイテムエディター	Item Editor		待译	
+B066-0017	0x1E3A9AD	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0018	0x1E3A9AE	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0019	0x1E3A9AF	archive@0x1DD8000#66/var		24	C,D	未知	なににいたしましょうか？	What can I do for you?		待译	
+B066-0020	0x1E3A9C8	archive@0x1DD8000#66/var		16	C,D	未知	アイキャッチャー	Eye Catcher		待译	
+B066-0021	0x1E3A9D9	archive@0x1DD8000#66/var		14	C,D	未知	ポケモンずかん	POKeDEX		待译	
+B066-0022	0x1E3A9E8	archive@0x1DD8000#66/var		8	C,D	未知	アイコン	Icon		待译	
+B066-0023	0x1E3A9F1	archive@0x1DD8000#66/var		9	C,D	未知	ばんごう:	Number:		待译	
+B066-0024	0x1E3A9FB	archive@0x1DD8000#66/var		9	C,D	未知	ポケモン:	POKeMON:		待译	
+B066-0025	0x1E3AA05	archive@0x1DD8000#66/var		10	C,D	未知	ざひょうX:	X point:		待译	
+B066-0026	0x1E3AA10	archive@0x1DD8000#66/var		10	C,D	未知	ざひょうY:	Y point:		待译	
+B066-0027	0x1E3AA1B	archive@0x1DD8000#66/var		10	C,D	未知	ざひょうZ:	Z point:		待译	
+B066-0028	0x1E3AA26	archive@0x1DD8000#66/var		7	C,D	未知	かくど:	Angle:		待译	
+B066-0029	0x1E3AA2E	archive@0x1DD8000#66/var		9	C,D	未知	スケール:	Scale:		待译	
+B066-0030	0x1E3AA38	archive@0x1DD8000#66/var		7	C,D	未知	アニメ:	Animation:		待译	
+B066-0031	0x1E3AA40	archive@0x1DD8000#66/var		16	C,D	未知	ロムにセーブする	Save on ROM		待译	
+B066-0032	0x1E3AA51	archive@0x1DD8000#66/var		10	C,D	未知	ミニゲーム	Mini-Game		待译	
+B066-0033	0x1E3AA5C	archive@0x1DD8000#66/var		16	C,D	未知	アイコンをつくる	Creating Icon		待译	
+B066-0034	0x1E3AA6D	archive@0x1DD8000#66/var		16	C,D	未知	ふつうのポケモン	Normal POKeMON		待译	
+B066-0035	0x1E3AA7E	archive@0x1DD8000#66/var		12	C,D	未知	レアポケモン	Rare POKeMON		待译	
+B066-0036	0x1E3AA8B	archive@0x1DD8000#66/var		8	C,D	未知	ドーブル	SMEARGLE		待译	
+B066-0037	0x1E3AA94	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0038	0x1E3AA95	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0039	0x1E3AA96	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0040	0x1E3AA97	archive@0x1DD8000#66/var		10	C,D	未知	BGM    #03	Sound Track #03		待译	
+B066-0041	0x1E3AAA2	archive@0x1DD8000#66/var		18	C,D	未知	おんがくしつをでる	Exit		待译	
+B066-0042	0x1E3AAB5	archive@0x1DD8000#66/var		23	C,D	未知	"さいせいちゅうのBGM
+#03"	"Current Music
+#03"		待译	
+B066-0043	0x1E3AACD	archive@0x1DD8000#66/var		24	C,D	未知	"さいせいちゅうのBGM
+なし"	"Current Music
+None"		待译	
+B066-0044	0x1E3AAE6	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0045	0x1E3AAE7	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0046	0x1E3AAE8	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0047	0x1E3AAE9	archive@0x1DD8000#66/var		19	C,D	未知	かいぞうどきりかえ:	Resolution Change:		待译	
+B066-0048	0x1E3AAFD	archive@0x1DD8000#66/var		8	C,D	未知	ローレゾ	Low-Res		待译	
+B066-0049	0x1E3AB06	archive@0x1DD8000#66/var		8	C,D	未知	ハイレゾ	Hi-Res		待译	
+B066-0050	0x1E3AB0F	archive@0x1DD8000#66/var		12	C,D	未知	トレーナー :	Trainer:		待译	
+B066-0051	0x1E3AB1C	archive@0x1DD8000#66/var		6	C,D	未知	かお :	Face:		待译	
+B066-0052	0x1E3AB23	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0053	0x1E3AB24	archive@0x1DD8000#66/var		10	C,D	未知	デバッガ―	Debugger		待译	
+B066-0054	0x1E3AB2F	archive@0x1DD8000#66/var		12	C,D	未知	バトルメイン	Main Battle		待译	
+B066-0055	0x1E3AB3C	archive@0x1DD8000#66/var		14	C,D	未知	けんきゅうじょ	Lab		待译	
+B066-0056	0x1E3AB4B	archive@0x1DD8000#66/var		14	C,D	未知	ポケモンこうざ	POKeMON Class		待译	
+B066-0057	0x1E3AB5A	archive@0x1DD8000#66/var		16	C,D	未知	スタジアムバトル	Stadium Battle		待译	
+B066-0058	0x1E3AB6B	archive@0x1DD8000#66/var		18	C,D	未知	ジムリーダーのしろ	GYM LEADER CASTLE		待译	
+B066-0059	0x1E3AB7E	archive@0x1DD8000#66/var		18	C,D	未知	ふしぎなおくりもの	Mystery Gift		待译	
+B066-0060	0x1E3AB91	archive@0x1DD8000#66/var		8	C,D	未知	ぶんぷず	Area		待译	
+B066-0061	0x1E3AB9A	archive@0x1DD8000#66/var		10	C,D	未知	ミニゲーム	Mini-Game		待译	
+B066-0062	0x1E3ABA5	archive@0x1DD8000#66/var		16	C,D	未知	ＧＢエミュレータ	GB Emulator		待译	
+B066-0063	0x1E3ABB6	archive@0x1DD8000#66/var		8	C,D	未知	ＧＢデモ	GB Demo		待译	
+B066-0064	0x1E3ABBF	archive@0x1DD8000#66/var		18	C,D	未知	ポケモソプレゼント	POKeMON Presents		待译	
+B066-0065	0x1E3ABD2	archive@0x1DD8000#66/var		16	C,D	未知	カップクリアデモ	Cup Clear Demo		待译	
+B066-0066	0x1E3ABE3	archive@0x1DD8000#66/var		14	C,D	未知	スタッフロール	Staff Roll		待译	
+B066-0067	0x1E3ABF2	archive@0x1DD8000#66/var		16	C,D	未知	わざおぼえマシン	Move-Teaching Machine		待译	
+B066-0068	0x1E3AC03	archive@0x1DD8000#66/var		18	C,D	未知	モバイルスタジアム	Mobile Stadium		待译	
+B066-0069	0x1E3AC16	archive@0x1DD8000#66/var		12	C,D	未知	エンディング	Ending		待译	
+B066-0070	0x1E3AC23	archive@0x1DD8000#66/var		12	C,D	未知	ライバルデモ	Rival Demo		待译	
+B066-0071	0x1E3AC30	archive@0x1DD8000#66/var		14	C,D	未知	わざおぼえデモ	Move-Teaching Demo		待译	
+B066-0072	0x1E3AC3F	archive@0x1DD8000#66/var		10	C,D	未知	ジムクリア	Gym Clear		待译	
+B066-0073	0x1E3AC4A	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0074	0x1E3AC4B	archive@0x1DD8000#66/var		0	?	未知				待译	
+B066-0075	0x1E3AC4C	archive@0x1DD8000#66/var		12	C,D	未知	バッかつくん	BAKKATSUKUN		待译	
+B066-0076	0x1E3AC59	archive@0x1DD8000#66/var		31	C,D	未知	ポケモン１　ＧＢエミュスピード 	POKeMON1 GB EMU SPEED 		待译	
+B066-0077	0x1E3AC79	archive@0x1DD8000#66/var		31	C,D	未知	ポケモン２　ＧＢエミュスピード 	POKeMON2 GB EMU SPEED 		待译	
+B066-0078	0x1E3AC99	archive@0x1DD8000#66/var		6	C,D	未知	おもて	ROUND ONE		待译	
+B066-0079	0x1E3ACA0	archive@0x1DD8000#66/var		4	C,D	未知	うら	ROUND TWO		待译	
+B066-0080	0x1E3ACA5	archive@0x1DD8000#66/var		18	C,D	未知	ライバルしゅつげん	RIVAL ARRIVES		待译	
+B066-0081	0x1E3ACB8	archive@0x1DD8000#66/var		16	C,D	未知	ライバルたおした	RIVAL DEFEATED		待译	
+B066-0082	0x1E3ACC9	archive@0x1DD8000#66/var		12	C,D	未知	ベビーカップ	LITTLECUP		待译	
+B066-0083	0x1E3ACD6	archive@0x1DD8000#66/var		18	C,D	推测(同文)	ニンテンドウカップ	POKeCUP		已译	
+B066-0084	0x1E3ACE9	archive@0x1DD8000#66/var		16	C,D	推测(同文)	チャレンジカップ	CHALLENGECUP		待译	
+B066-0085	0x1E3ACFA	archive@0x1DD8000#66/var		14	C,D	未知	ウルトラカップ	PRIMECUP		待译	
+B066-0086	0x1E3AD09	archive@0x1DD8000#66/var		22	C,D	未知	ジムリーダー・ジョウト	GYM LEADER-JOHTO		待译	
+B066-0087	0x1E3AD20	archive@0x1DD8000#66/var		22	C,D	未知	ジムリーダー・カントー	GYM LEADER-KANTO		待译	
+B066-0088	0x1E3AD37	archive@0x1DD8000#66/var		24	C,D	未知	ジムリーダー・してんのう	GYMLEADER-ELITE FOUR		待译	
+B066-0089	0x1E3AD50	archive@0x1DD8000#66/var		18	C,D	未知	ジムリーダー・デモ	GYMLEADER-DEMO		待译	
+B066-0090	0x1E3AD63	archive@0x1DD8000#66/var		28	C,D	未知	モバイルスタジアムしゅつげん	MOBILE STADIUM APPEARS		待译	
+B066-0091	0x1E3AD80	archive@0x1DD8000#66/var		26	C,D	未知	ミニゲームすごいしゅつげん	MINI-GAME GREAT APPEARS		待译	
+B066-0092	0x1E3AD9B	archive@0x1DD8000#66/var		25	C,D	未知	<TEX,0>おもてうらきりかえ	<TEX,0>ROUND SWITCH		待译	
+B074-0000	0x1E3DBA4	archive@0x1DD8000#74/var		18	C,D	未知	メッセージデバッガ	Message Debug		待译	
+B074-0001	0x1E3DBB7	archive@0x1DD8000#74/var		22	C,D	未知	バトルメッセージをみる	Battle Message		待译	
+B074-0002	0x1E3DBCE	archive@0x1DD8000#74/var		26	C,D	未知	トレーナーメッセージをみる	Trainer Message		待译	
+B074-0003	0x1E3DBE9	archive@0x1DD8000#74/var		26	C,D	未知	バトルメッセージのチェック	Check Battle Message		待译	
+B074-0004	0x1E3DC04	archive@0x1DD8000#74/var		30	C,D	未知	トレーナーメッセージのチェック	Check Trainer Message		待译	
+B074-0005	0x1E3DC23	archive@0x1DD8000#74/var		6	C,D	未知	やめる	Quit		待译	
+B074-0006	0x1E3DC2A	archive@0x1DD8000#74/var		14	C,D	未知	つぎをひょうじ	NextTrainer		待译	
+B074-0007	0x1E3DC39	archive@0x1DD8000#74/var		10	C,D	未知	トレーナー	Trainer		待译	
+B074-0008	0x1E3DC44	archive@0x1DD8000#74/var		4	C,D	未知	Ｎｏ	No.		待译	
+B074-0009	0x1E3DC49	archive@0x1DD8000#74/var		20	C,D	未知	チェックしゅうりょう	Check Done		待译	
+B074-0010	0x1E3DC5E	archive@0x1DD8000#74/var		10	C,D	未知	みかたポケ	Ally PKMN		待译	
+B074-0011	0x1E3DC69	archive@0x1DD8000#74/var		10	C,D	未知	あいてポケ	Foe PKMN		待译	
+B075-0000	0x1E3DCC0	archive@0x1DD8000#75/var		18	C,D	未知	たいせんふつくーる	Making VS		待译	
+B075-0001	0x1E3DCD3	archive@0x1DD8000#75/var		8	C,D	未知	しょきか	Initialize		待译	
+B075-0002	0x1E3DCDC	archive@0x1DD8000#75/var		6	C,D	未知	ほぞん	Save		待译	
+B075-0003	0x1E3DCE3	archive@0x1DD8000#75/var		6	C,D	未知	おわる	Done		待译	
+B075-0004	0x1E3DCEA	archive@0x1DD8000#75/var		8	C,D	未知	すいあげ	Suck up		待译	
+B075-0005	0x1E3DCF3	archive@0x1DD8000#75/var		14	C,D	未知	バトルのなまえ	Battle Name		待译	
+B075-0006	0x1E3DD02	archive@0x1DD8000#75/var		13	C,D	未知	"ロング
+ネーム"	"Long
+Name"		待译	
+B075-0007	0x1E3DD10	archive@0x1DD8000#75/var		2	C,D	未知	AI	AI		待译	
+B075-0008	0x1E3DD13	archive@0x1DD8000#75/var		59	C,D	未知	"このカートリッジをキャリアとして
+しようすることはできません"	"This Game Pak can't be used
+as a carrier"		待译	
+B075-0009	0x1E3DD4F	archive@0x1DD8000#75/var		38	C,D	未知	キャリアとして　しょきかされていません	Not initialized as a carrier		待译	
+B075-0010	0x1E3DD76	archive@0x1DD8000#75/var		26	C,D	未知	たいせんデータがありません	No battle data		待译	
+B075-0011	0x1E3DD91	archive@0x1DD8000#75/var		28	C,D	未知	カートリッジがみつかりません	Game Pak not found		待译	
+B075-0012	0x1E3DDAE	archive@0x1DD8000#75/var		38	C,D	未知	バトルのなまえが　セットされていません	Battle name is not set		待译	
+B075-0013	0x1E3DDD5	archive@0x1DD8000#75/var		36	C,D	未知	ロングネームが　セットされていません	Long name is not set		待译	
+B075-0014	0x1E3DDFA	archive@0x1DD8000#75/var		34	C,D	未知	AIばんごうが　セットされていません	AI number is not set		待译	

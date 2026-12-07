@@ -1,0 +1,284 @@
+id	rom_offset	container	capacity_bytes	orig_bytes	font	confidence	orig	zh	note	status	raw_hex_if_not_lossless
+B053-0000	0x1E090B0	archive@0x1DD8000#53/var		12	C,D,E	未知	ディレクター	导演		待译	
+B053-0001	0x1E090BD	archive@0x1DD8000#53/var		14	C,D,E	未知	しみず　たかお	しみず　たかお		待译	
+B053-0002	0x1E090CC	archive@0x1DD8000#53/var		18	C,D,E	未知	アートディレクター	美术总监		待译	
+B053-0003	0x1E090DF	archive@0x1DD8000#53/var		14	C,D,E	未知	ひしだ　たつや	ひしだ　たつや		待译	
+B053-0004	0x1E090EE	archive@0x1DD8000#53/var		20	C,D,E	未知	３ＤＣＧディレクター	３ＤＣＧ总监		待译	
+B053-0005	0x1E09103	archive@0x1DD8000#53/var		16	C,D,E	未知	たかはし　しんや	たかはし　しんや		待译	
+B053-0006	0x1E09114	archive@0x1DD8000#53/var		16	C,D,E	未知	わたなべ　つよし	わたなべ　つよし		待译	
+B053-0007	0x1E09125	archive@0x1DD8000#53/var		22	C,D,E	未知	プログラムディレクター	程序总监		待译	
+B053-0008	0x1E0913C	archive@0x1DD8000#53/var		16	C,D,E	未知	かねしげ　つとむ	かねしげ　つとむ		待译	
+B053-0009	0x1E0914D	archive@0x1DD8000#53/var		24	C,D,E	未知	バトルシーンプログラマー	对战场景程序		待译	
+B053-0010	0x1E09166	archive@0x1DD8000#53/var		16	C,D,E	未知	やまもと　けんじ	やまもと　けんじ		待译	
+B053-0011	0x1E09177	archive@0x1DD8000#53/var		28	D	未知	バトルエフェクトプログラマー	对战特效程序		待译	
+B053-0012	0x1E09194	archive@0x1DD8000#53/var		18	C,D,E	未知	かわぐち　やすひろ	かわぐち　やすひろ		待译	
+B053-0013	0x1E091A7	archive@0x1DD8000#53/var		26	D	未知	バトルシステムプログラマー	对战系统程序		待译	
+B053-0014	0x1E091C2	archive@0x1DD8000#53/var		14	C,D,E	未知	おさこ　さとる	おさこ　さとる		待译	
+B053-0015	0x1E091D1	archive@0x1DD8000#53/var		16	C,D,E	未知	２Ｄプログラマー	２Ｄ程序		待译	
+B053-0016	0x1E091E2	archive@0x1DD8000#53/var		14	C,D,E	未知	おがわ　ゆずる	おがわ　ゆずる		待译	
+B053-0017	0x1E091F1	archive@0x1DD8000#53/var		18	C,D,E	未知	しらかわ　えいいち	しらかわ　えいいち		待译	
+B053-0018	0x1E09204	archive@0x1DD8000#53/var		36	D	未知	ポケモンけんきゅうじょ　プログラマー	宝可梦研究所程序		待译	
+B053-0019	0x1E09229	archive@0x1DD8000#53/var		14	C,D,E	未知	もうり　しろう	もうり　しろう		待译	
+B053-0020	0x1E09238	archive@0x1DD8000#53/var		22	C,D,E	未知	ミニゲームプログラマー	小游戏程序		待译	
+B053-0021	0x1E0924F	archive@0x1DD8000#53/var		18	C,D,E	未知	やました　よしかず	やました　よしかず		待译	
+B053-0022	0x1E09262	archive@0x1DD8000#53/var		16	C,D,E	未知	もりむら　なおや	もりむら　なおや		待译	
+B053-0023	0x1E09273	archive@0x1DD8000#53/var		16	C,D,E	未知	かめだ　じゅんや	かめだ　じゅんや		待译	
+B053-0024	0x1E09284	archive@0x1DD8000#53/var		18	C,D,E	未知	２ＤＣＧデザイナー	２ＤＣＧ设计		待译	
+B053-0025	0x1E09297	archive@0x1DD8000#53/var		16	C,D,E	未知	とよだ　ときひこ	とよだ　ときひこ		待译	
+B053-0026	0x1E092A8	archive@0x1DD8000#53/var		14	C,D,E	未知	うえはら　れん	うえはら　れん		待译	
+B053-0027	0x1E092B7	archive@0x1DD8000#53/var		14	C,D,E	未知	おおにし　よう	おおにし　よう		待译	
+B053-0028	0x1E092C6	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0029	0x1E092C7	archive@0x1DD8000#53/var		18	C,D,E	未知	あきふさ　ゆうすけ	あきふさ　ゆうすけ		待译	
+B053-0030	0x1E092DA	archive@0x1DD8000#53/var		14	C,D,E	未知	ひろの　あきこ	ひろの　あきこ		待译	
+B053-0031	0x1E092E9	archive@0x1DD8000#53/var		16	C,D,E	未知	もとくら　けんた	もとくら　けんた		待译	
+B053-0032	0x1E092FA	archive@0x1DD8000#53/var		18	C,D,E	未知	３ＤＣＧデザイナー	３ＤＣＧ设计		待译	
+B053-0033	0x1E0930D	archive@0x1DD8000#53/var		16	C,D,E	未知	みやなが　まこと	みやなが　まこと		待译	
+B053-0034	0x1E0931E	archive@0x1DD8000#53/var		16	C,D,E	未知	まつなが　ひろし	まつなが　ひろし		待译	
+B053-0035	0x1E0932F	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0036	0x1E09330	archive@0x1DD8000#53/var		12	C,D,E	未知	とみた　えみ	とみた　えみ		待译	
+B053-0037	0x1E0933D	archive@0x1DD8000#53/var		18	C,D,E	未知	おおつぼ　ひろたけ	おおつぼ　ひろたけ		待译	
+B053-0038	0x1E09350	archive@0x1DD8000#53/var		16	C,D,E	未知	おおた　ひでかず	おおた　ひでかず		待译	
+B053-0039	0x1E09361	archive@0x1DD8000#53/var		16	C,D,E	未知	まえかわ　さとみ	まえかわ　さとみ		待译	
+B053-0040	0x1E09372	archive@0x1DD8000#53/var		16	C,D,E	未知	おやま　よしゆき	おやま　よしゆき		待译	
+B053-0041	0x1E09383	archive@0x1DD8000#53/var		26	D	未知	バトルエフェクトデザイナー	对战特效设计		待译	
+B053-0042	0x1E0939E	archive@0x1DD8000#53/var		18	C,D,E	未知	くろうめ　ともあき	くろうめ　ともあき		待译	
+B053-0043	0x1E093B1	archive@0x1DD8000#53/var		20	C,D,E	未知	いのうえ　けいじろう	いのうえ　けいじろう		待译	
+B053-0044	0x1E093C6	archive@0x1DD8000#53/var		24	C,D,E	未知	バトルデータディレクター	对战数据总监		待译	
+B053-0045	0x1E093DF	archive@0x1DD8000#53/var		18	C,D,E	未知	おおやぎ　やすゆき	おおやぎ　やすゆき		待译	
+B053-0046	0x1E093F2	archive@0x1DD8000#53/var		22	C,D,E	未知	バトルデータデザイナー	对战数据设计		待译	
+B053-0047	0x1E09409	archive@0x1DD8000#53/var		12	C,D,E	未知	どい　こうじ	どい　こうじ		待译	
+B053-0048	0x1E09416	archive@0x1DD8000#53/var		18	C,D,E	未知	すえなが　やすひろ	すえなが　やすひろ		待译	
+B053-0049	0x1E09429	archive@0x1DD8000#53/var		28	D	未知	バトルシーケンスディレクター	对战流程总监		待译	
+B053-0050	0x1E09446	archive@0x1DD8000#53/var		20	C,D,E	未知	ひょうどう　きみはる	ひょうどう　きみはる		待译	
+B053-0051	0x1E0945B	archive@0x1DD8000#53/var		26	D	未知	バトルシーケンスデザイナー	对战流程设计		待译	
+B053-0052	0x1E09476	archive@0x1DD8000#53/var		18	C,D,E	未知	まつもと　なおたか	まつもと　なおたか		待译	
+B053-0053	0x1E09489	archive@0x1DD8000#53/var		14	C,D,E	未知	おちば　せいじ	おちば　せいじ		待译	
+B053-0054	0x1E09498	archive@0x1DD8000#53/var		18	C,D,E	未知	おかむら　のりひで	おかむら　のりひで		待译	
+B053-0055	0x1E094AB	archive@0x1DD8000#53/var		18	C,D,E	未知	もりかわ　のりひこ	もりかわ　のりひこ		待译	
+B053-0056	0x1E094BE	archive@0x1DD8000#53/var		26	D	未知	ポケモンこうざディレクター	宝可梦讲座总监		待译	
+B053-0057	0x1E094D9	archive@0x1DD8000#53/var		16	C,D,E	未知	たかはし　はじめ	たかはし　はじめ		待译	
+B053-0058	0x1E094EA	archive@0x1DD8000#53/var		22	C,D,E	未知	ミニゲームディレクター	小游戏总监		待译	
+B053-0059	0x1E09501	archive@0x1DD8000#53/var		14	C,D,E	未知	みずき　きよし	みずき　きよし		待译	
+B053-0060	0x1E09510	archive@0x1DD8000#53/var		20	C,D,E	未知	サウンドディレクター	音效总监		待译	
+B053-0061	0x1E09525	archive@0x1DD8000#53/var		18	C,D,E	未知	かわむら　まさふみ	かわむら　まさふみ		待译	
+B053-0062	0x1E09538	archive@0x1DD8000#53/var		20	C,D,E	未知	サウンドコンポーザー	作曲		待译	
+B053-0063	0x1E0954D	archive@0x1DD8000#53/var		14	C,D,E	未知	わかい　はじめ	わかい　はじめ		待译	
+B053-0064	0x1E0955C	archive@0x1DD8000#53/var		20	C,D,E	未知	サウンドプログラマー	音效程序		待译	
+B053-0065	0x1E09571	archive@0x1DD8000#53/var		16	C,D,E	未知	ひきの　みつひろ	ひきの　みつひろ		待译	
+B053-0066	0x1E09582	archive@0x1DD8000#53/var		24	C,D,E	未知	ＧＢシステムプログラマー	ＧＢ系统程序		待译	
+B053-0067	0x1E0959B	archive@0x1DD8000#53/var		16	C,D,E	未知	かわせ　ともひろ	かわせ　ともひろ		待译	
+B053-0068	0x1E095AC	archive@0x1DD8000#53/var		32	D	未知	データマネージメントプログラマー	数据管理程序		待译	
+B053-0069	0x1E095CD	archive@0x1DD8000#53/var		20	C,D,E	未知	きたむら　しゅんさく	きたむら　しゅんさく		待译	
+B053-0070	0x1E095E2	archive@0x1DD8000#53/var		36	D	未知	モバイルスタジアムツールプログラマー	モバイルスタジアムツールプログラマー		待译	
+B053-0071	0x1E09607	archive@0x1DD8000#53/var		16	C,D,E	未知	にった　まさひろ	にった　まさひろ		待译	
+B053-0072	0x1E09618	archive@0x1DD8000#53/var		24	C,D,E	未知	３Ｄポケモンディレクター	３Ｄ宝可梦总监		待译	
+B053-0073	0x1E09631	archive@0x1DD8000#53/var		16	C,D,E	未知	いとう　べにまる	いとう　べにまる		待译	
+B053-0074	0x1E09642	archive@0x1DD8000#53/var		16	C,D,E	未知	ポケモンモデラー	宝可梦建模		待译	
+B053-0075	0x1E09653	archive@0x1DD8000#53/var		18	C,D,E	未知	たけなか　ひろあき	たけなか　ひろあき		待译	
+B053-0076	0x1E09666	archive@0x1DD8000#53/var		12	C,D,E	未知	いけだ　じん	いけだ　じん		待译	
+B053-0077	0x1E09673	archive@0x1DD8000#53/var		18	C,D,E	未知	かげやま　だいすけ	かげやま　だいすけ		待译	
+B053-0078	0x1E09686	archive@0x1DD8000#53/var		16	C,D,E	未知	もりい　じゅんじ	もりい　じゅんじ		待译	
+B053-0079	0x1E09697	archive@0x1DD8000#53/var		20	C,D,E	未知	やまもと　りゅういち	やまもと　りゅういち		待译	
+B053-0080	0x1E096AC	archive@0x1DD8000#53/var		16	C,D,E	未知	ポケモンモデラー	宝可梦建模		待译	
+B053-0081	0x1E096BD	archive@0x1DD8000#53/var		13	C,D,E	未知	やざわ かずお	やざわ かずお		待译	
+B053-0082	0x1E096CB	archive@0x1DD8000#53/var		15	C,D,E	未知	いとう ひろあき	いとう ひろあき		待译	
+B053-0083	0x1E096DB	archive@0x1DD8000#53/var		17	C,D,E	未知	よしかわ しんいち	よしかわ しんいち		待译	
+B053-0084	0x1E096ED	archive@0x1DD8000#53/var		17	C,D,E	未知	じんぐうじ ひかる	じんぐうじ ひかる		待译	
+B053-0085	0x1E096FF	archive@0x1DD8000#53/var		12	C,D,E	未知	ほしば  けい	ほしば  けい		待译	
+B053-0086	0x1E0970C	archive@0x1DD8000#53/var		16	C,D,E	未知	ポケモンモデラー	宝可梦建模		待译	
+B053-0087	0x1E0971D	archive@0x1DD8000#53/var		15	C,D,E	未知	くらしげ とおる	くらしげ とおる		待译	
+B053-0088	0x1E0972D	archive@0x1DD8000#53/var		15	C,D,E	未知	うじいえ あつこ	うじいえ あつこ		待译	
+B053-0089	0x1E0973D	archive@0x1DD8000#53/var		17	C,D,E	未知	さわやま ゆういち	さわやま ゆういち		待译	
+B053-0090	0x1E0974F	archive@0x1DD8000#53/var		15	C,D,E	未知	すずき じゅんご	すずき じゅんご		待译	
+B053-0091	0x1E0975F	archive@0x1DD8000#53/var		15	C,D,E	未知	ひらた ようすけ	ひらた ようすけ		待译	
+B053-0092	0x1E0976F	archive@0x1DD8000#53/var		16	C,D,E	未知	ポケモンモデラー	宝可梦建模		待译	
+B053-0093	0x1E09780	archive@0x1DD8000#53/var		15	C,D,E	未知	くすみ りゅうた	くすみ りゅうた		待译	
+B053-0094	0x1E09790	archive@0x1DD8000#53/var		13	C,D,E	未知	すぎやま なち	すぎやま なち		待译	
+B053-0095	0x1E0979E	archive@0x1DD8000#53/var		15	C,D,E	未知	いちかわ たけみ	いちかわ たけみ		待译	
+B053-0096	0x1E097AE	archive@0x1DD8000#53/var		13	C,D,E	未知	よしむら そう	よしむら そう		待译	
+B053-0097	0x1E097BC	archive@0x1DD8000#53/var		15	C,D,E	未知	あべき まさひろ	あべき まさひろ		待译	
+B053-0098	0x1E097CC	archive@0x1DD8000#53/var		16	C,D,E	未知	ポケモンモデラー	宝可梦建模		待译	
+B053-0099	0x1E097DD	archive@0x1DD8000#53/var		15	C,D,E	未知	さとう ともひろ	さとう ともひろ		待译	
+B053-0100	0x1E097ED	archive@0x1DD8000#53/var		15	C,D,E	未知	かわらだ ゆうじ	かわらだ ゆうじ		待译	
+B053-0101	0x1E097FD	archive@0x1DD8000#53/var		15	C,D,E	未知	ありが じゅんこ	ありが じゅんこ		待译	
+B053-0102	0x1E0980D	archive@0x1DD8000#53/var		15	C,D,E	未知	たがわ よしゆき	たがわ よしゆき		待译	
+B053-0103	0x1E0981D	archive@0x1DD8000#53/var		10	A,B,C,D,E	推测(同文)	ピカチュウ	皮卡丘		待译	
+B053-0104	0x1E09828	archive@0x1DD8000#53/var		16	C,D,E	未知	おおたに　いくえ	おおたに　いくえ		待译	
+B053-0105	0x1E09839	archive@0x1DD8000#53/var		22	C,D,E	未知	スタジアムアナウンサー	竞技场播音员		待译	
+B053-0106	0x1E09850	archive@0x1DD8000#53/var		18	C,D,E	未知	おおにし　たけはる	おおにし　たけはる		待译	
+B053-0107	0x1E09863	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0108	0x1E09864	archive@0x1DD8000#53/var		24	C,D,E	未知	オリジナルゲームデザイン	原创游戏设计		待译	
+B053-0109	0x1E0987D	archive@0x1DD8000#53/var		14	C,D,E	未知	たじり　さとし	たじり　さとし		待译	
+B053-0110	0x1E0988C	archive@0x1DD8000#53/var		30	D	未知	アドバイス＆オリジナルサウンド	建议＆原创音效		待译	
+B053-0111	0x1E098AB	archive@0x1DD8000#53/var		18	C,D,E	未知	ますだ　じゅんいち	ますだ　じゅんいち		待译	
+B053-0112	0x1E098BE	archive@0x1DD8000#53/var		42	D	未知	アドバイス＆オリジナルキャラクターデザイン	建议＆原创角色设计		待译	
+B053-0113	0x1E098E9	archive@0x1DD8000#53/var		16	C,D,E	未知	もりもと　しげき	もりもと　しげき		待译	
+B053-0114	0x1E098FA	archive@0x1DD8000#53/var		30	D	未知	オリジナルキャラクターデザイン	原创角色设计		待译	
+B053-0115	0x1E09919	archive@0x1DD8000#53/var		34	D	未知	＆キャラクターげんが　きょうりょく	＆角色原画协助		待译	
+B053-0116	0x1E0993C	archive@0x1DD8000#53/var		14	C,D,E	未知	すぎもり　けん	すぎもり　けん		待译	
+B053-0117	0x1E0994B	archive@0x1DD8000#53/var		30	D	未知	オリジナルキャラクターデザイン	原创角色设计		待译	
+B053-0118	0x1E0996A	archive@0x1DD8000#53/var		18	C,D,E	未知	ふじわら　もとふみ	ふじわら　もとふみ		待译	
+B053-0119	0x1E0997D	archive@0x1DD8000#53/var		16	C,D,E	未知	よしだ　ひろのぶ	よしだ　ひろのぶ		待译	
+B053-0120	0x1E0998E	archive@0x1DD8000#53/var		14	C,D,E	未知	おおた　さとし	おおた　さとし		待译	
+B053-0121	0x1E0999D	archive@0x1DD8000#53/var		30	D	未知	オリジナルキャラクターデザイン	原创角色设计		待译	
+B053-0122	0x1E099BC	archive@0x1DD8000#53/var		14	C,D,E	未知	にしだ　あつこ	にしだ　あつこ		待译	
+B053-0123	0x1E099CB	archive@0x1DD8000#53/var		16	C,D,E	未知	さいとう　むねお	さいとう　むねお		待译	
+B053-0124	0x1E099DC	archive@0x1DD8000#53/var		14	C,D,E	未知	よしかわ　れな	よしかわ　れな		待译	
+B053-0125	0x1E099EB	archive@0x1DD8000#53/var		12	C,D,E	未知	アドバイザー	顾问		待译	
+B053-0126	0x1E099F8	archive@0x1DD8000#53/var		14	C,D,E	未知	にしの　こうじ	にしの　こうじ		待译	
+B053-0127	0x1E09A07	archive@0x1DD8000#53/var		18	C,D,E	未知	コーディネーション	协调		待译	
+B053-0128	0x1E09A1A	archive@0x1DD8000#53/var		18	C,D,E	未知	じんない　ひろゆき	じんない　ひろゆき		待译	
+B053-0129	0x1E09A2D	archive@0x1DD8000#53/var		26	D	未知	コーディネーションアシスト	协调助理		待译	
+B053-0130	0x1E09A48	archive@0x1DD8000#53/var		14	C,D,E	未知	のもと　がくじ	のもと　がくじ		待译	
+B053-0131	0x1E09A57	archive@0x1DD8000#53/var		16	C,D,E	未知	えのもと　ひろき	えのもと　ひろき		待译	
+B053-0132	0x1E09A68	archive@0x1DD8000#53/var		28	D	未知	キャラクタースーパーバイザー	角色监督		待译	
+B053-0133	0x1E09A85	archive@0x1DD8000#53/var		16	C,D,E	未知	こたべ　よういち	こたべ　よういち		待译	
+B053-0134	0x1E09A96	archive@0x1DD8000#53/var		22	C,D,E	未知	プログレスマネジメント	进度管理		待译	
+B053-0135	0x1E09AAD	archive@0x1DD8000#53/var		16	C,D,E	未知	とどり　しんいち	とどり　しんいち		待译	
+B053-0136	0x1E09ABE	archive@0x1DD8000#53/var		16	C,D,E	未知	かとう　けいぞう	かとう　けいぞう		待译	
+B053-0137	0x1E09ACF	archive@0x1DD8000#53/var		14	C,D,E	未知	プロデューサー	制作人		待译	
+B053-0138	0x1E09ADE	archive@0x1DD8000#53/var		12	C,D,E	未知	みき　けんじ	みき　けんじ		待译	
+B053-0139	0x1E09AEB	archive@0x1DD8000#53/var		18	C,D,E	未知	いしはら　つねかず	いしはら　つねかず		待译	
+B053-0140	0x1E09AFE	archive@0x1DD8000#53/var		14	C,D,E	未知	いわた　さとる	いわた　さとる		待译	
+B053-0141	0x1E09B0D	archive@0x1DD8000#53/var		16	C,D,E	未知	みやもと　しげる	みやもと　しげる		待译	
+B053-0142	0x1E09B1E	archive@0x1DD8000#53/var		28	D	未知	エグゼクティブプロデューサー	执行制作人		待译	
+B053-0143	0x1E09B3B	archive@0x1DD8000#53/var		16	C,D,E	未知	やまうち　ひろし	やまうち　ひろし		待译	
+B053-0144	0x1E09B4C	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0145	0x1E09B4D	archive@0x1DD8000#53/var		18	C,D,E	未知	テクニカルサポート	技术支持		待译	
+B053-0146	0x1E09B60	archive@0x1DD8000#53/var		18	C,D,E	未知	いけばた　よしひと	いけばた　よしひと		待译	
+B053-0147	0x1E09B73	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0148	0x1E09B74	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0149	0x1E09B75	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0150	0x1E09B76	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0151	0x1E09B77	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0152	0x1E09B78	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0153	0x1E09B79	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0154	0x1E09B7A	archive@0x1DD8000#53/var		40	D	未知	ポケモンスタジアム＆ポケモンスタジアム２	宝可梦竞技场＆宝可梦竞技场２		待译	
+B053-0155	0x1E09BA3	archive@0x1DD8000#53/var		8	C,D,E	未知	スタッフ	制作人员		待译	
+B053-0156	0x1E09BAC	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0157	0x1E09BAD	archive@0x1DD8000#53/var		16	C,D,E	未知	にしだ　やすなり	にしだ　やすなり		待译	
+B053-0158	0x1E09BBE	archive@0x1DD8000#53/var		16	C,D,E	未知	たなべ　けんすけ	たなべ　けんすけ		待译	
+B053-0159	0x1E09BCF	archive@0x1DD8000#53/var		12	C,D,E	未知	わだ　まこと	わだ　まこと		待译	
+B053-0160	0x1E09BDC	archive@0x1DD8000#53/var		14	C,D,E	未知	ひの　しげふみ	ひの　しげふみ		待译	
+B053-0161	0x1E09BEB	archive@0x1DD8000#53/var		18	C,D,E	未知	ありもと　まさなお	ありもと　まさなお		待译	
+B053-0162	0x1E09BFE	archive@0x1DD8000#53/var		16	C,D,E	未知	まつばら　やすし	まつばら　やすし		待译	
+B053-0163	0x1E09C0F	archive@0x1DD8000#53/var		18	C,D,E	未知	なかはら　ともあき	なかはら　ともあき		待译	
+B053-0164	0x1E09C22	archive@0x1DD8000#53/var		16	C,D,E	未知	いけがわ　のりこ	いけがわ　のりこ		待译	
+B053-0165	0x1E09C33	archive@0x1DD8000#53/var		18	C,D,E	未知	こばやし　りゅうじ	こばやし　りゅうじ		待译	
+B053-0166	0x1E09C46	archive@0x1DD8000#53/var		14	C,D,E	未知	たなか　まこと	たなか　まこと		待译	
+B053-0167	0x1E09C55	archive@0x1DD8000#53/var		16	C,D,E	未知	しみず　ひであき	しみず　ひであき		待译	
+B053-0168	0x1E09C66	archive@0x1DD8000#53/var		14	C,D,E	未知	ながた　けんた	ながた　けんた		待译	
+B053-0169	0x1E09C75	archive@0x1DD8000#53/var		16	C,D,E	未知	みねぎし　とおる	みねぎし　とおる		待译	
+B053-0170	0x1E09C86	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0171	0x1E09C87	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0172	0x1E09C88	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0173	0x1E09C89	archive@0x1DD8000#53/var		16	C,D,E	未知	こばやし　ひとし	こばやし　ひとし		待译	
+B053-0174	0x1E09C9A	archive@0x1DD8000#53/var		16	C,D,E	未知	やまざき　あきら	やまざき　あきら		待译	
+B053-0175	0x1E09CAB	archive@0x1DD8000#53/var		16	C,D,E	未知	ひがしやま　しず	ひがしやま　しず		待译	
+B053-0176	0x1E09CBC	archive@0x1DD8000#53/var		16	C,D,E	未知	いいづか　たけし	いいづか　たけし		待译	
+B053-0177	0x1E09CCD	archive@0x1DD8000#53/var		18	C,D,E	未知	くろやなぎ　はじめ	くろやなぎ　はじめ		待译	
+B053-0178	0x1E09CE0	archive@0x1DD8000#53/var		18	C,D,E	未知	いまくに　ともあき	いまくに　ともあき		待译	
+B053-0179	0x1E09CF3	archive@0x1DD8000#53/var		16	C,D,E	未知	さとう　みつてる	さとう　みつてる		待译	
+B053-0180	0x1E09D04	archive@0x1DD8000#53/var		14	C,D,E	未知	こくぼ　さとみ	こくぼ　さとみ		待译	
+B053-0181	0x1E09D13	archive@0x1DD8000#53/var		16	C,D,E	未知	まつもと　あきら	まつもと　あきら		待译	
+B053-0182	0x1E09D24	archive@0x1DD8000#53/var		14	C,D,E	未知	かのう　まさや	かのう　まさや		待译	
+B053-0183	0x1E09D33	archive@0x1DD8000#53/var		16	C,D,E	未知	ながしま　まさと	ながしま　まさと		待译	
+B053-0184	0x1E09D44	archive@0x1DD8000#53/var		12	C,D,E	未知	いくじ　けん	いくじ　けん		待译	
+B053-0185	0x1E09D51	archive@0x1DD8000#53/var		14	C,D,E	未知	しけ　なおとし	しけ　なおとし		待译	
+B053-0186	0x1E09D60	archive@0x1DD8000#53/var		14	C,D,E	未知	にしの　かずみ	にしの　かずみ		待译	
+B053-0187	0x1E09D6F	archive@0x1DD8000#53/var		16	C,D,E	未知	いしかわ　ひろし	いしかわ　ひろし		待译	
+B053-0188	0x1E09D80	archive@0x1DD8000#53/var		14	C,D,E	未知	たけだ　ともみ	たけだ　ともみ		待译	
+B053-0189	0x1E09D8F	archive@0x1DD8000#53/var		12	C,D,E	未知	おの　ひでき	おの　ひでき		待译	
+B053-0190	0x1E09D9C	archive@0x1DD8000#53/var		16	C,D,E	未知	おおはた　しんや	おおはた　しんや		待译	
+B053-0191	0x1E09DAD	archive@0x1DD8000#53/var		14	C,D,E	未知	くしだ　しげお	くしだ　しげお		待译	
+B053-0192	0x1E09DBC	archive@0x1DD8000#53/var		14	C,D,E	未知	しばた　あきこ	しばた　あきこ		待译	
+B053-0193	0x1E09DCB	archive@0x1DD8000#53/var		16	C,D,E	未知	しぶたに　あきお	しぶたに　あきお		待译	
+B053-0194	0x1E09DDC	archive@0x1DD8000#53/var		14	C,D,E	未知	せいけ　ゆきお	せいけ　ゆきお		待译	
+B053-0195	0x1E09DEB	archive@0x1DD8000#53/var		16	C,D,E	未知	にしごり　ともの	にしごり　ともの		待译	
+B053-0196	0x1E09DFC	archive@0x1DD8000#53/var		18	C,D,E	未知	ふじわら　ひろゆき	ふじわら　ひろゆき		待译	
+B053-0197	0x1E09E0F	archive@0x1DD8000#53/var		16	C,D,E	未知	まつうら　けんじ	まつうら　けんじ		待译	
+B053-0198	0x1E09E20	archive@0x1DD8000#53/var		20	C,D,E	未知	みずさき　じゅんぺい	みずさき　じゅんぺい		待译	
+B053-0199	0x1E09E35	archive@0x1DD8000#53/var		14	C,D,E	未知	やまさき　まり	やまさき　まり		待译	
+B053-0200	0x1E09E44	archive@0x1DD8000#53/var		14	C,D,E	未知	やまと　ひでお	やまと　ひでお		待译	
+B053-0201	0x1E09E53	archive@0x1DD8000#53/var		16	C,D,E	未知	やまね　ともよし	やまね　ともよし		待译	
+B053-0202	0x1E09E64	archive@0x1DD8000#53/var		12	C,D,E	未知	さの　しんや	さの　しんや		待译	
+B053-0203	0x1E09E71	archive@0x1DD8000#53/var		16	C,D,E	未知	おおいし　たかし	おおいし　たかし		待译	
+B053-0204	0x1E09E82	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0205	0x1E09E83	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0206	0x1E09E84	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0207	0x1E09E85	archive@0x1DD8000#53/var		16	C,D,E	未知	こうしま　かずお	こうしま　かずお		待译	
+B053-0208	0x1E09E96	archive@0x1DD8000#53/var		16	C,D,E	未知	きみじま　ゆうじ	きみじま　ゆうじ		待译	
+B053-0209	0x1E09EA7	archive@0x1DD8000#53/var		20	C,D,E	未知	あしだ　けんいちろう	あしだ　けんいちろう		待译	
+B053-0210	0x1E09EBC	archive@0x1DD8000#53/var		18	C,D,E	未知	こしいし　かずのり	こしいし　かずのり		待译	
+B053-0211	0x1E09ECF	archive@0x1DD8000#53/var		16	C,D,E	未知	みつなり　こうじ	みつなり　こうじ		待译	
+B053-0212	0x1E09EE0	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0213	0x1E09EE1	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0214	0x1E09EE2	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0215	0x1E09EE3	archive@0x1DD8000#53/var		14	C,D,E	未知	さくま　たかし	さくま　たかし		待译	
+B053-0216	0x1E09EF2	archive@0x1DD8000#53/var		16	C,D,E	未知	こやす　こういち	こやす　こういち		待译	
+B053-0217	0x1E09F03	archive@0x1DD8000#53/var		16	C,D,E	未知	きっかわ　さとし	きっかわ　さとし		待译	
+B053-0218	0x1E09F14	archive@0x1DD8000#53/var		16	C,D,E	未知	かわせ　しげふみ	かわせ　しげふみ		待译	
+B053-0219	0x1E09F25	archive@0x1DD8000#53/var		16	C,D,E	未知	やまざき　じゅん	やまざき　じゅん		待译	
+B053-0220	0x1E09F36	archive@0x1DD8000#53/var		14	C,D,E	未知	いとう　ちはる	いとう　ちはる		待译	
+B053-0221	0x1E09F45	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0222	0x1E09F46	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0223	0x1E09F47	archive@0x1DD8000#53/var		18	C,D,E	未知	よしもと　ひろひと	よしもと　ひろひと		待译	
+B053-0224	0x1E09F5A	archive@0x1DD8000#53/var		18	C,D,E	未知	たにもと　よしのり	たにもと　よしのり		待译	
+B053-0225	0x1E09F6D	archive@0x1DD8000#53/var		18	C,D,E	未知	たわらいし　やすき	たわらいし　やすき		待译	
+B053-0226	0x1E09F80	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0227	0x1E09F81	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0228	0x1E09F82	archive@0x1DD8000#53/var		18	C,D,E	未知	テクニカルサポート	技术支持		待译	
+B053-0229	0x1E09F95	archive@0x1DD8000#53/var		16	C,D,E	未知	かくい　ひろのぶ	かくい　ひろのぶ		待译	
+B053-0230	0x1E09FA6	archive@0x1DD8000#53/var		16	C,D,E	未知	ささの　ひろやす	ささの　ひろやす		待译	
+B053-0231	0x1E09FB7	archive@0x1DD8000#53/var		16	C,D,E	未知	はまだ　ようすけ	はまだ　ようすけ		待译	
+B053-0232	0x1E09FC8	archive@0x1DD8000#53/var		16	C,D,E	未知	きうち　よしのり	きうち　よしのり		待译	
+B053-0233	0x1E09FD9	archive@0x1DD8000#53/var		16	C,D,E	未知	おかもと　しんご	おかもと　しんご		待译	
+B053-0234	0x1E09FEA	archive@0x1DD8000#53/var		16	C,D,E	未知	まつい　けいすけ	まつい　けいすけ		待译	
+B053-0235	0x1E09FFB	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0236	0x1E09FFC	archive@0x1DD8000#53/var		14	C,D,E	未知	デバッグプレイ	调试测试		待译	
+B053-0237	0x1E0A00B	archive@0x1DD8000#53/var		20	C,D,E	未知	スーパーマリオクラブ	超级马力欧俱乐部		待译	
+B053-0238	0x1E0A020	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0239	0x1E0A021	archive@0x1DD8000#53/var		16	C,D,E	未知	いのうえ　なおき	いのうえ　なおき		待译	
+B053-0240	0x1E0A032	archive@0x1DD8000#53/var		16	C,D,E	未知	うえの　ただずみ	うえの　ただずみ		待译	
+B053-0241	0x1E0A043	archive@0x1DD8000#53/var		16	C,D,E	未知	おがわ　よしふみ	おがわ　よしふみ		待译	
+B053-0242	0x1E0A054	archive@0x1DD8000#53/var		14	C,D,E	未知	かつい　ひでき	かつい　ひでき		待译	
+B053-0243	0x1E0A063	archive@0x1DD8000#53/var		14	C,D,E	未知	かわべ　けいじ	かわべ　けいじ		待译	
+B053-0244	0x1E0A072	archive@0x1DD8000#53/var		12	C,D,E	未知	こまき　かよ	こまき　かよ		待译	
+B053-0245	0x1E0A07F	archive@0x1DD8000#53/var		16	C,D,E	未知	こまき　じゅんこ	こまき　じゅんこ		待译	
+B053-0246	0x1E0A090	archive@0x1DD8000#53/var		16	C,D,E	未知	こまだ　ともひこ	こまだ　ともひこ		待译	
+B053-0247	0x1E0A0A1	archive@0x1DD8000#53/var		16	C,D,E	未知	しげやま　てるこ	しげやま　てるこ		待译	
+B053-0248	0x1E0A0B2	archive@0x1DD8000#53/var		16	C,D,E	未知	しまだ　ふみあき	しまだ　ふみあき		待译	
+B053-0249	0x1E0A0C3	archive@0x1DD8000#53/var		14	C,D,E	未知	すぎた　たくや	すぎた　たくや		待译	
+B053-0250	0x1E0A0D2	archive@0x1DD8000#53/var		14	C,D,E	未知	たかみ　なおき	たかみ　なおき		待译	
+B053-0251	0x1E0A0E1	archive@0x1DD8000#53/var		12	C,D,E	未知	ただ　あつし	ただ　あつし		待译	
+B053-0252	0x1E0A0EE	archive@0x1DD8000#53/var		16	C,D,E	未知	とくやま　ゆうこ	とくやま　ゆうこ		待译	
+B053-0253	0x1E0A0FF	archive@0x1DD8000#53/var		22	C,D,E	未知	にしもと　けいいちろう	にしもと　けいいちろう		待译	
+B053-0254	0x1E0A116	archive@0x1DD8000#53/var		16	C,D,E	未知	はすいけ　さとみ	はすいけ　さとみ		待译	
+B053-0255	0x1E0A127	archive@0x1DD8000#53/var		16	C,D,E	未知	はない　じゅんや	はない　じゅんや		待译	
+B053-0256	0x1E0A138	archive@0x1DD8000#53/var		18	C,D,E	未知	ひざかえ　ともはる	ひざかえ　ともはる		待译	
+B053-0257	0x1E0A14B	archive@0x1DD8000#53/var		16	C,D,E	未知	ふじさき　ゆうじ	ふじさき　ゆうじ		待译	
+B053-0258	0x1E0A15C	archive@0x1DD8000#53/var		16	C,D,E	未知	ほそい　としむね	ほそい　としむね		待译	
+B053-0259	0x1E0A16D	archive@0x1DD8000#53/var		18	C,D,E	未知	まるやま　よしひろ	まるやま　よしひろ		待译	
+B053-0260	0x1E0A180	archive@0x1DD8000#53/var		16	C,D,E	未知	みやざき　ひふみ	みやざき　ひふみ		待译	
+B053-0261	0x1E0A191	archive@0x1DD8000#53/var		18	C,D,E	未知	スペシャルサンクス	特别鸣谢		待译	
+B053-0262	0x1E0A1A4	archive@0x1DD8000#53/var		18	C,D,E	未知	やまうち　かつひと	やまうち　かつひと		待译	
+B053-0263	0x1E0A1B7	archive@0x1DD8000#53/var		14	C,D,E	未知	さいき　けんじ	さいき　けんじ		待译	
+B053-0264	0x1E0A1C6	archive@0x1DD8000#53/var		18	C,D,E	未知	こんどう　たかなお	こんどう　たかなお		待译	
+B053-0265	0x1E0A1D9	archive@0x1DD8000#53/var		16	C,D,E	未知	むらかわ　てるき	むらかわ　てるき		待译	
+B053-0266	0x1E0A1EA	archive@0x1DD8000#53/var		14	C,D,E	未知	なりた　みのる	なりた　みのる		待译	
+B053-0267	0x1E0A1F9	archive@0x1DD8000#53/var		12	C,D,E	未知	ましま　あい	ましま　あい		待译	
+B053-0268	0x1E0A206	archive@0x1DD8000#53/var		14	C,D,E	未知	てじま　あつし	てじま　あつし		待译	
+B053-0269	0x1E0A215	archive@0x1DD8000#53/var		18	C,D,E	未知	つじむら　だいすけ	つじむら　だいすけ		待译	
+B053-0270	0x1E0A228	archive@0x1DD8000#53/var		12	C,D,E	未知	アートワーク	美术设计		待译	
+B053-0271	0x1E0A235	archive@0x1DD8000#53/var		14	C,D,E	未知	かのう　まこと	かのう　まこと		待译	
+B053-0272	0x1E0A244	archive@0x1DD8000#53/var		16	C,D,E	未知	かわの　なるひさ	かわの　なるひさ		待译	
+B053-0273	0x1E0A255	archive@0x1DD8000#53/var		16	C,D,E	未知	やまぐち　わたる	やまぐち　わたる		待译	
+B053-0274	0x1E0A266	archive@0x1DD8000#53/var		16	C,D,E	未知	なかの　ゆうすけ	なかの　ゆうすけ		待译	
+B053-0275	0x1E0A277	archive@0x1DD8000#53/var		16	C,D,E	未知	さとう　まさのり	さとう　まさのり		待译	
+B053-0276	0x1E0A288	archive@0x1DD8000#53/var		16	C,D,E	未知	おおしお　みちよ	おおしお　みちよ		待译	
+B053-0277	0x1E0A299	archive@0x1DD8000#53/var		14	C,D,E	未知	かまだ　まさお	かまだ　まさお		待译	
+B053-0278	0x1E0A2A8	archive@0x1DD8000#53/var		18	C,D,E	未知	きたむら　よしとも	きたむら　よしとも		待译	
+B053-0279	0x1E0A2BB	archive@0x1DD8000#53/var		20	C,D,E	未知	マニュアルエディター	说明书编辑		待译	
+B053-0280	0x1E0A2D0	archive@0x1DD8000#53/var		16	C,D,E	未知	かやま　なおゆき	かやま　なおゆき		待译	
+B053-0281	0x1E0A2E1	archive@0x1DD8000#53/var		0	?	未知				待译	
+B053-0282	0x1E0A2E2	archive@0x1DD8000#53/var		0	?	未知				待译	

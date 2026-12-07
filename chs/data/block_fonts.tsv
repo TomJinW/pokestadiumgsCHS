@@ -1,0 +1,28 @@
+first	last	fonts	note
+B050	B050	A,D	minigame bubble (A observed), labels
+B057	B057	E	quiz (E observed once)
+B076	B330	B,D	trainer dialogue: D in the tournament intro, B in the box under the battle (user, 2026-12-06)
+B054	B056	D,E	professor/lab speech (quiz is E)
+B058	B059	C,D,E	data lists
+B016	B016	B,D	battle menu/messages (B observed in battle HUD)
+B001	B001	C,D,E	dex category: the dex screen category line is font C (user)
+B002	B003	C,D,E	dex height/weight numbers
+B004	B005	D,E	dex description text (dex screen)
+B040	B040	D,E	dex UI labels
+B043	B043	A,C,D,E	map screen area names, habitat labels (A observed by the user on the GB map screen; the 3D map labels are larger fonts)
+B060	B060	B,C,D	player room (decorations): drawn with font B (seen in the room screen)
+B066	B066	C,D	debug menu: English text (no hanzi)
+B074	B075	C,D	debug tools: English text (no hanzi)
+B007	B007	A,C,D	move descriptions: the battle move-detail panel (hold R, then the D-pad) draws them with font A (user); the library TM pages with font C (user)
+B009	B009	C,D	item descriptions: the library item pages draw them with font C (user)
+B011	B011	C,D	item descriptions (second set): font C like B009
+B039	B039	A,C,D	save/quit dialog ("正在记录" observed in font A)
+B062	B062	A,C,D	GB screen (GB Tower menu, messages): the GB overlay renderer draws with font A (traced 2026-12-06); not hooked yet
+B000	B000	A,B,C,D,E,F	species names: seen in A, B, C, E (and the B068 mini lists in A, F); one kind of name -> every font (2026-12-06)
+B070	B071	A,B,C,D,E,F	species names (other kana spellings): like B000
+B068	B068	A,B,C,D,E,F	species / nickname mini lists: seen in A and F; names like B000
+B006	B006	A,B,C,D,E	move names: font B must carry every move-name hanzi (battle); lists C/D/E; the move-detail / status panels use A
+B008	B008	A,B,C,D,E	item names (Gold/Silver): seen in A (status screen held item), C (library), D; items of both sets are one kind
+B010	B010	A,B,C,D,E	item names (Red/Green/Blue/Yellow): seen in B, C, D; like B008
+B012	B012	A,B,C,D,E	type names: shown with moves (move panels A/B) and in lists
+B042	B042	A,B,C,D,E	trainer classes and names: seen in A, B, C, D

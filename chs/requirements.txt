@@ -1,0 +1,4 @@
+# Python packages for chs/build.py (any OS): pip install -r chs/requirements.txt
+Pillow
+numpy
+ipl3checksum

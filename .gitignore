@@ -1,0 +1,12 @@
+# inputs and outputs that must not be committed
+/baseroms/
+/build_chs/
+/.venv/
+*.z64
+*.n64
+*.v64
+# build by-products
+*.o
+*.elf
+__pycache__/
+.DS_Store
