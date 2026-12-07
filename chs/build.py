@@ -478,6 +478,8 @@ def main():
         sys.path += g.glob(os.path.join(ROOT, ".venv", "lib", "python*", "site-packages")) + g.glob(os.path.join(ROOT, ".venv", "Lib", "site-packages"))
         import ipl3checksum
 
+    built = []                                   # (rom path, patch path, rom bytes, patch bytes) for build_chs/README.md
+
     def write(rom, out):
         crc1, crc2 = ipl3checksum.calculateChecksum(bytes(rom), ipl3checksum.detectCIC(bytes(rom)))
         rom[0x10:0x18] = p32(crc1) + p32(crc2)
@@ -485,6 +487,13 @@ def main():
         open(out, "wb").write(rom)
         diff = sum(1 for a, b in zip(rom0, rom) if a != b)
         print("wrote %s (%d bytes, %d bytes differ from the base ROM, CRC %08X %08X)" % (out, len(rom), diff, crc1, crc2))
+        import make_bps                          # release patch next to the ROM (BPS: IPS cannot address past 16 MB)
+        patch = make_bps.make(bytes(rom0), bytes(rom))
+        assert make_bps.apply(bytes(rom0), patch) == bytes(rom), "BPS patch does not reproduce the ROM"
+        bps = os.path.splitext(out)[0] + ".bps"
+        open(bps, "wb").write(patch)
+        built.append((out, bps, bytes(rom), patch))
+        print("wrote %s (%d bytes, checked)" % (bps, len(patch)))
 
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     json.dump(fontsets, open(os.path.join(os.path.dirname(args.out), "fontsets.json"), "w", encoding="utf-8"), ensure_ascii=False)
@@ -519,6 +528,8 @@ def main():
         print("debug build: debug stubs at ROM 0x%X (%d bytes): per-frame, title L+Up debug list, tool scene 0x0C"
               % (DEBUG_ROM, len(dbg)))
         write(drom, os.path.splitext(args.out)[0] + "-debug.z64")
+    import patch_readme                          # Chinese notes for the patches, with the checksums of this build
+    patch_readme.write(os.path.dirname(os.path.abspath(args.out)), bytes(rom0), built, ROOT)
 
 if __name__ == "__main__":
     main()

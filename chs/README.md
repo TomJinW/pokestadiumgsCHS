@@ -3,6 +3,8 @@
 TSV 是唯一数据源:改 `text/*.tsv` 的 `zh` 列 → 跑 `build.py` → 得到 `../build_chs/pokestadiumgs-jp-chs.z64`。
 
 ## 构建（Windows / macOS / Linux 通用）
+每次构建会在 `build_chs/` 里同时生成 ROM 和发布用的补丁：`pokestadiumgs-jp-chs.bps`、`pokestadiumgs-jp-chs-debug.bps`（BPS 格式，IPS 只能改前 16 MB 而 ROM 有 64 MB；由 `tools/make_bps.py` 生成并当场校验），以及带本次校验值的中文说明 `build_chs/README.md`（`tools/patch_readme.py`）。
+
 只需要 Python 3 和 `pip install -r pokestadiumgsCHS/chs/requirements.txt`（Pillow、numpy、ipl3checksum），然后运行 `python pokestadiumgsCHS/chs/build.py --debug`（在哪个目录运行都可以）。
 需要的输入：`baseroms/jp/baserom.z64`（日版原 ROM）、`chs/text/*.tsv`、`chs/*.bin`（已汇编好的钩子）、字体 `chs/fonts/`（思源黑体 CN、ChillReunion、Fusion Pixel BDF，授权文件在同一目录），以及 `chs/data/name_pinyin.tsv`。
 只有改了 `chs/*.s` 才需要 mips-linux-gnu binutils 和 `chs/asm.sh`；`tools/library_index.py --gen`（重新生成拼音）用的是 macOS 的转换功能，只在改了名字时才需要。macOS/Linux 上也可以 `make chs`（先汇编再构建）。
