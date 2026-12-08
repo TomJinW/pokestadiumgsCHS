@@ -326,7 +326,15 @@ chs_name_rev:                              # +0x480
         sb      $t0, 1($a0)
         andi    $t0, $t2, 0x0f
         ori     $t0, $t0, 0x80
-        sb      $t0, 2($a0)
+        li      $t1, 92                   # $9l instead of $8l for #092, #126, #185 (as the GB hacks' GetPokemonName:
+        beq     $t2, $t1, 10f             # their $8l tokens read as unwanted words in the Japanese games)
+        li      $t1, 126
+        beq     $t2, $t1, 10f
+        li      $t1, 185
+        bne     $t2, $t1, 11f
+        nop
+10:     ori     $t0, $t0, 0x10
+11:     sb      $t0, 2($a0)
         li      $t0, 0x80
         sb      $t0, 3($a0)
         sb      $t0, 4($a0)
